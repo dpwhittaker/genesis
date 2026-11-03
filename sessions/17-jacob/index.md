@@ -1,11 +1,11 @@
 ---
-title: "15. The Binding of Isaac (the Akedah)"
+title: "17. Jacob"
 layout: default
 ---
 
-# 15. The Binding of Isaac (the Akedah)
+# 17. Jacob
 
-**Passage:** Genesis 22
+**Passage:** Genesis 25–35
 
 *Session page in development.*
 

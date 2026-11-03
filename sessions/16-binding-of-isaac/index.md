@@ -1,11 +1,11 @@
 ---
-title: "13. Covenant Cut"
+title: "16. The Binding of Isaac (the Akedah)"
 layout: default
 ---
 
-# 13. Covenant Cut
+# 16. The Binding of Isaac (the Akedah)
 
-**Passage:** Genesis 15 and 17
+**Passage:** Genesis 22
 
 *Session page in development.*
 

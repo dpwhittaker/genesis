@@ -1,11 +1,11 @@
 ---
-title: "14. Sodom, Hospitality, and Justice"
+title: "18. Joseph"
 layout: default
 ---
 
-# 14. Sodom, Hospitality, and Justice
+# 18. Joseph
 
-**Passage:** Genesis 18–19
+**Passage:** Genesis 37–47
 
 *Session page in development.*
 

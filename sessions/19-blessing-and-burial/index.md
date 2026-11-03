@@ -1,11 +1,11 @@
 ---
-title: "17. Joseph"
+title: "19. Blessing and Burial"
 layout: default
 ---
 
-# 17. Joseph
+# 19. Blessing and Burial
 
-**Passage:** Genesis 37–47
+**Passage:** Genesis 48–50
 
 *Session page in development.*
 
