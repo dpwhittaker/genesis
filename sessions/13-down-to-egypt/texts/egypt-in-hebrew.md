@@ -1,0 +1,335 @@
+---
+title: "Genesis 12:10–20 in Hebrew — source sheet"
+layout: default
+---
+
+# Genesis 12:10–20 in Hebrew
+
+A source sheet for **[Session 13](../)**. It gives the passage, with the verse
+before it and the four after, and notes on what the Hebrew does that an English
+translation cannot easily show. All counts are from the Open Scriptures Hebrew
+Bible (the Westminster Leningrad Codex, tagged); lexicon glosses are from
+Brown–Driver–Briggs (1906).
+
+---
+
+## Before: Genesis 12:9
+
+> **9** Abram continually journeyed by stages down to the Negev.
+
+## Egypt: Genesis 12:10–20
+
+> **10** There was a famine in the land, so Abram went down to Egypt to stay
+> for a while because the famine was severe. **11** As he approached Egypt, he
+> said to his wife Sarai, "Look, I know that you are a beautiful woman.
+> **12** When the Egyptians see you they will say, 'This is his wife.' Then
+> they will kill me but will keep you alive. **13** So tell them you are my
+> sister so that it may go well for me because of you and my life will be
+> spared on account of you."
+>
+> **14** When Abram entered Egypt, the Egyptians saw that the woman was very
+> beautiful. **15** When Pharaoh's officials saw her, they praised her to
+> Pharaoh. So Abram's wife was taken into the household of Pharaoh, **16** and
+> he did treat Abram well on account of her. Abram received sheep and cattle,
+> male donkeys, male servants, female servants, female donkeys, and camels.
+>
+> **17** But the LORD struck Pharaoh and his household with severe diseases
+> because of Sarai, Abram's wife. **18** So Pharaoh summoned Abram and said,
+> "What is this you have done to me? Why didn't you tell me that she was your
+> wife? **19** Why did you say, 'She is my sister,' so that I took her to be my
+> wife? Now, here is your wife. Take her and go!" **20** Pharaoh gave his men
+> orders about Abram, and so they expelled him, along with his wife and all his
+> possessions.
+
+## After: Genesis 13:1–4
+
+> **1** So Abram went up from Egypt into the Negev. He took his wife and all his
+> possessions with him, as well as Lot. **2** (Now Abram was very wealthy in
+> livestock, silver, and gold.) **3** And he journeyed from place to place from
+> the Negev as far as Bethel. He returned to the place where he had pitched his
+> tent at the beginning, between Bethel and Ai. **4** This was the place where
+> he had first built the altar, and there Abram worshiped the LORD.
+
+---
+
+## Notes
+
+### 1. "There was a famine in the land"
+
+***Wayhî rāʿāḇ bāʾāreṣ*** opens the story, and the Bible uses the same words to
+open other stories of hunger: Isaac's (26:1, *"subsequent to the earlier famine
+that occurred in the days of Abraham"*), Joseph's (41:56; 42:5; 47:4), Elisha's
+(2 Kings 4:38), and Ruth's, word for word: *"there was a famine in the land"*
+(Ruth 1:1), after which a man of Bethlehem went *"to live as a resident
+foreigner"* — the same verb as Abram's — in Moab, and died there. Amos turns the
+phrase inside out: *"I will send a famine through the land — not a shortage of
+food or water but an end to divine revelation"* (Amos 8:11).
+
+The land of 12:1–9 is the land God has just promised; *ʾereṣ*, "land," comes
+seven times in those nine verses. Here it comes twice in one verse, both times
+as the place of the famine.
+
+### 2. A heavy famine, a heavy man
+
+*"The famine was severe"* is ***kāḇēḏ hārāʿāḇ***, literally "the famine was
+**heavy**." When Abram comes back, *"Abram was very wealthy"* — ***wəʾaḇrām
+kāḇēḏ məʾōḏ***, "and Abram was very **heavy**" (13:2) — *"in livestock, silver,
+and gold."* He goes down under a heavy famine and comes up heavy with Egypt's
+goods.
+
+The same adjective, with *very*, describes the flocks Israel took out of Egypt:
+*"flocks and herds — a very large number of cattle"* (***miqneh kāḇēḏ
+məʾōḏ***, Exodus 12:38, literally "very heavy livestock"). In between, *heavy*
+is the word for Pharaoh's heart (*kāḇēḏ*, Exodus 7:14) and for four of the
+plagues (*"very heavy"*: Exodus 9:3, 18, 24; 10:14).
+
+### 3. "Went down to Egypt to stay for a while"
+
+***Wayyēreḏ… miṣraymâ lāḡûr šām***, "went down to Egypt to sojourn there."
+Verbs *went down* (*yāraḏ*), *Egypt*, and *sojourn* (*gûr*) come together in
+only three verses of the Bible:
+
+| | |
+|---|---|
+| **Genesis 12:10** | *"Abram went down to Egypt to stay for a while"* |
+| **Deuteronomy 26:5** | *"A wandering Aramean was my ancestor, and he went down to Egypt and lived there as a foreigner with a household few in number"* — the confession every Israelite was to say over the first fruits |
+| **Isaiah 52:4** | *"In the beginning my people went to live temporarily in Egypt; Assyria oppressed them for no good reason"* — to the exiles in Babylon |
+{: .ff-wrap}
+
+*Gûr* is the verb behind ***gēr***, the resident foreigner: someone living on
+land that is not his, by the leave of those whose land it is. The Torah's laws
+for the *gēr* lean on exactly this memory: *"You must not oppress a resident
+foreigner, since you know the life of a foreigner, for you were foreigners in
+the land of Egypt"* (Exodus 23:9).
+
+And *went down* has its answer: *"So Abram went **up** from Egypt"*
+(***wayyaʿal***, 13:1). Down to Egypt, up from it, is the shape of Israel's
+whole story, as God tells Jacob: *"I will go down with you to Egypt and I
+myself will certainly bring you back"* (46:4; literally "bring you **up**").
+
+### 4. No word, no altar
+
+God says nothing in 12:10–20. The LORD is named once, in 12:17, and there he
+acts without speaking. His last word to Abram was at Shechem (12:7); his next
+comes after Lot leaves (13:14). Abram builds no altar in Egypt and calls on no
+name. When he returns, he goes straight back *"to the place where he had first
+built the altar"* (13:4), and *"there Abram worshiped the LORD"* — ***wayyiqrāʾ
+šām ʾaḇrām bəšēm YHWH***, *"called on the name of the LORD,"* the words of 12:8.
+The story is framed by the two halves of one altar visit: 12:8 before, 13:4
+after.
+
+Genesis's other famines show what is missing. In Isaac's, *"the LORD appeared
+to Isaac and said, 'Do not go down to Egypt'"* (26:2). In Jacob's, God speaks
+at Beersheba: *"Do not be afraid to go down to Egypt… I will go down with
+you"* (46:3–4). Abram's famine has no such word, either way.
+
+### 5. Abram's first words
+
+Abram has been silent since he appears in 11:26; every verb of speaking in
+11:26–12:10 has God as its subject. His first recorded words are 12:11–13 —
+and they have the particle ***nāʾ*** twice, usually rendered "please" or "now":
+***hinnê-nāʾ yāḏaʿtî***, "look, please — I know" (12:11), and ***ʾimrî-nāʾ***,
+"say, please" (12:13). The plan is a request, not an order.
+
+Notice also what Abram does not say in the scene's second half. Pharaoh asks
+him three questions (12:18–19), and Genesis gives no reply. When Abimelech asks
+the same thing years later, Abraham answers at length (20:10–13).
+
+### 6. "A beautiful woman"
+
+***ʾiššâ yəp̄aṯ-marʾeh*** — "a woman beautiful of appearance." *Marʾeh*,
+"appearance," is from ***rāʾâ***, "see," the root that ran through 12:1–9
+(*"I will show you… the LORD appeared"*; Session 12). In this scene people do
+the seeing: *"when the Egyptians see you"* (12:12), *"the Egyptians saw"*
+(12:14), *"Pharaoh's officials saw her"* (12:15).
+
+The phrase *yəp̄ēh marʾeh*, "beautiful of appearance," is used in Genesis of
+Sarai (12:11), Rachel (29:17) and Joseph (39:6, *"well built and
+good-looking"*) — and of Pharaoh's seven fat cows (41:2, 4, 18). Rebekah is
+*ṭōḇaṯ marʾeh*, "good of appearance" (24:16; 26:7). For Sarai, Rebekah and
+Joseph, beauty in a foreign household is a danger.
+
+### 7. "They will kill me but will keep you alive"
+
+***Wəhārəḡû ʾōṯî wəʾōṯāḵ yəḥayyû*** — "and me they will kill, and you they
+will keep alive." The second verb is the intensive (piel) of *ḥāyâ*, "live":
+"let live, keep alive." It comes twelve times in the Torah, and three of them
+are in Exodus 1: the midwives *"let the
+boys live"* (1:17, 18), and Pharaoh orders, *"All sons that are born you must
+throw into the river, but all daughters you may let live"* (***wəḵol-habbaṯ
+təḥayyûn***, 1:22). Abram fears for himself, in Egypt, the decree his
+descendants would one day suffer there.
+
+### 8. "Tell them you are my sister"
+
+Genesis 12 gives no explanation. Genesis 20 gives Abraham's own, twice over:
+*"she is indeed my sister, my father's daughter, but not my mother's daughter.
+She became my wife"* (20:12), and the plan was not new: *"When God made me
+wander from my father's house, I told her, 'This is what you can do to show
+your loyalty to me: Every place we go, say about me, "He is my
+brother"'"* (20:13). On that account the request at Egypt's border was a
+standing arrangement, made when they left home. (Marriage to a half-sister is
+later forbidden in Leviticus 18:9, 11 and 20:17; the rabbis, who made Sarai the
+*"Iscah"* of 11:29, a daughter of Abram's brother Haran, read *sister* as
+*kinswoman*: *Megillah* 14a; Rashi on 11:29 and 20:12.)
+
+*Sister* was also a word of love. The Song of Songs calls the bride *"my
+sister, my bride"* (4:9–12; 5:1), and Egyptian love songs of the New Kingdom
+call the beloved *snt*, "sister." **A theory to know about, and why it is
+dropped:** in 1963 E. A. Speiser argued from the Nuzi tablets that Hurrian law
+gave a wife a higher status by adopting her as her husband's "sister," and that
+Genesis misunderstood the custom. Later study of the tablets (notably S.
+Greengus, *Hebrew Union College Annual* 46, 1975) found no such institution,
+and the theory has been abandoned.
+
+### 9. "That it may go well for me" — and it did
+
+Abram asks: ***ləmaʿan yîṭaḇ-lî baʿăḇûrēḵ*** — "so that it may go well for
+me because of you" (12:13). The narrator answers in his own words: ***ûləʾaḇrām
+hêṭîḇ baʿăḇûrāh*** — "and to Abram he did well because of her" (12:16). The
+same verb (*yāṭaḇ*), the same preposition, Sarai the cause in both. It went
+exactly as he wanted.
+
+### 10. Saw, praised, took
+
+*"Pharaoh's officials **saw** her… they **praised** her to Pharaoh. So Abram's
+wife **was taken**"* (***wattuqqaḥ***, 12:15); Pharaoh: *"so that I **took**
+her to be my wife"* (12:19). *Saw… took* is the grammar Session 8 traced from
+Eve (*"the woman saw… she took,"* 3:6) to the sons of God (*"saw… took,"* 6:2),
+and on to Shechem (34:2) and David (2 Samuel 11:2–4).
+
+### 11. Pharaoh
+
+This is the first *Pharaoh* in the Bible. The word is Egyptian *pr-ʿꜣ*,
+"great house," the palace, used for the king himself from the New Kingdom on
+(about 1450 BC). Genesis never names a Pharaoh, in the story of Abram or of
+Joseph; the first Egyptian king the Bible names is Shishak, in Solomon's day
+(1 Kings 11:40).
+
+### 12. The gifts, and the camels
+
+*"Sheep and cattle, male donkeys, male servants, female servants, female
+donkeys, and camels"* (12:16) — an odd order, with the servants between the
+donkeys. Readers have long noticed that the people are listed among the
+animals.
+
+**Camels** appear here for the first time in the Bible. Whether
+domesticated camels were in use this early is debated. Bones from the copper
+mines of the Arava (L. Sapir-Hen and E. Ben-Yosef, *Tel Aviv* 40, 2013) date
+the first domestic camels there to the late 10th century BC, which many read as
+a sign that the list was written in a later age, in its own terms — as Genesis
+calls the city *"Dan"* in Abram's day (14:14). Others point to earlier, rarer
+evidence of camels in Egypt and the Levant and read the list as a mark of
+unusual wealth. The detailed sources are on **[the ground sheet](the-way-to-egypt.html)**.
+
+### 13. "Severe diseases" — a plague
+
+*"The LORD struck Pharaoh and his household with severe diseases"* is
+***wayənaggaʿ YHWH ʾeṯ-parʿōh nəḡāʿîm gəḏōlîm***, "the LORD *plagued* Pharaoh
+with great *plagues*." The noun ***negaʿ***, "plague, stroke," appears in
+Genesis and Exodus **only twice**: here, and when God says to Moses, *"I will
+bring one more plague (**negaʿ**) on Pharaoh and on Egypt; after that he will
+release you"* (Exodus 11:1).
+
+### 14. "Because of Sarai, Abram's wife"
+
+*"Because of"* is ***ʿal-dəḇar***, literally "on the matter of" or "on the
+word of" — which is how the midrash and Rashi could read it as *"at Sarai's
+word"* (on **[the readers' sheet](early-readers.html)**). Genesis 20 uses the
+same phrase twice: Abraham feared *"they will kill me **because of** my wife"*
+(20:11), and *"the LORD had caused infertility… **because** he took Sarah,
+Abraham's wife"* (20:18).
+
+The narrator insists on *wife*. In 12:10–20 the word ***ʾiššâ***, "wife" or
+"woman," comes **ten times** in eleven verses; *sister* comes twice, and only in
+the mouths of Abram and of Pharaoh quoting him. In 12:17, where God acts, she is
+*"Sarai, Abram's wife."*
+
+### 15. "What is this you have done?"
+
+***Mah-zōʾṯ ʿāśîṯā lî*** — "What is this you have done to me?" The question
+*mah-zōʾṯ ʿāśîṯā* (with small variations) comes ten times in the Hebrew Bible.
+Four of them are someone holding God's own people to account:
+
+| | Who asks | Whom |
+|---|---|---|
+| **Genesis 3:13** | the LORD God | the woman, in Eden |
+| **Genesis 12:18** | Pharaoh | Abram |
+| **Genesis 26:10** | Abimelech of Gerar | Isaac, after the same scheme |
+| **Jonah 1:10** | the pagan sailors | Jonah, running from God |
+{: .ff-wrap}
+
+The others: Jacob to Laban (Genesis 29:25), Joseph's brothers of God (*"What is
+this God has done to us?"*, 42:28), Pharaoh's servants of themselves (Exodus
+14:5), Israel to Moses (Exodus 14:11), the angel to Israel (Judges 2:2), and the
+men of Judah to Samson (Judges 15:11).
+
+### 16. "Take her and go!" — the Exodus in small
+
+Pharaoh's last words to Abram are ***qaḥ wālēḵ***, "take and go!" (12:19).
+When another Pharaoh *"summoned Moses and Aaron in the night"* — the same verb
+as *"Pharaoh summoned Abram"* (*wayyiqrāʾ*, 12:18) — he said: *"take
+(**qəḥû**) your flocks and your herds… and leave (**wālēḵû**)"* (Exodus
+12:32). Abram's *"sheep and cattle"* (*ṣōʾn ûḇāqār*, 12:16) are the *"flocks and
+herds"* of Exodus 12:32 and 12:38. And *"they expelled him"* (12:20) is
+***wayəšalləḥû***, "they sent him away": the verb of *"Let my people go"*
+(*šallaḥ*, Exodus 5:1), and of Exodus 11:1, *"after that he will release you."*
+
+So the parallels the rabbis drew (*"Go and tread out a path for your
+children,"* on the readers' sheet) are built into the words:
+
+| Abram, Genesis 12:10–13:2 | Israel |
+|---|---|
+| *"a famine in the land"* (12:10) | *"the famine is severe in the land of Canaan"* (47:4) |
+| *"went down to Egypt to stay for a while"* (12:10) | *"he went down to Egypt and lived there as a foreigner"* (Deuteronomy 26:5) |
+| *"they will kill me but will keep you alive"* (12:12) | *"all sons… throw into the river, but all daughters you may let live"* (Exodus 1:22) |
+| *"the LORD struck Pharaoh… with severe diseases (plagues)"* (12:17) | *"one more plague on Pharaoh"* (Exodus 11:1) |
+| *"Pharaoh summoned Abram… Take her and go!"* (12:18–19) | *"Pharaoh summoned Moses… take your flocks… and leave"* (Exodus 12:31–32) |
+| *"they expelled (sent away) him"* (12:20) | *"he will release (send away) you"* (Exodus 11:1) |
+| *"went up from Egypt"* (13:1) | *"a mixed multitude also went up with them"* (Exodus 12:38) |
+| *"very wealthy (heavy) in livestock, silver, and gold"* (13:2) | *"silver and gold items… a very large (heavy) number of cattle"* (Exodus 12:35, 38) |
+{: .ff-wrap}
+
+### 17. Three times told
+
+Genesis tells a story like this three times:
+
+| | **12:10–20** | **20:1–18** | **26:1–11** |
+|---|---|---|---|
+| Who | Abram and Sarai | Abraham and Sarah | Isaac and Rebekah |
+| Where | Egypt, in a famine | Gerar, in the Negev | Gerar, in a famine |
+| The king | Pharaoh | Abimelech | Abimelech |
+| Is she taken? | yes, into Pharaoh's house | yes, but *"Abimelech had not gone near her"* (20:4) | no — the king sees them *"caressing"* (26:8) |
+| How the truth comes out | God strikes Pharaoh's house | God speaks to Abimelech in a dream | the king looks out of a window |
+| Abraham or Isaac explains? | no | yes (20:11–13) | yes (26:9) |
+| The word *afraid* | absent | *"no one fears God in this place"* (20:11) | *"he was afraid"* (26:7) |
+| Afterwards | sent away rich | gifts, and *"live wherever you please"* (20:15) | protected by royal decree (26:11) |
+{: .ff-wrap}
+
+**Three sources, or one design?** On the documentary view, Genesis 12 and 26
+belong to the older non-Priestly strand ("J") and Genesis 20 to a parallel one
+("E"), so the three are versions of a single tradition that Genesis keeps side
+by side; the details in Genesis 20 that soften the story — Abimelech never
+touches her, Abraham explains that she really is his half-sister, God speaks
+to the king directly — are read as a later, more scrupulous retelling. On the
+single-author view, the repetitions are a deliberate pattern — what literary
+critics, following Robert Alter, call a *type-scene*: Genesis repeats the episode so that the reader notices
+what changes, and what does not — the same fear in father and son, the same
+God protecting the promise each time. The book as we have it reads them as
+three events, and lets the characters remember the earlier ones (26:1 refers
+back to *"the earlier famine… in the days of Abraham"*).
+
+---
+
+*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by
+Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All
+rights reserved. Hebrew text and counts: Open Scriptures Hebrew Bible
+(Westminster Leningrad Codex with morphology), CC BY 4.0. Literal renderings of
+the Hebrew are ours. Described, not quoted: E. A. Speiser, "The Wife–Sister
+Motif in the Patriarchal Narratives" (1963) and Genesis (Anchor Bible, 1964);
+S. Greengus, "Sisterhood Adoption at Nuzi and the 'Wife-Sister' in Genesis,"
+Hebrew Union College Annual 46 (1975); R. Alter, The Art of Biblical Narrative
+(1981); L. Sapir-Hen and E. Ben-Yosef, "The Introduction of Domestic Camels to
+the Southern Levant," Tel Aviv 40 (2013).*
+
+[← Back to Session 13](../)

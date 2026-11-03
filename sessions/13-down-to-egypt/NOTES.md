@@ -1,0 +1,135 @@
+# Session 13 — planning notes
+
+**Not published.** `_config.yml` excludes `sessions/*/NOTES.md` from the Jekyll
+build, so this file is for whoever builds the session, not for the class.
+
+---
+
+## David's brief (2026-11-02)
+
+- **Scope: Genesis 12:10–20.** Inserted as a new Session 13; Covenant Cut and
+  everything after it renumbered 14–19 (`git mv`, top down).
+- **The question to answer:** how did Abram go from fearlessly building an altar
+  on the Canaanites' doorstep — claiming the land under their feet — to being
+  afraid that a Pharaoh could defy God's plan? Is there any extrabiblical source
+  that sheds light on this apparent flip in his personality?
+- **Four pages: three of text, one graphic.** The graphic is a map from the
+  Negev to the part of Egypt they would have stayed in. David assumed the
+  northern delta and asked whether anything places them more precisely — a city
+  known for housing refugees at the time, perhaps.
+- **Title and map on the first page** ("it was the most useful last week").
+- Carries over from Session 12's brief: applicational, lighter on scholarship in
+  the handout; the source sheets are for David's own study.
+
+## The thread
+
+David's own question carries the lesson: *how did the man of the altars become
+this man?* The handout's answer, in four sections: (1) **the famine** — the
+promised land fails, Egypt is where Canaan's herders went (Papyrus Anastasi VI;
+Avaris), Abram a *gēr*, and **no word from God sends him** (contrast Isaac 26:2,
+Jacob 46:3–4); (2) **"Tell them you are my sister"** — Ramban asks the class's
+question verbatim (*"I do not know why Abraham was more fearful for her now than
+before"*, on 12:11), and four answers: Egypt was different (Ramban's royal city;
+*Tale of Two Brothers*), it was not new (20:13, *"every place we go"*), God had
+not sent him (the Ran via Abarbanel: Canaan *"by God's command"*, Egypt *"of his
+own accord"*, with Ramban 12:6's *"his fear departed"* from Session 12), God had
+warned him (the *Genesis Apocryphon*'s cedar-and-palm dream); then sin
+(Ramban) / prudence (Augustine) / both (Calvin); (3) **"What is this you have
+done?"** — Sarai pays and is silent, God acts *"because of Sarai"*, GR 41:2's
+Sarai in the cage, Pharaoh asking God's Eden question (3:13; Jonah 1:10);
+(4) **a path for the children** — GR 40:6 and the Exodus parallels, *"went down
+to Egypt to sojourn"* only in Gen 12:10, Deut 26:5, Isa 52:4; back to the altar
+(13:3–4); 46:3–4. Lands on: courage in Genesis follows a word.
+
+**The conservative-reading contrast** chosen: "a lesson about lying" vs. Israel
+hearing its own Exodus in it (§4). The source question (three wife–sister
+stories, J/E vs one design) is on the Hebrew sheet only (note 17), per the
+lighter brief.
+
+**The map** (`down-to-egypt.svg`, built by `tools/table-of-nations-map/egypt.py`,
+same base layers as Sessions 11–12): above, Bethel → Negev → the two roads to the
+Delta (coast road / Ways of Horus to Tjaru; desert road, "the way to Shur?", to
+the Wadi Tumilat); below, the eastern Delta (Avaris ringed; Zoan and On in purple
+as the ancient readers' settings; Goshen, Pithom?, Sukkoth?, Rameses in blue as
+"later on the same ground"); and the Met's CC0 facsimile of the Beni Hasan Aamu
+(33.8.17), embedded as base64 (fetched once into `tools/table-of-nations-map/met/`,
+gitignored), with the key. **David's city question:** Genesis names none; the
+*Genesis Apocryphon* says Zoan ("Pharaoh Zoan"), *Jubilees* dates Sarai's taking
+by Tanis's founding, Pseudo-Eupolemus says Heliopolis — but Tanis was founded c.
+1070 BC (21st Dynasty) from Pi-Ramesses' stones; the MB town that housed people
+from Canaan (from c. 1830 BC) is **Avaris / Tell el-Dabʿa**, once "the door of
+the two roads", later the southern part of Pi-Ramesses (Exodus's Rameses).
+Bietak reads the settlers as people in royal service (soldiers, sailors,
+craftsmen) more than refugees; Stantis et al. 2020 (CC BY): 53% grew up outside
+the Nile, most of the non-locals women, more newcomers pre-Hyksos.
+
+## Status (2026-11-02)
+
+Written: handout `index.md` (title and map on page 1, three pages of text; PDF
+`13-down-to-egypt.pdf`, 4 pages, rendered with print-session `--publish`, page
+turns checked); the map; three source sheets — `texts/egypt-in-hebrew.md`,
+`texts/early-readers.md`, `texts/the-way-to-egypt.md`; README entry. Sessions
+13–18 renumbered 14–19. **Not yet done:** panel review, podcasts, publishing.
+No "Next week" section: the README's next stub is still *Covenant Cut* (Genesis
+15 and 17), so chapters 13–14 (Lot's choice, the kings, Melchizedek) have no
+session yet — ask David.
+
+**Hebrew facts (OSHB, by code):** *mah-zōʾṯ ʿāśîṯ(ā)* ×10 (Gen 3:13; 12:18;
+26:10; 29:25; 42:28; Exod 14:5, 11; Judg 2:2; 15:11; Jonah 1:10); *yāraḏ* +
+*Miṣrayim* + *gûr* in one verse only Gen 12:10, Deut 26:5, Isa 52:4; *negaʿ* in
+Gen–Exod only Gen 12:17 and Exod 11:1; piel *ḥāyâ* ×12 in the Torah, three in
+Exod 1 (1:17, 18, 22); *wayhî rāʿāḇ bāʾāreṣ* also 26:1, Ruth 1:1 etc.; *kāḇēḏ*
+12:10 / 13:2 / Exod 12:38 (*miqneh kāḇēḏ məʾōḏ*); *ʾiššâ* ×10 in 12:10–20,
+*ʾāḥōṯ* ×2; YHWH once (12:17); the root ירא (fear) is absent from Gen 12 — in
+Genesis it comes at 3:10 and next at 15:1 (*ʾal-tîrāʾ*, the first "do not fear"
+in the Bible); *qaḥ wālēḵ* 12:19 ~ *qəḥû… wālēḵû* Exod 12:32, and *wayyiqrāʾ
+parʿōh* 12:18 ~ Exod 12:31; *yəp̄ēh marʾeh* of Sarai, Rachel, Joseph (and the
+cows of 41).
+
+**Licensing decisions.**
+- *Genesis Apocryphon*: **no open English exists** (Avigad–Yadin 1956 is under
+  US copyright to 2051 via URAA; Burrows 1958, Gaster 1956, Yadin 1957 renewed;
+  Fitzmyer, Vermes, Wise–Abegg–Cook, García Martínez, Machiela all in
+  copyright). So it is **our working translation** from the Abegg/Bowley/Cook
+  Aramaic in the ETCBC `dss` dataset (CC BY-NC 4.0) — fine under the
+  non-commercial rule. Brackets kept for restorations.
+- Egyptian texts: Breasted 1906 (Anastasi VI, Horemheb, Sinuhe), Newberry 1893,
+  Petrie 1895 — PD. Erman–Blackman 1927 (Neferti, Merikare, Two Brothers alt.)
+  is **PD in the US only** (Blackman d. 1956; life+70 elsewhere until 2027) —
+  used on the ground sheet, labelled. Lichtheim's "food propels his legs" is in
+  copyright and not used; Caminos's "keep them alive" wording likewise.
+- Bietak 1996, auaris.at, the MFFT Tanis leaflet: described, not quoted.
+- The Ran is known only through Abarbanel (Warsaw 1862, PD Hebrew) — our
+  translation. Radak, Tur, Ralbag, Ambrose — our translations from PD/CC0
+  originals. Munk's CC BY English (Radak, Tur, Sforno, etc.) is loose and was
+  avoided for quotation.
+- Several medievals (Rashi 12:11, Radak, Ibn Ezra, Or HaChaim, Abarbanel, GR
+  40:4's last line) explain Sarai's beauty with remarks about Egyptians' or
+  Kushites' looks — **left out** (CLAUDE.md audience rule); Ramban 12:11
+  rejects Rashi's version, and the sheet shows that with a bracket.
+- The Met image: fetched through the Met's official Collection API and image
+  URL with a plain request (isPublicDomain: true). An earlier attempt with a
+  spoofed browser user-agent was refused by the permission system and not
+  repeated.
+
+**Not verified (check before relying on them):** the Apocryphon's disputed
+readings against Fitzmyer 2004 / Machiela 2009 (XIX 15–16, 19–20, 22–23; XX 10,
+26, 28, 30); Sarna's use of the *Tale of Two Brothers* (not cited, for that
+reason); Gardiner 1914's own wording of Neferti/Merikare (HathiTrust bot
+check); the Ran's original text; Newberry's "Absha"/"Abesha"; the Stanley 1988
+coastline figure (not used); Targum Neofiti; Luther and Chrysostom (no PD
+English; nothing quoted). The ancient Nile branches between anchor sites, the
+lagoon outline and the desert road's waypoints are our interpolations, and the
+ground sheet says so.
+
+**Corrections worth remembering:** Faustus says Abraham *"sold"* his wife (not
+"pimp"); Calvin *praises* the descent (12:10) and faults the ruse (12:11); no
+classical reader links 12:18 to 3:13 (only Cassuto) or 12:12 to 15:1 — both
+links are ours and the readers' sheet says so; GR's "pave the way" is 40:6 on
+Sefaria (40:8 in Chavel's and Munk's citations) and has no plagues — Ramban, PRE
+and Bahya add them; *Nedarim* 32a gives three other causes for the Egyptian
+servitude, so Ramban's link is his own.
+
+**Research files** (quotations, Aramaic, coordinates, licences) were compiled in
+the session scratchpad on 2026-11-02 and are not kept; everything used is on the
+sheets.
