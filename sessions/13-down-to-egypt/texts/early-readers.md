@@ -327,6 +327,26 @@ of Sarai among the trials Abraham passed:
 > withstood them all; to make known how great was the love of Abraham, our
 > father. *(Mishnah Avot 5:3)*
 
+<div class="flag flag-anti-jesus" markdown="1">
+**⚑ Flag: possible argument against Jesus, later in the same chapter.** Sixteen
+sayings on, the chapter contrasts *"the disciples of Abraham, our father,"* who
+have *"a good eye, a humble spirit and a moderate appetite,"* with *"the
+disciples of Balaam, the wicked,"* who *"inherit Gehinnom, and descend into the
+nethermost pit"* (Avot 5:19; 5:22 in some editions). Some scholars have read
+Balaam in rabbinic writing as a stand-in for Jesus. R. Travers Herford argued in
+1903 that *"wherever Balaam is mentioned, there is a sort of under-current of
+reference to Jesus"* (*Christianity in Talmud and Midrash*, 69), though even he
+did not say Balaam always means Jesus. Most later scholars reject that as a
+general rule and read Balaam as the biblical prophet of Numbers 22–24. The few
+passages where an allusion to Jesus is still argued are in the Talmud (for
+example *Sanhedrin* 106b), not in Avot. The New Testament uses Balaam the same
+way Avot does, as the type of the greedy false teacher (2 Peter 2:15; Jude 11;
+Revelation 2:14). How far the reference falls from our passage: between 5:3 and
+5:19 the chapter changes form, from numbered lists (5:1–15) to pairs of
+contrasting figures (5:16–19). But Abraham, *"our father,"* ties the two
+sayings together, so we count 5:19 as context.
+</div>
+
 The Mishnah does not list them; *Jubilees* (above) is the oldest list we have.
 
 ### Calvin: the faith "tried to the quick"
@@ -980,6 +1000,6 @@ touch her"* (20:6); *"because of Sarah, Abraham's wife"* (20:18, literally).
 
 ---
 
-*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. The Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC); Mishnah Avot from J. Kulp, Mishnah Yomit (CC BY); both via Sefaria. Original working translations (ours) of Ambrose, De Abraham (ed. K. Schenkl, CSEL 32.1, 1897). Luther, Lectures on Genesis (given 1535–45; chapters 12–25 first printed at Nuremberg in 1550 from students' notes, ed. V. Dietrich), in an original working translation from the Latin of D. Martin Luthers Werke (Weimar), vol. 42 (1911) and vol. 43 (1912), public domain, cited as WA volume and page (scans at archive.org/details/werkekritischege42luthuoft and archive.org/details/dmartinlutherswe143luth). Augustine, Reply to Faustus, trans. R. Stothert, and City of God, trans. M. Dods (NPNF, 1887, public domain); Calvin, Commentaries on Genesis, trans. J. King (1847, public domain), both via CCEL. The Genesis Apocryphon (1Q20) in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC/CACCHT Dead Sea Scrolls dataset, github.com/ETCBC/dss, CC BY-NC 4.0). Jubilees from R. H. Charles (1917); Gilgamesh from R. Campbell Thompson (1928); Philo, On Abraham, from C. D. Yonge (1854); Josephus from W. Whiston (1737); Pseudo-Eupolemus and Artapanus from E. H. Gifford's Eusebius (1903); all public domain. Described, not quoted: U. Cassuto, From Adam to Noah (Hebrew 1944; English 1961).*
+*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. The Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC); Mishnah Avot from J. Kulp, Mishnah Yomit (CC BY); R. T. Herford, Christianity in Talmud and Midrash (1903, public domain); both via Sefaria. Original working translations (ours) of Ambrose, De Abraham (ed. K. Schenkl, CSEL 32.1, 1897). Luther, Lectures on Genesis (given 1535–45; chapters 12–25 first printed at Nuremberg in 1550 from students' notes, ed. V. Dietrich), in an original working translation from the Latin of D. Martin Luthers Werke (Weimar), vol. 42 (1911) and vol. 43 (1912), public domain, cited as WA volume and page (scans at archive.org/details/werkekritischege42luthuoft and archive.org/details/dmartinlutherswe143luth). Augustine, Reply to Faustus, trans. R. Stothert, and City of God, trans. M. Dods (NPNF, 1887, public domain); Calvin, Commentaries on Genesis, trans. J. King (1847, public domain), both via CCEL. The Genesis Apocryphon (1Q20) in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC/CACCHT Dead Sea Scrolls dataset, github.com/ETCBC/dss, CC BY-NC 4.0). Jubilees from R. H. Charles (1917); Gilgamesh from R. Campbell Thompson (1928); Philo, On Abraham, from C. D. Yonge (1854); Josephus from W. Whiston (1737); Pseudo-Eupolemus and Artapanus from E. H. Gifford's Eusebius (1903); all public domain. Described, not quoted: U. Cassuto, From Adam to Noah (Hebrew 1944; English 1961).*
 
 [← Back to Session 13](../)

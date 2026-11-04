@@ -132,6 +132,36 @@ Now in CLAUDE.md under "Which readers to quote". Applied to Session 13:
   Augustine's *Against Faustus* 22.33–37 were checked: no argument against
   Jews in the passages used.
 
+## Edge cases under the rubric (2026-11-03)
+
+- **Avot 5:3 → red flag.** David: count 5:19 ("disciples of Balaam") as context
+  unless there is a clean topic break, and hedge the scholarship. The form
+  changes at 5:16 (numbered lists give way to contrasting pairs), but Abraham
+  ties 5:3 to 5:19, so no clean break. The flag cites Herford 1903 p. 69,
+  checked against the archive.org text: "a sort of under-current of reference
+  to Jesus," which is not "always Jesus". It also notes the majority view
+  (Balaam is the biblical prophet), the NT's own use of Balaam (2 Pet 2:15;
+  Jude 11; Rev 2:14), and the distance (sixteen sayings).
+- **Targum Onkelos: weighed against David's account of the parting.**
+  Verdict: on the far side of the line, with the Mishnah, not with the Second
+  Temple writers.
+  - Date: composed in literary Aramaic in Palestine, probably late 1st to 2nd
+    century; final form Babylonian, 3rd–5th century.
+  - Sponsorship: the Bavli credits it to R. Eliezer and R. Yehoshua (Megillah
+    3a), the Yavneh generation. The Yerushalmi tells the same story of Aquila's
+    Greek, c. 130, and Jerome makes Aquila a disciple of Akiva. Its halakhah
+    follows Akiva's school.
+  - Content: mostly literal and not overtly polemical. It keeps messianic
+    readings (Gen 49:10; Num 24:17). Its *memra* is argued by Boyarin (HTR
+    2001) to be a remnant of a Logos theology shared before the parting. Its
+    6:2 "sons of the great ones" belongs to the 2nd-century rabbinic turn.
+  - Consequence: as the rubric is worded ("demonstrably first century") it
+    stays out. But it is the same kind of thing as the Mishnah, a classic with
+    older roots, and the Talmud itself endorses it ("our Targum," Kiddushin
+    49a; the weekly reading "twice in Scripture and once in Targum," Berakhot
+    8a–b). So the consistent alternative is to add it to the Mishnah/Talmud
+    exception, with flags. **David to decide.**
+
 ## The thread
 
 David's own question carries the lesson: *how did the man of the altars become

@@ -78,7 +78,18 @@ and source sheets alike, from Session 13 forward:
     they stay.
 - **Red flag.** When the context of a kept Jewish passage holds anything that
   could hint at an argument against Jesus, flag it on the source sheet in red.
-  Check the surrounding page, not just the lines quoted.
+  - *Context* means the surrounding chapter or Talmud discussion, not just the
+    lines quoted. Count a nearby passage as context unless there is a clean
+    break in topic between it and the quoted lines.
+  - When the flag rests on a contested reading (for example, Balaam as a code
+    for Jesus), the flag text says how far scholars actually go with it and how
+    far the passage falls from the quoted lines. Session 13's flag on Avot 5:3
+    is the pattern.
+  - The parting of the ways was gradual, beginning at the top (the Temple
+    leadership, the Sanhedrin, the sages) after AD 70, and decisive after Bar
+    Kokhba (132–135). It was not a hard cutoff, so judge edge cases by date,
+    sponsorship and content together. Session 13's NOTES.md weighs Targum
+    Onkelos this way.
 - **Christian writings of any date are allowed:** the fathers, the reformers
   and later writers. Give them their own flag, a different colour, when the
   quoted passage stands in the context of an argument against Jews or Jewish
