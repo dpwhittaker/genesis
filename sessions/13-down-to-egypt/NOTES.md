@@ -21,6 +21,54 @@ build, so this file is for whoever builds the session, not for the class.
 - Carries over from Session 12's brief: applicational, lighter on scholarship in
   the handout; the source sheets are for David's own study.
 
+## David's second brief (2026-11-03): add Genesis 20
+
+- **Add chapter 20**, out of order: a repeat incident with more dialogue helps
+  us understand chapter 12.
+- **Mention the sons of God (kings) who *saw… good… took*** — the usual way
+  the motif plays out after the garden. The earliest readers would have known
+  the pattern Abram feared.
+- **The question:** are we reading in modern morality, when Abram may have
+  been dealing with the realities of a pagan land and trusting God to keep
+  Sarai pure?
+- **Leave the medieval interpretations out** of the handout, to keep it
+  focused now that there is more content. (Done: Rashi, Ramban, the Ran and
+  Radak are gone from the handout; Calvin, though 16th-century, went too, as
+  the same kind of later voice. The readers sheet keeps its existing
+  chapter-12 sections on them as reference; its new Gerar part is ancient
+  only.)
+
+### Decisions
+
+- **Unverified: the "great sin" parallels.** Moran, *JNES* 18 (1959) 280–81, and
+  Rabinowitz, *JNES* 18 (1959) 73, are cited (citations and DOIs confirmed; the
+  NET note on 20:9 cites both) but neither article could be read. The handout
+  says only "the phrase scholars have found for adultery in texts from Ugarit
+  and in Egyptian marriage contracts." Check the articles before saying more
+  (which Ugarit tablet; which Egyptian contracts and their date).
+- Josephus has Sarah as Abraham's *"brother's daughter"* (Ant. 1.211), not a
+  half-sister; Augustine (*Against Faustus* 22.35) reads *sister* as kinswoman.
+  Both are on the readers sheet, not the handout.
+
+- **Six pages**: title and map, then five of text. The Genesis 20 passage is a
+  `blockquote.split-ok` (new opt-in print rule in `assets/main.scss`) so it can
+  run across the page turn.
+- **Sons of God.** Session 8 landed with Jude and 2 Peter on heavenly beings.
+  The handout gives the synagogue's rulers reading (Onkelos, Genesis Rabbah
+  26:5) and says plainly that Session 8 read it otherwise; the *saw… took*
+  point holds on any reading.
+- **The modern-morality answer** is laid out as two ancient cases (Augustine,
+  the Talmud, the midwives and Rahab / Jubilees, Philo, the Apocryphon,
+  Augustine's report of others, the kings' verdicts) and then what the text
+  itself insists on: God keeps Sarah in both chapters. The midwives
+  comparison (*fear God, keep alive, treat well*) is flagged on the Hebrew
+  sheet as ours, not the text's.
+- **Facts checked in OSHB:** first *ḥălôm* (20:3), first *nāḇîʾ* (20:7), first
+  *hiṯpallēl* (20:7, 17), first *rāp̄āʾ* (20:17), first *yirʾâ* (20:11);
+  *ṭôḇaṯ marʾeh* used of Rebekah, Bathsheba, Vashti, the king's candidates and
+  Esther; *lāqaḥ* ×4 in 1 Samuel 8:11–16; *ḥăṭāʾâ gəḏōlâ* ×5; Psalm 105:14–15
+  shares *yāḵaḥ*, *nāḡaʿ*, *nāḇîʾ* with Genesis 20.
+
 ## The thread
 
 David's own question carries the lesson: *how did the man of the altars become

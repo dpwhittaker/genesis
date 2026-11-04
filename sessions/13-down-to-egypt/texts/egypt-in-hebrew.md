@@ -1,13 +1,13 @@
 ---
-title: "Genesis 12:10–20 in Hebrew — source sheet"
+title: "Genesis 12:10–20 and 20 in Hebrew — source sheet"
 layout: default
 ---
 
-# Genesis 12:10–20 in Hebrew
+# Genesis 12:10–20 and 20 in Hebrew
 
 A source sheet for **[Session 13](../)**. It gives the passage, with the verse
-before it and the four after, and notes on what the Hebrew does that an English
-translation cannot easily show. All counts are from the Open Scriptures Hebrew
+before it and the four after; then the second telling at Gerar, Genesis 20; and
+notes on what the Hebrew does that an English translation cannot easily show. All counts are from the Open Scriptures Hebrew
 Bible (the Westminster Leningrad Codex, tagged); lexicon glosses are from
 Brown–Driver–Briggs (1906).
 
@@ -290,7 +290,265 @@ children,"* on the readers' sheet) are built into the words:
 | *"very wealthy (heavy) in livestock, silver, and gold"* (13:2) | *"silver and gold items… a very large (heavy) number of cattle"* (Exodus 12:35, 38) |
 {: .ff-wrap}
 
-### 17. Three times told
+---
+
+## Gerar: Genesis 20:1–18
+
+Genesis tells the story again, years later, after the covenant of chapters 15
+and 17 and the promise of a son *"when the season comes round again"* (18:10).
+The class reads it beside chapter 12 because here everyone speaks.
+
+> **1** Abraham journeyed from there to the Negev region and settled between
+> Kadesh and Shur. While he lived as a temporary resident in Gerar, **2**
+> Abraham said about his wife Sarah, "She is my sister." So Abimelech, king of
+> Gerar, sent for Sarah and took her.
+>
+> **3** But God appeared to Abimelech in a dream at night and said to him, "You
+> are as good as dead because of the woman you have taken, for she is someone
+> else's wife." **4** Now Abimelech had not gone near her. He said, "Lord, would
+> you really slaughter an innocent nation? **5** Did Abraham not say to me, 'She
+> is my sister'? And she herself said, 'He is my brother.' I have done this with
+> a clear conscience and with innocent hands!" **6** Then in the dream God
+> replied to him, "Yes, I know that you have done this with a clear conscience.
+> That is why I have kept you from sinning against me and why I did not allow
+> you to touch her. **7** But now give back the man's wife. Indeed he is a
+> prophet and he will pray for you; thus you will live. But if you don't give
+> her back, know that you will surely die along with all who belong to you."
+>
+> **8** Early in the morning Abimelech summoned all his servants. When he told
+> them about all these things, they were terrified. **9** Abimelech summoned
+> Abraham and said to him, "What have you done to us? What sin did I commit
+> against you that would cause you to bring such great guilt on me and my
+> kingdom? You have done things to me that should not be done!" **10** Then
+> Abimelech asked Abraham, "What prompted you to do this thing?"
+>
+> **11** Abraham replied, "Because I thought, 'Surely no one fears God in this
+> place. They will kill me because of my wife.' **12** What's more, she is
+> indeed my sister, my father's daughter, but not my mother's daughter. She
+> became my wife. **13** When God made me wander from my father's house, I told
+> her, 'This is what you can do to show your loyalty to me: Every place we go,
+> say about me, "He is my brother."'"
+>
+> **14** So Abimelech gave sheep, cattle, and male and female servants to
+> Abraham. He also gave his wife Sarah back to him. **15** Then Abimelech said,
+> "Look, my land is before you; live wherever you please." **16** To Sarah he
+> said, "Look, I have given 1,000 pieces of silver to your 'brother.' This is
+> compensation for you so that you will stand vindicated before all who are
+> with you." **17** Abraham prayed to God, and God healed Abimelech, as well as
+> his wife and female slaves so that they were able to have children. **18**
+> For the LORD had caused infertility to strike every woman in the household of
+> Abimelech because he took Sarah, Abraham's wife.
+
+## Notes on Genesis 20
+
+### 17. "She is my sister" — said about her
+
+In chapter 12 Abram asked Sarai, with *please* twice. Here there is no
+request: ***wayyōʾmer ʾaḇrāhām ʾel-śārâ ʾištô ʾăḥōṯî hîʾ***, "Abraham said
+about Sarah his wife, 'She is my sister.'" The preposition *ʾel*, usually "to,"
+here means "about," and she says nothing in the whole chapter except what
+Abimelech reports (20:5). *Genesis Rabbah* 52:4 reads the bare verb as *"by
+force, against her will"* (on **[the readers' sheet](early-readers.html)**).
+
+### 18. "Sent for Sarah and took her" — the grammar of kings
+
+***Wayyišlaḥ ʾăḇîmeleḵ… wayyiqqaḥ ʾeṯ-śārâ*** — "Abimelech *sent* and *took*
+Sarah." These are King David's two verbs: *"David sent messengers and took
+her"* (***wayyišlaḥ dāwiḏ… wayyiqqāḥehā***, 2 Samuel 11:4; the NET has *"to
+get her"*). Chapter 12's *saw… praised… was taken* (note 10) becomes simply
+*sent… took*. Chapter 20 does not even say she was beautiful.
+
+The phrase that does belong to such stories is ***ṭôḇaṯ marʾeh***, literally
+"good of appearance." It is used of **Rebekah** (Genesis 24:16), of Rebekah
+again at Gerar, in Isaac's fear — *"The men of this place will kill me to get
+Rebekah because she is very beautiful"* (26:7) — of **Bathsheba** (2 Samuel
+11:2), of Queen **Vashti** (Esther 1:11), of the young women gathered for the
+Persian king (Esther 2:2, 3), and of **Esther** (2:7). Esther, like Sarai
+(*wattuqqaḥ*, 12:15), *"was taken"* (***wattillāqaḥ***, Esther 2:8, 16) to a
+foreign king's house — and hid who she was (2:10).
+
+### 19. "In a dream at night" — the first dream
+
+***Baḥălôm hallāyəlâ*** — "in the dream of the night." This is the first
+**dream** in the Bible: the noun *ḥălôm* comes first here (20:3, 6). The same
+phrase brings God to Laban (*"God came to Laban the Aramean in a dream at
+night,"* 31:24), to Pharaoh's two officials (40:5) and to Solomon (1 Kings
+3:5). In the *Genesis Apocryphon*, Abram is given a dream at Egypt's border;
+in Genesis, the dream goes to the king.
+
+### 20. "You are as good as dead… someone else's wife"
+
+***Hinnəḵā mēṯ*** — "Look, you are dead." And the reason: ***wəhîʾ bəʿūlaṯ
+bāʿal***, "she is *owned* by an *owner*" — *bāʿal* is "lord, owner, husband,"
+and the phrase is the Bible's term for a married woman (Deuteronomy 22:22).
+God names her as Abraham's wife before Abraham does.
+
+### 21. "An innocent nation" — Abraham's word for Sodom
+
+*"Lord, would you really slaughter an innocent nation?"* — ***hăḡôy gam-ṣaddîq
+tahărōḡ***, "will you kill a nation, even a *righteous* one?" Two chapters
+earlier Abraham pleaded for Sodom with the same word, ***ṣaddîq***, seven
+times in six verses (18:23–28): *"Will you really sweep away the godly
+(**ṣaddîq**) along with the wicked?… Will not the judge of the whole earth do
+what is right?"* The pagan king now argues Abraham's case against Abraham. He
+addresses God as ***ʾăḏōnāy***, "Lord."
+
+### 22. "A clear conscience and innocent hands"
+
+***Bəṯom-ləḇāḇî ûḇəniqyōn kappay*** — "in the *wholeness* of my heart and the
+*cleanness* of my palms." *Tōm*, "wholeness, integrity," appears in Genesis
+only here (20:5, 6); it is the root of Job's description, *"blameless"*
+(*tām*, Job 1:1). *Niqqāyôn kappayim*, "clean palms," returns in the Psalms: literally *"I wash
+my palms in cleanness"* (26:6, NET *"I maintain a pure lifestyle"*), and *"in
+vain I have… washed my palms in cleanness"* (73:13). God accepts the first half of the king's plea — *"I know
+that you have done this with a clear conscience"* — and answers the second
+half himself: *"I have kept you from sinning."*
+
+### 23. "I did not allow you to touch her"
+
+***Lōʾ-nəṯattîḵā linḡōaʿ ʾēlêhā*** — "I did not *give* you to touch her." The
+verb ***nāḡaʿ***, "touch, strike," runs through all three tellings. In 12:17
+God *"struck"* Pharaoh with *"diseases"* — ***wayənaggaʿ… nəḡāʿîm***, "he
+*touched* him with *touches*." Here God keeps the king from *touching* her. In
+26:11 Abimelech decrees, *"Whoever touches (**hannōḡēaʿ**) this man or his wife
+will surely be put to death."* And Psalm 105, singing the patriarchs'
+wanderings, uses it: *"Don't touch (**ʾal-tiggəʿû**) my chosen ones"*
+(105:15; note 32).
+
+### 24. "He is a prophet and he will pray for you"
+
+Two firsts in one verse. ***Kî-nāḇîʾ hûʾ*** — Abraham is the first person the
+Bible calls a ***nāḇîʾ***, "prophet" (the word's first appearance of 317). And
+***wəyiṯpallēl baʿaḏəḵā***, "he will pray on your behalf," is the first time
+the Bible uses the verb ***hiṯpallēl***, "pray" — here and in 20:17. The
+prophet's first act is intercession, for a man he wronged. *Genesis Rabbah*
+52:13 noticed: *"From the beginning of this book until here, this expression
+has not been used."*
+
+### 25. "They were terrified" — and "no one fears God"
+
+***Wayyîrʾû hāʾănāšîm məʾōḏ*** — "and the men *feared* greatly" (20:8). Three
+verses later Abraham explains: ***raq ʾên-yirʾaṯ ʾĕlōhîm bammāqôm hazzeh***,
+"surely there is no *fear of God* in this place" (20:11). The noun *yirʾâ*,
+"fear," appears here for the first time in the Bible. The story has already
+shown the fear he says is missing.
+
+The phrase comes back. On Moriah the angel says to Abraham, *"now I know that
+you fear God (**yərēʾ ʾĕlōhîm**)"* (22:12). Joseph tells his brothers, *"I fear
+God"* (42:18). And *"the midwives feared God and did not do what the king of
+Egypt had told them; they let the boys live"* (Exodus 1:17; note 34).
+
+### 26. "Such great guilt" — a great sin
+
+***Ḥăṭāʾâ gəḏōlâ*** — "a great sin." The phrase comes five times in the Hebrew
+Bible: here; three times for the golden calf (Exodus 32:21, 30, 31: *"You have committed a
+very serious sin"*); and for Jeroboam's calves (2 Kings 17:21).
+Only here does it mean adultery. Two short studies pointed out the same
+expression for adultery outside the Bible: in texts from Ugarit (W. L. Moran,
+"The Scandal of the 'Great Sin' at Ugarit," *Journal of Near Eastern Studies*
+18, 1959, 280–81) and in Egyptian marriage contracts (J. J. Rabinowitz, "The
+'Great Sin' in Ancient Egyptian Marriage Contracts," *JNES* 18, 1959, 73); the
+NET's note on this verse cites both. (We have the citations but have not seen
+the articles themselves.) If they are right, a pagan king of Abraham's world
+would have known taking another man's wife by the same name. Joseph's refusal
+uses a different phrase: *"How could I do such a great evil (**hārāʿâ
+haggəḏōlâ**) and sin against God?"* (39:9).
+
+### 27. "What prompted you?" — what did you see?
+
+***Meh rāʾîṯā kî ʿāśîṯā ʾeṯ-haddāḇār hazzeh*** — literally "What did you
+*see*, that you did this thing?" (20:10). In chapter 12 the Egyptians *saw*
+her. Here the king asks what Abraham saw.
+
+### 28. "She is indeed my sister"
+
+***Wəḡam-ʾomnāh ʾăḥōṯî ḇaṯ-ʾāḇî hîʾ ʾaḵ lōʾ ḇaṯ-ʾimmî*** — "and also, *truly*,
+she is my sister, my father's daughter, only not my mother's daughter." The
+adverb ***ʾomnāh***, "truly," is rare: it comes only here and in Joshua 7:20.
+On the half-sister claim and its later prohibition, see note 8. *Genesis
+Rabbah* 52:11 says Abraham *"answered them in accordance with their
+practice"* — among the nations, it says, marriage to a father's daughter was
+allowed.
+
+### 29. "When God made me wander"
+
+***Kaʾăšer hiṯʿû ʾōṯî ʾĕlōhîm mibbêṯ ʾāḇî*** — "when God *made me wander* from
+my father's house." Two things are unusual. The verb is **plural** with
+*ʾĕlōhîm* — as if "the gods made me wander," perhaps Abraham's way of speaking
+to a pagan king. And the verb ***tāʿâ*** means "to wander, stray, go astray":
+Hagar *"wandered"* in the wilderness of Beersheba (21:14); Joseph was found
+*"wandering"* in a field (37:15); *"All of us had wandered off like sheep"*
+(Isaiah 53:6). Abraham describes God's call in 12:1 not as *"the land that I
+will show you"* but as being made to wander. The Aramaic Targum Onkelos turns
+the verse round entirely: *"When the nations strayed after the works of their
+hands, Elohim brought me close to His worship from my father's house."*
+*Genesis Rabbah* 52:11 tries three ways of reading it.
+
+### 30. "Your loyalty" — ḥesed
+
+***Zeh ḥasdēḵ ʾăšer taʿăśî ʿimmāḏî*** — "this is your ***ḥesed*** that you
+shall do with me." *Ḥesed* is covenant loyalty, steadfast love, the word for
+God's own faithfulness (Exodus 34:6). Abraham asks it of Sarah. In the next
+chapter Abimelech asks it of Abraham: *"show me… the same loyalty (**ḥesed**)
+that I have shown you"* (21:23).
+
+### 31. "My land is before you"
+
+***Hinnê ʾarṣî ləp̄āneḵā baṭṭôḇ bəʿênêḵā šēḇ*** — "Look, my land is before
+you; in what is *good* in your eyes, dwell." Two echoes. Abraham once said
+the same words to Lot: *"Is not the whole land before you?"* (***hălōʾ
+ḵol-hāʾāreṣ ləp̄āneḵā***, 13:9). And *good in your eyes* turns the story's
+*saw… took* around: the king now offers what is good instead of taking it.
+Pharaoh had said *"Take her and go!"*; Abimelech says *stay*.
+
+### 32. "Compensation… vindicated" — a covering of the eyes
+
+*"This is compensation for you"* is ***hinnê hûʾ-lāḵ kəsûṯ ʿênayim***,
+literally "look, it is for you a *covering of the eyes*." *Kəsûṯ* is a
+garment, a covering (*"it is his only covering,"* Exodus 22:27). The likeliest sense is that the payment
+covers the eyes of everyone who might look at her with suspicion: public
+proof that she came back untouched. The story that began with *seeing* ends
+with the eyes covered. The verse ends ***wənōḵāḥaṯ***, "and you are
+*vindicated*," from ***yāḵaḥ***, "set right, decide, rebuke." Psalm 105 takes
+up the same root: *"he disciplined (**wayyôḵaḥ**) kings for their sake, saying,
+'Don't touch (**tiggəʿû**) my chosen ones. Don't harm my prophets
+(**nəḇîʾay**)'"* (105:14–15) — three words from this chapter (20:16, 6, 7).
+The ancient readers' guesses at the phrase are on the readers' sheet.
+
+### 33. "God healed… the LORD had caused infertility"
+
+***Wayyirpāʾ ʾĕlōhîm*** — "and God *healed*": the first appearance of *rāp̄āʾ*,
+"heal," in the Bible. ***Kî-ʿāṣōr ʿāṣar YHWH bəʿaḏ kol-reḥem*** — "for the LORD
+had *shut up, shut up*, every womb." *ʿĀṣar*, "restrain, shut," is the word
+Sarai used of herself: *"the LORD has prevented me (**ʿăṣāranî**) from having
+children"* (16:2). Her barrenness is laid on the house that took her, and
+lifted when Abraham prays. The next verse in the book is *"The LORD visited
+Sarah… So Sarah became pregnant"* (21:1–2).
+
+The chapter calls God ***ʾĕlōhîm*** six times. The name ***YHWH***, the LORD,
+appears once, here at the end, with the same phrase as 12:17: ***ʿal-dəḇar
+śārâ ʾēšeṯ ʾaḇrāhām***, "because of Sarah, Abraham's wife." *Wife* comes eight
+times in the chapter's eighteen verses.
+
+### 34. The midwives
+
+Three Hebrew words tie Abram's two stories to the midwives of Exodus 1, who
+faced a Pharaoh too:
+
+| | **Abram and Abraham** | **The midwives** |
+|---|---|---|
+| ***yārēʾ*** "fear (God)" | *"Surely no one fears God in this place"* (20:11) | *"the midwives feared God"* (Exodus 1:17, 21) |
+| ***ḥāyâ*** (piel) "keep alive" | *"they will kill me but will keep you alive"* (12:12) | *"they let the boys live"* (1:17, 18) |
+| ***yāṭaḇ*** "treat well" | *"he did treat Abram well on account of her"* (12:16) | *"God treated the midwives well"* (1:20) |
+{: .ff-wrap}
+
+The midwives also deceived a Pharaoh (1:19), and God blessed them. The
+comparison is ours, not the text's; but it shows that the Bible's quarrel with
+Abraham is not simply that he lied.
+
+---
+
+### 35. Three times told
 
 Genesis tells a story like this three times:
 
@@ -325,7 +583,9 @@ back to *"the earlier famine… in the days of Abraham"*).
 Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All
 rights reserved. Hebrew text and counts: Open Scriptures Hebrew Bible
 (Westminster Leningrad Codex with morphology), CC BY 4.0. Literal renderings of
-the Hebrew are ours. Described, not quoted: E. A. Speiser, "The Wife–Sister
+the Hebrew are ours. Genesis Rabbah from the Sefaria Midrash Rabbah (2022, CC
+BY) and Targum Onkelos from the Metsudah Chumash (2009, CC BY-NC), both via
+Sefaria. Described, not quoted: E. A. Speiser, "The Wife–Sister
 Motif in the Patriarchal Narratives" (1963) and Genesis (Anchor Bible, 1964);
 S. Greengus, "Sisterhood Adoption at Nuzi and the 'Wife-Sister' in Genesis,"
 Hebrew Union College Annual 46 (1975); R. Alter, The Art of Biblical Narrative

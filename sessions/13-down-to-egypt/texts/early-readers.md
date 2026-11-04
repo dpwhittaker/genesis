@@ -20,7 +20,7 @@ and marked […]. Dates: *Jubilees*, 2nd century BCE; the *Genesis Apocryphon*,
 copied 1st century BCE; Philo of Alexandria, c. 20 BCE–50 CE; Josephus,
 *Antiquities*, 93–94 CE; the Mishnah (including *Pirkei Avot*), c. 200 CE;
 *Genesis Rabbah*, c. 5th century, though its sages taught in the 2nd–4th;
-Augustine, *Against Faustus* c. 400 and *City of God* 413–426; Ambrose,
+Targum Onkelos, 2nd–3rd century; Augustine, *Against Faustus* c. 400 and *City of God* 413–426; Ambrose,
 *On Abraham*, c. 380s; *Midrash Tanhuma*, 5th–9th century; the Babylonian
 Talmud, edited c. 500–600; *Pirkei de Rabbi Eliezer*, 8th–9th century; Rashi
 (1040–1105); Radak, David Kimhi (c. 1160–1235); Ramban, Moses Nachmanides
@@ -857,11 +857,362 @@ and have no fear in doing so"*), but *"calling him lord"* comes from Genesis
 readers did not connect it with Egypt. *Genesis Rabbah* 44:4 gives three fears
 Abram might have had after the war of chapter 14 — that he had killed an
 innocent man, that the kings' sons would come for revenge, that he had used up
-his reward — and Ramban two: the kings, and dying childless. The sequence on
-the handout (fear in 12, *"Fear not"* in 15) is ours, not theirs.
+his reward — and Ramban two: the kings, and dying childless. The sequence
+(fear in 12, *"Fear not"* in 15) is ours, not theirs.
 
 ---
 
-*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Genesis Rabbah from the Sefaria Midrash Rabbah (2022, CC BY); Midrash Tanhuma from S. A. Berman (CC BY); the Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC); Mishnah Avot from J. Kulp, Mishnah Yomit (CC BY); Pirkei de Rabbi Eliezer from G. Friedlander (1916, public domain); Rashi from M. Rosenbaum and A. M. Silbermann (public domain, as labelled by Sefaria); Ramban from C. B. Chavel (CC BY); Chizkuni from E. Munk (CC BY); Maimonides on Avot from the Sefaria Community Translation (CC0); all via Sefaria. Original working translations (ours) of Radak (Hebrew, CC0), the Tur (Hanover 1838), Ralbag (Venice 1547), Abarbanel (Warsaw 1862) and Ambrose, De Abraham (ed. K. Schenkl, CSEL 32.1, 1897). Augustine, Reply to Faustus, trans. R. Stothert, and City of God, trans. M. Dods (NPNF, 1887, public domain); Calvin, Commentaries on Genesis, trans. J. King (1847, public domain), both via CCEL. The Genesis Apocryphon (1Q20) in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC/CACCHT Dead Sea Scrolls dataset, github.com/ETCBC/dss, CC BY-NC 4.0). Jubilees from R. H. Charles (1917); Philo, On Abraham, from C. D. Yonge (1854); Josephus from W. Whiston (1737); Pseudo-Eupolemus and Artapanus from E. H. Gifford's Eusebius (1903); Targum Pseudo-Jonathan from J. W. Etheridge (1862); all public domain. Paraphrased: the Zohar; U. Cassuto, From Adam to Noah (Hebrew 1944; English 1961).*
+# Part two: Gerar (Genesis 20)
+
+The session reads Genesis 20 beside chapter 12, out of order, because there
+the story is told again with the speeches left in. This part gathers what the
+ancient readers said about it. To keep it focused, it stays with the ancient
+witnesses — the Second Temple writers, the rabbis of late antiquity, and
+Augustine — and leaves the medieval commentators aside.
+
+## 12. The second telling among the ancient readers
+
+### *Jubilees*: Gerar without the story
+
+*Jubilees* (2nd century BCE), which left the lie out of the Egypt story,
+leaves Genesis 20 out entirely. Abraham passes through Gerar and nothing
+happens there:
+
+> And in this month Abraham moved from Hebron, and departed and dwelt between
+> Kadesh and Shur in the mountains of Gerar. And in the middle of the fifth
+> month he moved from thence, and dwelt at the Well of the Oath. And in the
+> middle of the sixth month the Lord visited Sarah and did unto her as He had
+> spoken, and she conceived. *(Jubilees 16:10–12)*
+
+On this timeline Sarah conceives after Abraham has left Gerar. That leaves no
+room for doubt about Isaac's father (our observation; Charles does not make
+it). The episode survives only as a line in the list of Abraham's trials:
+God *"had tried him again through his wife, when she was torn (from him)"*
+(17:17). *Jubilees* drops Isaac's deception at Gerar too. Its editor notes,
+*"no reference is made in our text to Isaac's deception about Rebecca"*
+(Charles on 24:13).
+
+### Josephus: a repeat, "out of fear"
+
+Josephus (*Antiquities*, 93–94 CE) tells it plainly as a repeat. He gives a
+different defence of the "sister" claim, replaces the closed wombs with a
+disease, and leaves out the prophet and the prayer:
+
+> Abraham now removed to Gerar of Palestine, leading Sarah along with him,
+> under the notion of his sister: **using the like dissimulation that he had
+> used before, and this out of fear.** For he was afraid of Abimelech, the King
+> of that country; who did also himself fall in love with Sarah, and was
+> disposed to corrupt her. But he was restrained from satisfying his lust by a
+> dangerous distemper, which befel him from God. Now when his physicians
+> despaired of curing him, he fell asleep, and saw a dream, warning him not to
+> abuse the stranger's wife: and when he recovered he told his friends, that
+> God had inflicted that disease upon him, by way of punishment for his injury
+> to the stranger; and in order to preserve the chastity of his wife: for that
+> she did not accompany him as his sister, but as his legitimate wife… When he
+> had said this, by the advice of his friends he sent for Abraham, and bid him
+> not to be in the least concerned about his wife, or fear the corruption of
+> her chastity: for that God took care of him: and that it was by his
+> providence that he received his wife again, without her suffering any
+> abuse… Upon his saying this, Abraham told him, that his pretence of kindred
+> to his wife was no lie: **because she was his brother's daughter:** and that
+> **he did not think himself safe in his travels abroad without this sort of
+> dissimulation.** And that he was not the cause of his distemper; but was only
+> sollicitous for his own safety. *(Antiquities 1.207–211, Whiston, 1737)*
+
+*"His brother's daughter"* is Josephus's own genealogy: he made Sarai a
+daughter of Haran (*Antiquities* 1.151). It is not what Abraham says in
+Genesis 20:12, *"my father's daughter."* Josephus then folds the Beersheba
+oath of Genesis 21:22–34 into the same scene (1.212).
+
+### Philo
+
+Philo's treatise *On Abraham* passes over Gerar. He did discuss Genesis 20 in
+his *Questions and Answers on Genesis*, Book 4, which survives only in an
+Armenian translation; its English (R. Marcus, Loeb, 1953) is under copyright,
+so it is not quoted here.
+
+### *Genesis Rabbah* 52: the rabbis on Gerar
+
+*Genesis Rabbah* gives the chapter a section of its own. The edition's
+bracketed clarifications are kept; its footnotes are not.
+
+**No request this time.** Where Genesis 12 has Abram ask *"please,"* chapter
+20 says only that Abraham *"said of Sarah his wife: She is my sister"*:
+
+> "Abraham said of [el] Sarah his wife: She is my sister" – **by force, against
+> her will.** *(Genesis Rabbah 52:4)*
+
+**Why at night?**
+
+> "God came to Avimelekh in a dream at night" – Rabbi Yosei said: The Holy One
+> blessed be He appears to the prophets of the nations of the world only at a
+> time that people typically have taken their leave from one another… So, the
+> Holy One blessed be He appears to those of the nations of the world only at
+> night: "God came to Bilam at night" (Numbers 22:20); "God came to Laban the
+> Aramean in a dream of the night" (Genesis 31:24); "God came to Avimelekh in a
+> dream at night." *(Genesis Rabbah 52:5)*
+
+**The king's question, sharpened.** One rabbi has Abimelech turn his
+question into an accusation of God:
+
+> "Will You kill a nation even if it is innocent [tzadik]?" He said: **If this
+> is how You judged the generation of the Flood and the generation of the
+> Dispersion, [perhaps] they [too] were innocent.** *(Genesis Rabbah 52:6)*
+
+**Who kept Sarah?** The rider and the horse:
+
+> "Therefore, I did not allow you" – this is analogous to a warrior riding on a
+> horse. The horse was running, and he [the warrior] saw a baby on the ground,
+> and he diverted the horse and did not injure the baby. Whom does everyone
+> laud, the horse or the rider? Is it not the rider? So, too, "therefore, I did
+> not allow you to touch her"… **It is I who prevented you from sinning. I drew
+> you away from sin. The praise is Mine and not yours.** *(Genesis Rabbah 52:7)*
+
+**Why the servants were afraid** — they had seen what happened to Sodom:
+
+> Rabbi Ḥanin said: Because they were seeing the smoke of Sodom rising like a
+> fiery furnace, they said: 'Perhaps those angels that were sent to Sodom came
+> here.' That is why: "The men were very frightened." *(Genesis Rabbah 52:9)*
+
+**"She is indeed my sister."** The rabbis read Abraham as answering the king
+by the king's own customs:
+
+> "…and also, indeed, she is my sister; the daughter of my father…" – **he
+> answered them in accordance with their practice.** *(Genesis Rabbah 52:11)*
+
+(The edition explains: among the nations, marriage to a father's daughter was
+allowed.) The same section struggles with *"when God made me wander"* — the
+plural verb, and a verb that can mean *lead astray* — and offers three
+readings, one of them that God protected Abraham when the nations tried to
+lead him astray.
+
+**The covering of the eyes.** The rabbis tried several readings of 20:16, and
+the first is not kind to Abraham:
+
+> Rabbi Yehuda bar Rabbi Ilai said: [Avimelekh said:] 'You went to Egypt and
+> gained financially from her [Sarah] there. You came here and gained
+> financially from her. If it is money that you seek, here is money for you,
+> and [now,] conceal people's eyes from her.' "It is for you a covering of the
+> eyes" – Rabbi Yoḥanan said: [Avimelekh said to him:] 'Make a covering for
+> her, so everyone would look at it and not at her beauty.' … Rabbi Berekhya
+> said: He made her a noblewoman; [it was] a covering that rendered her [as if]
+> obscured from sight. *(Genesis Rabbah 52:12)*
+
+**The first prayer.** The rabbis noticed what the passage sheet's note 24
+counts:
+
+> "Abraham prayed to God" – Rabbi Ḥama ben Rabbi Ḥanina said: **From the
+> beginning of this book until here, this expression has not been used. Once
+> Abraham prayed, this knot was untied.** *(Genesis Rabbah 52:13)*
+
+The same section repeats the prayer of Sarai that the handout quotes from
+41:2, and adds God's answer: *"Everything I do, I do on your behalf."*
+
+### Targum Onkelos
+
+The Aramaic Targum, the synagogue's standard translation, smooths two verses.
+It turns *"God made me wander"* into a confession of faith, and spells out the
+*"covering of the eyes"* (the Metsudah edition's brackets give the Aramaic
+where it departs from the Hebrew):
+
+> When Elohim caused me to wander from my father's house **[When the nations
+> strayed after the works of their hands, Elohim brought me close to His
+> worship from my father's house]**, I said to her, this is the kindness
+> [goodness] you shall do for me. *(Onkelos, Genesis 20:13)*
+
+> It will be for you a [compensational] eye covering for all who are with you,
+> that you may face every one. **[It will be for you a garment of honor, in
+> return for my having sent for you, and taken you, and seeing you and all that
+> is with you. And regarding everything that you said, you were just.]**
+> *(Onkelos, Genesis 20:16)*
+
+### The Talmud: the guest, the prayer, and Sarah's age
+
+The Mishnah uses Genesis 20 to teach that paying damages is not enough; the
+one who did harm must ask forgiveness, and the one harmed should give it:
+
+> …his transgression is not forgiven for him in the heavenly court until he
+> requests forgiveness from the victim, as it is stated that God told Abimelech
+> after he had taken Sarah from Abraham: "Now therefore restore the wife of the
+> man; for he is a prophet, and he shall pray for you, and you shall live"
+> (Genesis 20:7). And from where is it derived that if the victim does not
+> forgive him that he is cruel? As it is stated: "And Abraham prayed to God; and
+> God healed Abimelech…" (Genesis 20:17). *(Mishnah, Bava Kamma 8:7, in the
+> Talmud, Bava Kamma 92a)*
+
+The Gemara then takes Abraham's side against the king — the reading the
+handout cites for "the realities of a pagan land":
+
+> …the reason Abraham said that Sarah was his sister is that he is a prophet,
+> and he already learned how to conduct himself based on your behavior. **As
+> with regard to a guest [akhsenai] who comes to town, does one ask him about
+> matters concerning eating and drinking, or does one ask him about matters
+> concerning his wife? Does one ask a guest: Is she your wife? Is she your
+> sister?** Abimelech was to be blamed, since Abraham thought that he intended
+> to steal his wife. *(Bava Kamma 92a)*
+
+And it draws a lesson from what comes next:
+
+> Rava said to Rabba bar Mari: From where is this matter derived whereby the
+> Sages stated: **Anyone who asks for compassion from Heaven on behalf of
+> another, and he requires compassion from Heaven concerning that same matter,
+> he is answered first?** … As it is written: "And Abraham prayed to God; and
+> God healed Abimelech, and his wife, and his maidservants, and they bore
+> children" (Genesis 20:17), and it is written immediately following that: "And
+> the Lord remembered Sarah, as He had said" (Genesis 21:1). *(Bava Kamma 92a)*
+
+**How was a woman of ninety "taken"?** Genesis 20 does not call Sarah
+beautiful (chapter 12 did). The Talmud found the answer in her laugh at
+18:12, *"after I am worn out"*:
+
+> Rav Ḥisda says: After the skin had worn out [nitballa] and become full of
+> wrinkles, the skin once again became soft [nitadden] and her wrinkles
+> smoothed out, and Sarah's beauty returned to its place. *(Bava Metzia 87a)*
+
+The same page tells how gossips said the old couple had *"brought a foundling
+from the market"* — until *"the countenance of Isaac's face transformed and
+appeared exactly like that of Abraham"* (Bava Metzia 87a). The ancient
+readers cared, as Genesis 20 does, that no one could doubt whose son Isaac
+was.
+
+### Augustine: "Abimelech, whose lust could not harm Sarah's chastity"
+
+That is the heading Augustine's *City of God* gives the chapter (16.30):
+
+> Then Abraham did again at Gerar, with Abimelech the king of that city, what
+> he had done in Egypt about his wife, and received her back untouched in the
+> same way. On this occasion, when the king rebuked Abraham for not saying she
+> was his wife, and calling her his sister, he explained what he had been
+> afraid of, and added this further, "And yet indeed she is my sister by the
+> father's side, but not by the mother's"; for she was Abraham's sister by his
+> own father, and so near of kin. But her beauty was so great, that even at
+> that advanced age she could be fallen in love with. *(City of God 16.30)*
+
+In his *Reply to Faustus*, Augustine answers the charge about both kings
+together (§4 above has 22.34 and 22.36). Three more passages:
+
+> …the husband, in perfect assurance of the chaste attachment of his wife to
+> himself, and knowing her mind to be the abode of modest and virtuous
+> affection, called her his sister, without saying that she was his wife, lest
+> he himself should be killed, and his wife fall into the hands of strangers
+> and evil-doers: **for he was assured by his God that He would not allow her
+> to suffer violence or disgrace. Nor was he disappointed in his faith and
+> hope;** for Pharaoh, terrified by strange occurrences… restored her with
+> honor uninjured. Abimelech also did the same, after learning the truth in a
+> dream. *(Against Faustus 22.33)*
+
+> …he himself told the king, when he restored Sara, that she was his sister by
+> his father, and not by his mother. **And on this occasion he could not have
+> been led to tell a falsehood from fear, for the king knew that she was his
+> wife,** and was restoring her with honor, because he had been warned by God.
+> *(Against Faustus 22.35)*
+
+In 22.35 Augustine does not take *"my father's daughter"* literally. He holds
+that marriage between children of the same father was already unlawful, and
+reads *sister* as a kinswoman *"descended from his father"* — as Lot is called
+Abraham's *"brother"* (13:8). *City of God* 16.30, above, is looser.
+
+> …we regard the explanation already given of Abraham's conduct as the most
+> correct and unobjectionable; that our father Abraham avoided tempting God by
+> taking what measures he could for the preservation of his own life, and that
+> **he showed his hope in God by entrusting to Him the chastity of his wife.**
+> *(Against Faustus 22.37)*
+
+Augustine also reads the story as a figure of the Church, the bride kept
+untouched in a foreign land, to whom kings at last bring gifts as Abimelech
+did (22.38).
+
+## 13. "Saw… good… took": rulers in Genesis 6:2
+
+The handout's third section rests on readings gathered for Session 8, quoted
+in full there: the Targum and *Genesis Rabbah* 26:5 on **[the rabbis on
+Genesis 6:1–8](../../08-sons-of-god/texts/rabbinic-sources.html)**, and
+Gilgamesh on **[the neighbours](../../08-sons-of-god/texts/the-neighbors.html)**.
+The three quoted on the handout:
+
+> **The sons of the rulers** saw that the daughters of man were fair and they
+> took for themselves wives from whomever they chose [wanted].
+> *(Targum Onkelos, Genesis 6:2)*
+
+> "That they were fair [tovot]" – Rabbi Yudan said: The word is written tovot
+> [without vavs]. **When they would adorn a woman for her [marriage to her]
+> husband, the prominent man would enter and consort with her first, [before
+> her husband].** That is what is written: "That they were fair [tovot]" –
+> these are the unmarried girls. "They took for themselves wives from whomever
+> they chose" – **these are married women.** *(Genesis Rabbah 26:5)*
+
+> **Two-thirds of him are divine, and [one-third of him human,]**…
+> [Gilgamish] leaveth no [maid to her mother, nor] daughter to [hero], [(Nay),
+> nor a spouse to a husband] *(Gilgamesh, Tablet I, trans. R. Campbell
+> Thompson, 1928)*
+
+Session 8 laid out three readings of "the sons of God" — heavenly beings, the
+line of Seth, kings and nobles — and landed with Jude and 2 Peter on the first.
+The handout does not reopen that question. Its point holds on any of the
+three: after the garden, *saw… good… took* is what the powerful do, and the
+rabbis who read 6:2 as rulers heard in it exactly the danger Abram named.
+
+**Pharaoh's title.** From the Old Kingdom on, one of the five names in an
+Egyptian king's titulary was introduced by *sꜣ Rꜥ*, "Son of Re" — a king who
+was, by title, a son of a god.
+
+**Israel's own kings.** Samuel's warning about kingship turns on the verb
+*lāqaḥ*, "take," four times (1 Samuel 8:11, 13, 14, 16). David *saw* a woman
+*"very good-looking"* (*ṭôḇaṯ marʾeh məʾōḏ*), *sent* and *took* her (2 Samuel
+11:2–4), and then wrote to Joab: *"Station Uriah at the front in the thick of
+the battle and then withdraw from him so he will be cut down and killed"*
+(11:15). The prophet Nathan's parable puts the verb in the rich man's hand —
+*"he took the poor man's lamb"* (12:4).
+
+## 14. Are we reading in modern morality?
+
+The question was asked in antiquity, in both directions.
+
+**The charge.** Faustus the Manichaean, around 400, used both stories to
+attack the Old Testament: Abraham *"from avarice and greed, sold his wife Sara
+for the gratification of the kings Abimelech and Pharas"* (*Against Faustus*
+22.5; Augustine's answer is in §4 above).
+
+**The defence from the realities of the land.** The Talmud's *"Is she your
+wife? Is she your sister?"* (above) is the oldest form of the argument that
+Abraham read his surroundings correctly. *Genesis Rabbah* has him answer the
+king *"in accordance with their practice."* Augustine adds the theological
+half: Abraham *"concealed his being a husband… trusting to God to preserve his
+wife's purity,"* because *"if he had not provided against the danger as much as
+he could, he would have been tempting God rather than trusting in Him"*
+(*Against Faustus* 22.36; *City of God* 16.19). He goes further: Abraham
+*"was assured by his God that He would not allow her to suffer violence or
+disgrace. Nor was he disappointed in his faith and hope"* (22.33).
+
+**The defence from Scripture.** The Bible does not condemn every deception of
+a murderous ruler. The Hebrew midwives deceived Pharaoh (*"the Hebrew women are
+vigorous; they give birth before the midwife gets to them!"*), and *"God
+treated the midwives well"* (Exodus 1:19–20). Rahab hid the spies and sent
+the king's men the wrong way (Joshua 2:4–6), and the New Testament praises
+her twice: *"By faith Rahab the prostitute escaped the destruction of the
+disobedient because she welcomed the spies in peace"* (Hebrews 11:31; James
+2:25).
+
+**The unease.** The oldest retellings show the opposite instinct. *Jubilees*
+and Philo leave out the lie altogether (§2); the *Genesis Apocryphon* gives
+Abram a dream from heaven to justify it (§2); Josephus calls it a *"device"*
+(§2), and at Gerar *"the like dissimulation… out of fear"* (§12). Augustine
+reports readers *"who pay due honor to the Scriptures"*
+who thought Abraham *"denied his wife from fear of death, as Peter denied the
+Lord"* (*Against Faustus* 22.34). And the rabbis let Abimelech say, *"If it is
+money that you seek, here is money for you"* (*Genesis Rabbah* 52:12).
+
+**What the text itself does.** It never calls the plan a sin. It puts the
+accusations in the kings' mouths (12:18–19; 20:9). It shows the pagans fearing
+God (20:8), against Abraham's assumption (20:11). It gives Abraham his own
+words at last, and they are about his life, not about trusting God for hers
+(20:11–13). And in both chapters it makes God, not Abraham, the one who keeps
+Sarah: *"because of Sarai, Abram's wife"* (12:17); *"I did not allow you to
+touch her"* (20:6); *"because of Sarah, Abraham's wife"* (20:18, literally).
+
+
+---
+
+*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Genesis Rabbah from the Sefaria Midrash Rabbah (2022, CC BY); Midrash Tanhuma from S. A. Berman (CC BY); the Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC); Mishnah Avot from J. Kulp, Mishnah Yomit (CC BY); Targum Onkelos from the Metsudah Chumash (2009, CC BY-NC); Pirkei de Rabbi Eliezer from G. Friedlander (1916, public domain); Rashi from M. Rosenbaum and A. M. Silbermann (public domain, as labelled by Sefaria); Ramban from C. B. Chavel (CC BY); Chizkuni from E. Munk (CC BY); Maimonides on Avot from the Sefaria Community Translation (CC0); all via Sefaria. Original working translations (ours) of Radak (Hebrew, CC0), the Tur (Hanover 1838), Ralbag (Venice 1547), Abarbanel (Warsaw 1862) and Ambrose, De Abraham (ed. K. Schenkl, CSEL 32.1, 1897). Augustine, Reply to Faustus, trans. R. Stothert, and City of God, trans. M. Dods (NPNF, 1887, public domain); Calvin, Commentaries on Genesis, trans. J. King (1847, public domain), both via CCEL. The Genesis Apocryphon (1Q20) in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC/CACCHT Dead Sea Scrolls dataset, github.com/ETCBC/dss, CC BY-NC 4.0). Jubilees from R. H. Charles (1917); Gilgamesh from R. Campbell Thompson (1928); Philo, On Abraham, from C. D. Yonge (1854); Josephus from W. Whiston (1737); Pseudo-Eupolemus and Artapanus from E. H. Gifford's Eusebius (1903); Targum Pseudo-Jonathan from J. W. Etheridge (1862); all public domain. Paraphrased: the Zohar; U. Cassuto, From Adam to Noah (Hebrew 1944; English 1961).*
 
 [← Back to Session 13](../)
