@@ -69,6 +69,38 @@ build, so this file is for whoever builds the session, not for the class.
   Esther; *lāqaḥ* ×4 in 1 Samuel 8:11–16; *ḥăṭāʾâ gəḏōlâ* ×5; Psalm 105:14–15
   shares *yāḵaḥ*, *nāḡaʿ*, *nāḇîʾ* with Genesis 20.
 
+## David's third brief (2026-11-03)
+
+- **Cut the medieval Jewish sections from the readers sheet too.** Done:
+  Rashi, Ramban, Radak, Ralbag, the Ran, Abarbanel, the Tur, Chizkuni, Ibn
+  Ezra, Sforno, Bahya, the Zohar and Maimonides on Avot are gone from all three
+  sheets. Kept: the Mishnah, Talmud, Genesis Rabbah, the Targums, and the late
+  midrash collections *Tanhuma* and *Pirkei de Rabbi Eliezer* (dated on the
+  sheet as late compilations of older traditions). The Talmud's "do not rely on
+  a miracle" principle survives without the medieval voices that applied it.
+- **Keep/add Calvin and Luther** on the sheet. Calvin on Gen 20 added (King
+  1847, checked against CCEL today). Luther: no public-domain English for Gen
+  12–20 (LW is copyrighted; Lenker stops at the Flood), so an original working
+  translation from the Weimar Ausgabe (WA 42–43, public domain).
+- **Mention them in the handout only if ground-breaking and relevant to the
+  original hearers, within six pages.** Otherwise they are for David.
+- **Decision: neither goes on the handout.** Nothing in Calvin or Luther is
+  about how the first hearers heard the story. The closest candidates, ready
+  if David wants a line:
+  - Luther's reversal: on Gen 12 the plan is "from the firmest faith" (WA 42,
+    472); on Gen 20 "this fear was a sin… God himself does not excuse Abraham,
+    but accepts the king's excuse" (WA 43, 114).
+  - Luther on the setting: the king "by his tyranny had given occasion for
+    this lie… the common sin of kings" (WA 42, 489). His own judgement, not
+    evidence.
+  - Calvin on 20:11: "unjust to form a judgment so unfavourable of a people
+    whom he had not yet known."
+- **Luther provenance.** Weimar Ausgabe 42 (1911) and 43 (1912) on
+  archive.org; chapters 12–25 were printed in 1550 from students' notes (ed.
+  Veit Dietrich). The translation is ours. His anti-Jewish insults sit beside
+  several useful passages (WA 42, 471, 472, 479, 484, 485; WA 43, 117, 125,
+  132, 133); they are cut, and the sheet says so.
+
 ## The thread
 
 David's own question carries the lesson: *how did the man of the altars become

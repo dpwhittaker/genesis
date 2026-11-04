@@ -171,7 +171,7 @@ brother"'"* (20:13). On that account the request at Egypt's border was a
 standing arrangement, made when they left home. (Marriage to a half-sister is
 later forbidden in Leviticus 18:9, 11 and 20:17; the rabbis, who made Sarai the
 *"Iscah"* of 11:29, a daughter of Abram's brother Haran, read *sister* as
-*kinswoman*: *Megillah* 14a; Rashi on 11:29 and 20:12.)
+*kinswoman*: *Megillah* 14a.)
 
 *Sister* was also a word of love. The Song of Songs calls the bride *"my
 sister, my bride"* (4:9–12; 5:1), and Egyptian love songs of the New Kingdom
@@ -234,7 +234,7 @@ release you"* (Exodus 11:1).
 ### 14. "Because of Sarai, Abram's wife"
 
 *"Because of"* is ***ʿal-dəḇar***, literally "on the matter of" or "on the
-word of" — which is how the midrash and Rashi could read it as *"at Sarai's
+word of" — which is how the midrash could read it as *"at Sarai's
 word"* (on **[the readers' sheet](early-readers.html)**). Genesis 20 uses the
 same phrase twice: Abraham feared *"they will kill me **because of** my wife"*
 (20:11), and *"the LORD had caused infertility… **because** he took Sarah,

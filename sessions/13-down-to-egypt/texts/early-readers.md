@@ -14,114 +14,29 @@ doorstep came to fear that Pharaoh would kill him — and around the answer the
 story itself seems to give: that God kept his promise when Abram did not.
 
 **How to read it.** These are witnesses to how the passage was heard, not
-Scripture. Several medieval commentators explain Sarai's beauty "standing out"
-in Egypt with remarks about Egyptians' looks; those sentences are left out here,
-and marked […]. Dates: *Jubilees*, 2nd century BCE; the *Genesis Apocryphon*,
+Scripture. The sheet keeps to the earliest readers — the Second Temple
+writers, the rabbis of the Mishnah, Talmud and midrash, and the church fathers
+— with Calvin and Luther as two later Christian voices. The medieval Jewish
+commentators (Rashi, Ramban, Radak and the rest) are left out to keep it
+focused. Dates: *Jubilees*, 2nd century BCE; the *Genesis Apocryphon*,
 copied 1st century BCE; Philo of Alexandria, c. 20 BCE–50 CE; Josephus,
 *Antiquities*, 93–94 CE; the Mishnah (including *Pirkei Avot*), c. 200 CE;
 *Genesis Rabbah*, c. 5th century, though its sages taught in the 2nd–4th;
 Targum Onkelos, 2nd–3rd century; Augustine, *Against Faustus* c. 400 and *City of God* 413–426; Ambrose,
 *On Abraham*, c. 380s; *Midrash Tanhuma*, 5th–9th century; the Babylonian
-Talmud, edited c. 500–600; *Pirkei de Rabbi Eliezer*, 8th–9th century; Rashi
-(1040–1105); Radak, David Kimhi (c. 1160–1235); Ramban, Moses Nachmanides
-(1194–1270); the Zohar, late 13th century; Ralbag, Gersonides (1288–1344); the
-Ran, Nissim of Gerona (d. c. 1376); Abarbanel (1437–1508); Calvin, *Genesis*
-(1554).
+Talmud, edited c. 500–600; *Pirkei de Rabbi Eliezer*, 8th–9th century (late, but
+gathering older traditions); Luther, *Lectures on Genesis*, 1535–45; Calvin,
+*Genesis* (1554).
 
-**Four answers to "why afraid now?"** The readers give four, often more than
-one at once: **Egypt was more dangerous** than Canaan (§1); **God had not sent
-him there** (§1, the Ran); **God had warned him** (§2, the *Genesis
-Apocryphon*); and **it was a trial**, which he passed (§3). On whether the plan
-was a sin they divide sharply (§4).
+**"Why afraid now?"** The earliest readers give two answers: **God had
+warned him** (§1, the *Genesis Apocryphon*), and **it was a trial**, which he
+passed (§2). Two more come from the text itself and are on the handout: the
+danger was real, and no word from God sent him to Egypt. On whether the plan
+was a sin, the readers divide (§3).
 
 ---
 
-## 1. "More fearful for her now than before"
-
-### Ramban asks the question
-
-> I do not know why Abraham was more fearful for her now than before. And if we
-> say, as Rashi explains, that it was because the Egyptians [were different in
-> appearance], now, to Abimelech, king of the Philistines, he also said so, he
-> as well as Isaac, who lived in that land by command of G-d. Perhaps the
-> Canaanites in that generation were steeped in idolatry but restrained from
-> unchastity more than the Egyptians and the Philistines. But this is not
-> correct. It is possible that Abraham and Sarah had no fear until they came
-> into a royal city for it was their custom to bring the king a very beautiful
-> woman and to slay her husband through some charge they would contrive against
-> him.
->
-> It appears to me correct that such was their procedure from the time they
-> left Haran. At every place he would say, "She is my sister," for so Abraham
-> said, *And it came to pass, when G-d caused me to wander from my father's
-> house, etc.* Scripture, however, mentions it only concerning those places
-> where something happened to them on account of it. Thus Abraham now alerted
-> Sarah as he had charged her from the beginning. Isaac, on the other hand, was
-> not afraid in his country and in his city. Only when he came to the land of
-> the Philistines did he adopt his father's way. *(Ramban on 12:11–13)*
-
-Ramban names Rashi's explanation in order to reject it (the bracket replaces
-Rashi's words about Egyptians' looks). He gives two answers of his own: the
-danger of a *royal* city, and the standing arrangement Abraham describes in
-20:13. Compare **Chizkuni** (13th century) on 12:12: *"The Egyptian laws
-respected the inviolability of a man's wife. If they wanted to get hold of his
-wife, their only legal way was to kill the husband on some charge."*
-
-### The fear he had at Shechem
-
-Ramban's comment on 12:6, quoted last week, is the other half of his answer:
-
-> He passed to the place of Shechem while the Canaanite, that bitter and
-> impetuous nation, was yet in the land, and Abram feared him. Therefore he did
-> not build an altar to G-d. But when he came to the vicinity of Shechem at the
-> oak of Moreh, G-d appeared to him and gave him the land, and as a result his
-> fear departed from him for he was already assured in the land that I will
-> show thee, and then he built an altar to G-d in order to worship Him openly.
-> *(Ramban on 12:6)*
-
-So for Ramban, Abram was not fearless in Canaan. He was afraid until God
-appeared, and the altars came after the appearing.
-
-### The Ran: Canaan by command, Egypt of his own accord
-
-The sharpest answer is known only through Don Isaac Abarbanel, who reports the
-Ran (Nissim of Gerona, 14th century). The Ran's own text has not been found on
-Sefaria; this is an original working translation of Abarbanel's Hebrew (Warsaw,
-1862, public domain):
-
-> The Ran wrote that he did not worry about his wife in the land of Canaan,
-> because he had come there by God's command, and "what can a man do to him?"
-> But in the land of Egypt, where he went of his own accord, it was fitting that
-> he fear for his life from the chances of the time. *(Abarbanel on 12:10)*
-
-> כָּתַב הָרַ"ן שֶׁלֹּא חָשַׁשׁ לִסְפֵק אִשְׁתּוֹ בְּאֶרֶץ כְּנַעַן לְפִי שֶׁבָּא שָׁם בְּמִצְוַת הַשֵּׁם וּמַה יַּעֲשֶׂה אָדָם לוֹ אֲבָל בְּאֶרֶץ מִצְרַיִם שֶׁהָלַךְ מִדַּעְתּוֹ וְהָיָה רָאוּי שֶׁיִּירָא לְנַפְשׁוֹ מִן הַמִּקְרִים הַזְּמַנִּיִּים
-
-*"What can a man do to him"* echoes Psalm 118:6: *"The LORD is on my side; I
-am not afraid. What can people do to me?"*
-
-### He did not know Egypt
-
-Abarbanel's own answer, and Radak's: Abram did not know what Egypt was like
-until he came near it, and *"had he known this from the start, he would not
-have gone to Egypt; he would have endured the famine rather than leave his
-wife unprotected"* (Radak on 12:12, our translation from the Hebrew, CC0).
-Abarbanel reads *"as he approached Egypt"* (12:11) the same way: *"then the
-worry arose."*
-
-### A confidence that was not fear
-
-The Zohar (late 13th century) keeps both sides of the argument on one page. In
-one voice, Rabbi Judah says that because Abram went down to Egypt without God's
-leave — *"for nowhere is it written that God told Abram to go down"* — his
-descendants were enslaved there, and he was anxious about Sarai all that night.
-In another, Rabbi Yesa asks why a man who knew Egypt's reputation did not turn
-back, and answers that Abram saw the Shekhinah, the divine presence, with Sarai,
-and was confident. (Paraphrased: the English Soncino translation of 1933 may
-still be in copyright in the United States.)
-
----
-
-## 2. The oldest answers: a dream, and silence
+## 1. The oldest answers: a dream, and silence
 
 ### The *Genesis Apocryphon*
 
@@ -403,7 +318,7 @@ different way. Genesis itself smooths nothing.
 
 ---
 
-## 3. The famine: a trial
+## 2. The famine: a trial
 
 ### "He did not complain"
 
@@ -413,22 +328,6 @@ different way. Genesis itself smooths nothing.
 > name great" (Genesis 12:2). When he left [his homeland], famine confronted
 > him, but he did not complain and he did not become indignant. Rather, "Abram
 > descended to Egypt to sojourn there." *(Genesis Rabbah 40:2)*
-
-> A FAMINE IN THE LAND — in that land only to test him whether he would take
-> exception to God's commands in that He had bidden him to go to the land of
-> Canaan and now forced him to leave it. *(Rashi on 12:10, from Pirkei de Rabbi
-> Eliezer 26)*
-
-For Rashi, God *"forced him to leave"*: the descent belongs to the test, and is
-not a sin. Radak says the same, and puts the temptation into words (our
-translation from the Hebrew):
-
-> This is one of the trials with which God tried Abraham our father; and he
-> stood firm in all of them, and did not question the Holy One, blessed be He,
-> saying: "Yesterday He told me, 'In you all the families of the earth shall be
-> blessed,' and today there is famine in the land where I live, so that I must
-> leave it for another place." Rather, he accepted everything in love.
-> *(Radak on 12:10)*
 
 ### The ten trials
 
@@ -451,10 +350,7 @@ passage:
 > would not approach her. *(Pirkei de Rabbi Eliezer 26)*
 
 The words in brackets are an editor's emendation; the first printed editions
-read *"But in accordance with her counsel he did not approach her."* Maimonides,
-listing the trials, calls the famine *"a great test"* and the taking of Sarah
-*"the injustice (ḥamas) of the Egyptians towards him"* — a wrong done to Abram,
-not by him (*Commentary on Avot* 5:3).
+read *"But in accordance with her counsel he did not approach her."*
 
 ### Ten famines
 
@@ -478,77 +374,22 @@ the land in a famine: only when wheat cannot be bought at all.
 > Abram, nevertheless, retained in his mind possession of the land promised unto
 > him. *(Calvin on 12:10)*
 
-### Ralbag: a commandment is for life
-
-> Do you not see that Abraham, though God had already promised him success, was
-> moved by the famine in Canaan to go to Egypt? He was not held back by God's
-> command to dwell in Canaan, for God's commandment exists only to do a person
-> good, not that he should die because of it. *(Ralbag on 12:10, first lesson;
-> our translation from the Hebrew, Venice 1547)*
-
-Abarbanel argues the same from Leviticus 18:5: the commandments are given that
-a person *"shall live by them,"* not die by them.
-
 ---
 
-## 4. Was the plan a sin?
-
-### Ramban: "a great sin"
-
-> Know that Abraham our father unintentionally committed a great sin by
-> bringing his righteous wife to a stumbling-block of sin on account of his fear
-> for his life. He should have trusted that G-d would save him and his wife and
-> all his belongings for G-d surely has the power to help and to save. His
-> leaving the Land, concerning which he had been commanded from the beginning,
-> on account of the famine, was also a sin he committed, for in famine G-d would
-> redeem him from death. It was because of this deed that the exile in the land
-> of Egypt at the hand of Pharaoh was decreed for his children. In the place of
-> justice, there is wickedness and sin. *(Ramban on 12:10)*
-
-*"Unintentionally"* is *bišḡāḡâ*, "in error." The tie between this episode and
-Israel's slavery is Ramban's own: the Talmud gives three other reasons for the
-servitude, all from Genesis 14–15 (*Nedarim* 32a). Ramban also refuses the
-half-sister defence of 20:12: *"Even if it were true that she was his sister
-and his wife, nevertheless when they wanted to take her as a wife and he told
-them, She is my sister, in order to lead them astray, he already committed a
-sin towards them… and it no longer mattered at all whether the thing was true
-or false!"* (on 20:12).
-
-### The objection: one who passes a trial is no sinner
-
-According to Abarbanel, the Ran answered Ramban directly (our translation):
-
-> Our sages counted his leaving Canaan for Egypt because of the famine among
-> the trials. It is well known that "the LORD tests the righteous" (Ps 11:5);
-> one who stands firm in his trial ought not to be called a sinner, and far be
-> it from God to test Abraham in order to make him stumble. And had Abraham
-> sinned in the matter of his wife, he would not have repeated his folly and
-> committed that same sin when he came to Abimelech king of the Philistines; and
-> Isaac his son did the same. *(Abarbanel on 12:10)*
+## 3. Was the plan a sin?
 
 ### Prudence: one does not rely on a miracle
 
-> [He] did not rely on the promise God had made him, for he said, "Perhaps sin
-> will cause [it to be withdrawn]." So too Jacob our father was afraid after
-> God's promise. And so it is right for every righteous person not to rely on a
-> miracle in a place of danger, but to guard himself by every means he can…
-> And so we see with Samuel the prophet: when he went on God's errand and was
-> afraid of Saul, and said, "Saul will hear of it and kill me" (1 Sam 16:2), God
-> even praised his fear. He did not tell him, "Do not be afraid, he will not
-> kill you," but said, "Take a heifer with you." *(Radak on 12:12; our
-> translation from the Hebrew, CC0)*
-
-The Talmud's principle is *"A person should never stand in a place of danger
-saying that they on High will perform a miracle for him"* (*Shabbat* 32a), and
-God's answer to Samuel is its standard example (*Kiddushin* 39b). Jacob's fear
-of Esau after God's promise is the other: *"Lest a transgression that I might
-have committed after God made His promise to me will cause God to revoke His
-promise"* (*Berakhot* 4a). The Tur (14th century) answers Ramban outright:
-*"It does not seem to be a sin for Abraham to say of Sarah 'she is my sister'.
-On the contrary, I argue in his favour: he did not want to rely on a miracle"*
-(*Tur HaArokh* on 12:10, our translation). Ralbag goes furthest: to let himself
-die in the famine rather than risk Sarah's disgrace would have been *"foolish
-piety"* (third lesson on 12:10, citing *Sotah* 21b).
+The Talmud never discusses Abram's plan, but it states the principle later
+readers used to defend it: *"A person should never stand in a place of danger
+saying that they on High will perform a miracle for him"* (*Shabbat* 32a). Its
+standard example is Samuel (*Kiddushin* 39b). Sent by God to anoint David,
+Samuel said, *"Saul will hear about it and kill me!"* — and God did not tell
+him not to be afraid. He gave him a cover story: *"Take a heifer with you and
+say, 'I have come to sacrifice to the LORD'"* (1 Samuel 16:2). Jacob, after
+God's promise, still feared Esau: *"Lest a transgression that I might have
+committed after God made His promise to me will cause God to revoke His
+promise"* (*Berakhot* 4a).
 
 ### Augustine: he told no lie
 
@@ -620,9 +461,64 @@ And on 12:15: *"Although Abram had sinned by fearing too much and too soon, yet
 the event teaches, that he had not feared without cause: for his wife was taken
 from him and brought to the king."*
 
+
+### Luther: "from the firmest faith"
+
+Luther lectured on Genesis from 1535 to 1545. These chapters were printed in
+1550, after his death, from students' notes; there is no public-domain
+English, so the translation here is ours, from the Latin of the Weimar
+edition. He states the problem bluntly:
+
+> This passage has given the gravest offence to all the Fathers and Doctors,
+> because Abraham not only lies but even drives his wife to lie. Yet the lie
+> can perhaps be excused. What cannot be excused is that he knowingly and
+> willingly exposes his wife to the danger of adultery, and by this lie invites
+> the Egyptians to adultery, men who might perhaps have kept their hands off a
+> married woman. Now, hearing that she is free, they think she can be carried
+> off without sin. *(WA 42, 470)*
+
+He reports the "milder" view — *"a sin of weakness"* — and then gives his
+own, the most favourable reading on this sheet besides Ambrose's:
+
+> But another thought occurs to me. I would hold not only that Abraham did not
+> sin and that his faith did not waver, but I would judge that this very plan
+> came from the firmest faith and from the Holy Spirit… So although he is
+> certain that God will do what he promised even if he is killed in Egypt, he
+> still feels that God must not be put to the test. He therefore looks for
+> every means of safety… "So, my Sarah, do not say I am your husband; say I am
+> your brother. So I shall live by your kindness. And you must not doubt: you
+> will feel the Lord's help, so that you suffer nothing unworthy of you."
+> *(WA 42, 472)*
+
+That is Augustine's reading — trust God for her purity, and do not tempt him
+— pressed as far as it will go. Luther also calls the *"officious"* lie, told
+to protect someone from violence, *"improperly called a lie; rather it is a
+virtue and an outstanding prudence"* (WA 42, 470–71), and credits Sarah with
+*"outstanding"* faith for agreeing (473).
+
+Two points of his bear on the session's question about the realities of the
+land. He asks whether Abraham's suspicion was itself a sin: *"can Abraham be
+excused for suspecting such evil of the Egyptians, whom he did not yet
+know?… He takes them for tyrants, given over to lust and ready to kill"*
+(474). And when Pharaoh rebukes him, Luther puts part of the blame on the
+throne:
+
+> …so that the king came to see that **he himself, by his tyranny, had given
+> occasion for this lie.** Had it been safe to say how things really stood,
+> Abraham would certainly not have lied… For this is the common sin of kings:
+> in trying to establish their authority they usually fall into tyranny and
+> become too harsh… A ruler's duty is to be a terror to the wicked and a
+> protection to the good. Here the opposite happens: he rules in such a way
+> that good Abraham is forced to fear the worst and does not think himself
+> safe if he tells the truth. *(WA 42, 489)*
+
+In the same lecture he praises the Egyptians' *"remarkable humanity"* and
+reads Pharaoh as meaning *"to keep her as a wife,"* not to abuse her (481,
+484). On Genesis 20 he changes his mind about Abraham (§11 below).
+
 ---
 
-## 5. "Now I know that you are a beautiful woman"
+## 4. "Now I know that you are a beautiful woman"
 
 > He was together with her all those years, and only now he says to her:
 > "Behold, I know now that you are a woman of fair appearance"? The explanation
@@ -660,7 +556,7 @@ mentions only him.
 
 ---
 
-## 6. Sarai in Pharaoh's house
+## 5. Sarai in Pharaoh's house
 
 ### Her prayer, and the angel
 
@@ -676,21 +572,11 @@ mentions only him.
 > away from her. *(Genesis Rabbah 41:2)*
 
 The reading rests on 12:17's *ʿal-dəḇar śāray*, "because of Sarai," which can
-also mean "at the word of Sarai." Rashi: *"at her orders: she said to the angel
-'Smite' and he smote."* In this telling Sarai is the one who tells the truth.
+also mean "at the word of Sarai." In this telling Sarai is the one who tells the truth.
 In *Tanhuma* (*Lekh Lekha* 5) Abram weeps and prays too: *"Master of the
 Universe, is this to be my reward for my abiding faith in You?… do not put my
 trust in You to shame"* — the frightened man and the praying man are the same
 man.
-
-### Who was to blame?
-
-Ramban reads the verses as putting the lie on Abram alone: *"Sarah did not
-obligate herself to say so… They did not ask them at all whether she is his
-wife or his sister, and she remained silent… It was Abraham himself who told
-them that she is his sister."* Pharaoh therefore rebukes Abram, *"but he did not
-at all accuse the woman"* (on 12:11–13). Chizkuni and the *Kli Yakar* go the
-other way with Pharaoh: Sarai told him she was married, and he ignored her.
 
 ### "For just one night"
 
@@ -703,18 +589,7 @@ was taken, it was Passover night,"* and connects the plagues to Exodus 11:1,
 
 ---
 
-## 7. "What is this you have done to me?"
-
-Ramban hears the plagues' surprise in Pharaoh's question, like the brothers'
-*"What is this that G-d hath done unto us?"* (42:28), and reads the silence
-that follows as fear:
-
-> Or it may be, as our Rabbis say, that Pharaoh was smitten with a certain skin
-> disease which is aggravated by intimacy with a woman. Therefore he suspected
-> that perhaps she is Abraham's wife, and so he said to him with uncertainty,
-> What is this that thou hast done unto me?, in order to draw the truth from
-> him… But Abraham remained silent and did not answer him a word out of his
-> great fear. *(Ramban on 12:18)*
+## 6. "What is this you have done to me?"
 
 Ambrose made Pharaoh a witness to the natural law: *"No wonder a barbarian knew
 the law of nature… No wonder, then, that this Egyptian king, who did not fear
@@ -733,16 +608,12 @@ you do such a thing?* (*From Adam to Noah*, on 3:13; described, not quoted).
 
 ---
 
-## 8. The gifts, and Hagar
+## 7. The gifts, and Hagar
 
-On *"so that it may go well for me because of you"* (12:13), Rashi says: *"they
-may give me presents."* Radak and Abarbanel refuse that reading: the "good,"
-Radak says, *"is that they would not kill him… Far be it from him to gain
-honour through her disgrace, for her disgrace would be his disgrace"* (our
-translation). Ralbag sees God's irony in it: *"Sarah's beauty, which Abram
-feared would be the instrument of his death, God made the instrument of his
-protection there and of his prospering"* (fourth lesson on 12:10, our
-translation).
+*"So that it may go well for me because of you"* (12:13) comes true in the
+narrator's own words: *"he did treat Abram well on account of her"* (12:16).
+*Genesis Rabbah* 40:4 (§4 above) read it as Abram becoming *"subordinate to
+her."* The gifts had a long tail:
 
 > Rabbi Shimon ben Yoḥai said: Hagar was Pharaoh's daughter. When Pharaoh saw
 > the [miraculous] acts that were done on Sarah's behalf in his palace, he took
@@ -763,7 +634,7 @@ is my sister'"* (*Genesis Rabbah* 51:6).
 
 ---
 
-## 9. "Go and pave the way before your descendants"
+## 8. "Go and pave the way before your descendants"
 
 > Rabbi Pinḥas said in the name of Rabbi Hoshaya the Great: The Holy One
 > blessed be He said to Abraham our forefather: 'Go and pave the way before your
@@ -798,24 +669,8 @@ is my sister'"* (*Genesis Rabbah* 51:6).
 > his journeys" (Genesis 13:3); in Israel's regard it is written: "These are the
 > journeys of the children of Israel" (Numbers 33:1). *(Genesis Rabbah 40:6)*
 
-The list has no plagues; Ramban, *Pirkei de Rabbi Eliezer* and Bahya add them.
-Ramban's version (quoting the midrash as *"Go forth and tread out a path for
-your children!"*):
-
-> Now Abraham went down to Egypt on account of the famine to dwell there in
-> order to keep himself alive in the days of the drought, but the Egyptians
-> oppressed him for no reason [and attempted] to take his wife. The Holy One,
-> blessed be He, avenged their cause with great plagues, and brought him forth
-> from there with cattle, with silver, and with gold, and Pharaoh even commanded
-> his men to escort them from the land. He thereby alluded to Abraham that his
-> children would go down to Egypt on account of the famine to dwell there in the
-> land, and the Egyptians would do them evil and take the women from them, just
-> as Pharaoh said, And every daughter ye shall save alive, but the Holy One,
-> blessed be He, would avenge their cause with great plagues until He would bring
-> them forth with silver and gold, sheep and oxen, very rich in cattle, with the
-> Egyptians pressuring to send them out of the land. Nothing was lacking in all
-> the events that happened to the patriarch that would not occur to the
-> children. *(Ramban on 12:10)*
+The list has no plagues; *Pirkei de Rabbi Eliezer* adds them, setting the
+night Sarai was taken on Passover night (§5 above).
 
 *Tanhuma* states the principle in one line: *"the Holy One, blessed be He, gave
 Abraham a sign that whatever happened to him would likewise happen to his
@@ -826,24 +681,20 @@ cites that psalm at 12:17.
 
 ---
 
-## 10. Back to the altar
+## 9. Back to the altar
 
-> AND HE WENT ON HIS JOURNEYS — When he returned from Egypt to the land of
-> Canaan he went and lodged in the same inns as he had stayed when he travelled
-> to Egypt. This teaches you good manners: that one should not change his inn…
-> Another interpretation: on his return he paid the debts he had previously
-> incurred. *(Rashi on 13:3, from Arakhin 16b and Genesis Rabbah 41:3)*
+> "He went on his journeys" – on the same journeys [routes] that he went [to
+> Egypt], he returned. Rabbi Elazar ben Rabbi Menaḥem said: He went to pay his
+> credit debts. *(Genesis Rabbah 41:3)*
 
-Ibn Ezra: *"He came unto the place of the altar to give thanks to God for
-ensuring his safe return"* (on 13:4). Sforno: he had to travel slowly with the
-flocks, *"even though he wanted to return quickly to the site of the altar"*
-(on 13:2). Calvin: *"he then also began anew to call upon the name of the Lord:
+The edition explains: he had been given credit at inns on the way down, and
+went back the same road to pay it. Calvin: *"he then also began anew to call upon the name of the Lord:
 whereby we may learn, that the holy man was always like himself in worshipping
 God"* (on 13:3–4).
 
 ---
 
-## 11. The New Testament, and "Fear not"
+## 10. The New Testament, and "Fear not"
 
 **The New Testament never mentions this episode.** Hebrews 11 goes from the
 call (11:8) to Abraham living *"as a foreigner in the promised land"* (11:9),
@@ -857,7 +708,7 @@ and have no fear in doing so"*), but *"calling him lord"* comes from Genesis
 readers did not connect it with Egypt. *Genesis Rabbah* 44:4 gives three fears
 Abram might have had after the war of chapter 14 — that he had killed an
 innocent man, that the kings' sons would come for revenge, that he had used up
-his reward — and Ramban two: the kings, and dying childless. The sequence
+his reward. The sequence
 (fear in 12, *"Fear not"* in 15) is ours, not theirs.
 
 ---
@@ -866,11 +717,10 @@ his reward — and Ramban two: the kings, and dying childless. The sequence
 
 The session reads Genesis 20 beside chapter 12, out of order, because there
 the story is told again with the speeches left in. This part gathers what the
-ancient readers said about it. To keep it focused, it stays with the ancient
-witnesses — the Second Temple writers, the rabbis of late antiquity, and
-Augustine — and leaves the medieval commentators aside.
+ancient readers said about it — the Second Temple writers, the rabbis of late
+antiquity, and Augustine — with Calvin and Luther after them.
 
-## 12. The second telling among the ancient readers
+## 11. The second telling among its readers
 
 ### *Jubilees*: Gerar without the story
 
@@ -1089,7 +939,7 @@ That is the heading Augustine's *City of God* gives the chapter (16.30):
 > that advanced age she could be fallen in love with. *(City of God 16.30)*
 
 In his *Reply to Faustus*, Augustine answers the charge about both kings
-together (§4 above has 22.34 and 22.36). Three more passages:
+together (§3 above has 22.34 and 22.36). Three more passages:
 
 > …the husband, in perfect assurance of the chaste attachment of his wife to
 > himself, and knowing her mind to be the abode of modest and virtuous
@@ -1122,7 +972,99 @@ Augustine also reads the story as a figure of the Church, the bride kept
 untouched in a foreign land, to whom kings at last bring gifts as Abimelech
 did (22.38).
 
-## 13. "Saw… good… took": rulers in Genesis 6:2
+### Calvin on Gerar: "once more strikes his foot against the same stone"
+
+Calvin (1554) is harder on Abraham the second time:
+
+> But Abraham, forgetful of the great danger which had befallen him in Egypt,
+> once more strikes his foot against the same stone; although the Lord had
+> purposely chastised him, in order that the warning might be useful to him,
+> throughout his whole life… For Abraham did not, for the sake of providing for
+> his own safety prostitute his wife, (as impious men cavil.) But, as he had
+> before been anxious to preserve his life, till he should receive the seed
+> divinely promised to him; so now, seeing his wife with child, in the hope of
+> enjoying so great a blessing, he thought nothing of his wife's danger…
+> Therefore if we thoroughly weigh all things, **he sinned through unbelief, by
+> attributing less than he ought to the providence of God.** *(Calvin on 20:2)*
+
+Calvin assumes Sarah was already pregnant at Gerar, which Genesis does not
+say; his own 1847 editor added, *"There seems too much of special pleading in
+the reasoning of Calvin, both on this occasion, and on that referred to… in
+the twelfth chapter."*
+
+On the *"great sin"* (20:9) he draws the point about the pagan king:
+
+> It is, however to be noted, that adultery is here called a great sin;
+> because it binds not one man only, but a whole people, as in a common crime.
+> **The king of Gerar could not indeed have spoken thus, had he not
+> acknowledged the sacred right of marriage.** But, at the present time,
+> Christians — at least they who boast of the name — are not ashamed jocularly
+> to extenuate so great a crime, from which even a heathen shrinks with the
+> greatest horror. *(Calvin on 20:9)*
+
+And on *"no one fears God in this place"* (20:11), he grants Abraham's
+experience of the world and still faults the judgment:
+
+> With regard to his suspicion; although he had everywhere perceived that a
+> monstrous licentiousness prevailed; **it was, nevertheless, unjust to form a
+> judgment so unfavourable of a people whom he had not yet known; for he
+> supposes them all to be homicides.** *(Calvin on 20:11)*
+
+On *"she is indeed my sister"* (20:12): *"although he did not lie in words,
+yet with respect to the matter of fact, his dissimulation was a lie, by
+implication."* And on *"he is a prophet"* (20:7), the word *"is put for a
+chosen man, and one who is familiar with God."*
+
+### Luther on Gerar: "God himself does not excuse Abraham"
+
+Luther (our translation from the Weimar Latin; see §3) begins where the
+Talmud did, with the fear:
+
+> Abraham, fearing for his life, makes up a lie in this new lodging and calls
+> Sarah his sister. Why? Because God wants to teach us that even the holiest
+> fathers had human emotions and passions, so that we do not judge them… to
+> have been stones or rocks… So Moses portrays him as a man, and he does it for
+> our comfort. **Since he had no definite word from heaven about keeping his
+> wife safe, he does what reason advises.** *(WA 43, 104–5)*
+
+He traces the fear to Sodom, which Abraham had just watched burn: *"If in
+this blessed land… there was so much godlessness and crime, then wherever I
+go I shall find godless Sodomites, murderers and adulterers"* (107). But
+Gerar was not Sodom:
+
+> God shows him that the citizens of Gerar are not as wicked as those of
+> Sodom… So he was one of the holy kings… This thought, or temptation, had
+> troubled him badly: warned by the Sodomites' example, he had been driven to
+> conclude that the whole world was lost and without the fear of God… **Where
+> he feared most, there he finds the most innocent and truly holy people.**
+> *(WA 43, 112)*
+
+And having called the plan in Egypt an act of faith, he now reverses himself,
+on the strength of the story's own details:
+
+> Abraham and Sarah are accused by a holy king. So either the king is lying,
+> or Abraham and Sarah committed a sin. I answer: the saints, however great,
+> are not always to be excused from sin… **First, then, this fear was a sin.
+> And, as happens, another sin follows from it: he lies, and teaches his wife
+> to lie.** But in the saints these sins are venial… **This is also proved by
+> the fact that God himself does not excuse Abraham, but accepts the king's
+> excuse.** *(WA 43, 114)*
+
+*"Every place we go"* (20:13), he adds, *"is evidence of great weakness and
+enormous fear"* (130). Luther reads Abimelech as a believer who had learned of
+God from Shem, and the story as proof *"that the Gentiles too belong to
+Abraham's church, even if they are not circumcised"*: *"the impenitent
+Sodomites fall and perish, but Gerar is converted"* (118). On the *"covering
+of the eyes"* (20:16) he takes it as the king's testimony that he had not
+touched her, and admits the idiom is lost: *"When the things themselves and
+the use of those things perish, the words can no longer be understood"*
+(132).
+
+*A caution.* These lectures contain contemptuous remarks about Jewish
+interpreters, several of them beside the passages quoted here. They are left
+out, not softened.
+
+## 12. "Saw… good… took": rulers in Genesis 6:2
 
 The handout's third section rests on readings gathered for Session 8, quoted
 in full there: the Targum and *Genesis Rabbah* 26:5 on **[the rabbis on
@@ -1164,14 +1106,14 @@ the battle and then withdraw from him so he will be cut down and killed"*
 (11:15). The prophet Nathan's parable puts the verb in the rich man's hand —
 *"he took the poor man's lamb"* (12:4).
 
-## 14. Are we reading in modern morality?
+## 13. Are we reading in modern morality?
 
 The question was asked in antiquity, in both directions.
 
 **The charge.** Faustus the Manichaean, around 400, used both stories to
 attack the Old Testament: Abraham *"from avarice and greed, sold his wife Sara
 for the gratification of the kings Abimelech and Pharas"* (*Against Faustus*
-22.5; Augustine's answer is in §4 above).
+22.5; Augustine's answer is in §3 above).
 
 **The defence from the realities of the land.** The Talmud's *"Is she your
 wife? Is she your sister?"* (above) is the oldest form of the argument that
@@ -1194,13 +1136,21 @@ disobedient because she welcomed the spies in peace"* (Hebrews 11:31; James
 2:25).
 
 **The unease.** The oldest retellings show the opposite instinct. *Jubilees*
-and Philo leave out the lie altogether (§2); the *Genesis Apocryphon* gives
-Abram a dream from heaven to justify it (§2); Josephus calls it a *"device"*
-(§2), and at Gerar *"the like dissimulation… out of fear"* (§12). Augustine
+and Philo leave out the lie altogether (§1); the *Genesis Apocryphon* gives
+Abram a dream from heaven to justify it (§1); Josephus calls it a *"device"*
+(§1), and at Gerar *"the like dissimulation… out of fear"* (§11). Augustine
 reports readers *"who pay due honor to the Scriptures"*
 who thought Abraham *"denied his wife from fear of death, as Peter denied the
 Lord"* (*Against Faustus* 22.34). And the rabbis let Abimelech say, *"If it is
 money that you seek, here is money for you"* (*Genesis Rabbah* 52:12).
+
+**Two later voices.** Calvin and Luther land, in the end, on the same side.
+Calvin grants that Abraham *"had everywhere perceived that a monstrous
+licentiousness prevailed,"* but calls it *"unjust to form a judgment so
+unfavourable of a people whom he had not yet known"* (on 20:11). Luther first
+defends the plan as faith, and blames the king's *"tyranny"* for making the
+truth unsafe (§3); then, at Gerar, he reverses himself because *"God himself
+does not excuse Abraham, but accepts the king's excuse"* (§11).
 
 **What the text itself does.** It never calls the plan a sin. It puts the
 accusations in the kings' mouths (12:18–19; 20:9). It shows the pagans fearing
@@ -1213,6 +1163,6 @@ touch her"* (20:6); *"because of Sarah, Abraham's wife"* (20:18, literally).
 
 ---
 
-*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Genesis Rabbah from the Sefaria Midrash Rabbah (2022, CC BY); Midrash Tanhuma from S. A. Berman (CC BY); the Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC); Mishnah Avot from J. Kulp, Mishnah Yomit (CC BY); Targum Onkelos from the Metsudah Chumash (2009, CC BY-NC); Pirkei de Rabbi Eliezer from G. Friedlander (1916, public domain); Rashi from M. Rosenbaum and A. M. Silbermann (public domain, as labelled by Sefaria); Ramban from C. B. Chavel (CC BY); Chizkuni from E. Munk (CC BY); Maimonides on Avot from the Sefaria Community Translation (CC0); all via Sefaria. Original working translations (ours) of Radak (Hebrew, CC0), the Tur (Hanover 1838), Ralbag (Venice 1547), Abarbanel (Warsaw 1862) and Ambrose, De Abraham (ed. K. Schenkl, CSEL 32.1, 1897). Augustine, Reply to Faustus, trans. R. Stothert, and City of God, trans. M. Dods (NPNF, 1887, public domain); Calvin, Commentaries on Genesis, trans. J. King (1847, public domain), both via CCEL. The Genesis Apocryphon (1Q20) in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC/CACCHT Dead Sea Scrolls dataset, github.com/ETCBC/dss, CC BY-NC 4.0). Jubilees from R. H. Charles (1917); Gilgamesh from R. Campbell Thompson (1928); Philo, On Abraham, from C. D. Yonge (1854); Josephus from W. Whiston (1737); Pseudo-Eupolemus and Artapanus from E. H. Gifford's Eusebius (1903); Targum Pseudo-Jonathan from J. W. Etheridge (1862); all public domain. Paraphrased: the Zohar; U. Cassuto, From Adam to Noah (Hebrew 1944; English 1961).*
+*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Genesis Rabbah from the Sefaria Midrash Rabbah (2022, CC BY); Midrash Tanhuma from S. A. Berman (CC BY); the Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC); Mishnah Avot from J. Kulp, Mishnah Yomit (CC BY); Targum Onkelos from the Metsudah Chumash (2009, CC BY-NC); Pirkei de Rabbi Eliezer from G. Friedlander (1916, public domain); all via Sefaria. Original working translations (ours) of Ambrose, De Abraham (ed. K. Schenkl, CSEL 32.1, 1897). Luther, Lectures on Genesis (given 1535–45; chapters 12–25 first printed at Nuremberg in 1550 from students' notes, ed. V. Dietrich), in an original working translation from the Latin of D. Martin Luthers Werke (Weimar), vol. 42 (1911) and vol. 43 (1912), public domain, cited as WA volume and page (scans at archive.org/details/werkekritischege42luthuoft and archive.org/details/dmartinlutherswe143luth). Augustine, Reply to Faustus, trans. R. Stothert, and City of God, trans. M. Dods (NPNF, 1887, public domain); Calvin, Commentaries on Genesis, trans. J. King (1847, public domain), both via CCEL. The Genesis Apocryphon (1Q20) in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC/CACCHT Dead Sea Scrolls dataset, github.com/ETCBC/dss, CC BY-NC 4.0). Jubilees from R. H. Charles (1917); Gilgamesh from R. Campbell Thompson (1928); Philo, On Abraham, from C. D. Yonge (1854); Josephus from W. Whiston (1737); Pseudo-Eupolemus and Artapanus from E. H. Gifford's Eusebius (1903); Targum Pseudo-Jonathan from J. W. Etheridge (1862); all public domain. Described, not quoted: U. Cassuto, From Adam to Noah (Hebrew 1944; English 1961).*
 
 [← Back to Session 13](../)
