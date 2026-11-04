@@ -216,9 +216,9 @@ Written: handout `index.md` (title and map on page 1, three pages of text; PDF
 turns checked); the map; three source sheets — `texts/egypt-in-hebrew.md`,
 `texts/early-readers.md`, `texts/the-way-to-egypt.md`; README entry. Sessions
 13–18 renumbered 14–19. **Not yet done:** panel review, podcasts, publishing.
-No "Next week" section: the README's next stub is still *Covenant Cut* (Genesis
-15 and 17), so chapters 13–14 (Lot's choice, the kings, Melchizedek) have no
-session yet — ask David.
+No "Next week" section. Under the re-pacing of 2026-11-04 the next session is
+14, *Abram and Lot Part Ways* (Genesis 13), and Genesis 26:1–11 (Isaac's
+"she is my sister") counts as read here, in the three-tellings table.
 
 **Hebrew facts (OSHB, by code):** *mah-zōʾṯ ʿāśîṯ(ā)* ×10 (Gen 3:13; 12:18;
 26:10; 29:25; 42:28; Exod 14:5, 11; Judg 2:2; 15:11; Jonah 1:10); *yāraḏ* +
