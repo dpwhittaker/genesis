@@ -24,7 +24,16 @@ const setValue = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 
 
 const queued = [];
 for (const { name, length, focus } of CONFIG.episodes) {
-  if (!focusBox()) (await waitFor(tile, 'the Audio Overview tile')).click();
+  // After the first Generate now, a "Get notified" card slides in above the tiles and
+  // the first click can land mid-animation (Session 13, 2026-11-04). Scroll the tile
+  // into view, let it settle, and click again if the dialog has not opened.
+  for (let attempt = 0; !focusBox() && attempt < 3; attempt++) {
+    const t = await waitFor(tile, 'the Audio Overview tile');
+    t.scrollIntoView({ block: 'center' });
+    await sleep(800);
+    t.click();
+    try { await waitFor(focusBox, 'the Customize dialog', 6000); } catch (e) { if (attempt === 2) throw e; }
+  }
   const box = await waitFor(focusBox, 'the Customize dialog');
   const dlg = box.closest('mat-dialog-container');
   const button = label => [...dlg.querySelectorAll('button')].find(b => text(b) === label);

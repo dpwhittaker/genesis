@@ -13,6 +13,17 @@ layout: default
 🖨️ **[Printable handout (PDF, 6 pages)](13-down-to-egypt.pdf)** — print this file rather than the web page; it is the exact layout checked for paper.
 {: .no-print}
 
+<div class="no-print" markdown="1">
+
+## 🎧 Listen
+
+Two companion podcasts for this session — good before you read, or to revisit afterward:
+
+- **Short overview** (~23 min): <audio controls preload="none" src="13-down-to-egypt-short.m4a">Your browser can't play audio — [download the file](13-down-to-egypt-short.m4a).</audio>
+- **Longer deep dive** (~43 min): <audio controls preload="none" src="13-down-to-egypt-long.m4a">Your browser can't play audio — [download the file](13-down-to-egypt-long.m4a).</audio>
+
+</div>
+
 <figure class="map-figure">
 <img src="down-to-egypt.svg" alt="Two maps and a painting. Above: Abram's road from his altar between Bethel and Ai south through Hebron and Beersheba into the Negev, then two dashed roads to the Nile Delta — the coast road to the border fort at Tjaru, and the desert road through the wilderness of Shur to the Wadi Tumilat — with later events at the same places in blue. Below left: the eastern Delta, with Avaris, where people from Canaan lived c. 1830–1530 BC, later Rameses; Zoan (Tanis) and On (Heliopolis), where ancient readers set the story; and Goshen, Pithom and Sukkoth. Below right: an Egyptian tomb painting of c. 1890 BC showing two leaders of a party of 37 Asiatics arriving in Egypt, with a gazelle and an ibex.">
 <figcaption>Down to Egypt and back. <em>Above:</em> from the altar near Bethel (12:8) through the Negev (12:9) to Egypt, and back to the same altar (13:3–4); at Gerar, in the Negev, it happens again (ch. 20). Genesis names no road and no city in Egypt. <em>Below:</em> the eastern Delta. Ancient readers set the story at Zoan or On, but Zoan was built only about 1070 BC; the town where people from Canaan actually lived, from about 1830 BC, was Avaris — once called "the door of the two roads," later the Rameses of Exodus. In blue, what happened later on the same ground: his children's road down and up. Beersheba to Avaris is about 190 miles by the coast road, 210 by the desert road. Sources for every place on <a href="texts/the-way-to-egypt.html">The way to Egypt</a>.</figcaption>
