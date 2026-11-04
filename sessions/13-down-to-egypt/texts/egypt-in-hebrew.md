@@ -171,7 +171,10 @@ brother"'"* (20:13). On that account the request at Egypt's border was a
 standing arrangement, made when they left home. (Marriage to a half-sister is
 later forbidden in Leviticus 18:9, 11 and 20:17; the rabbis, who made Sarai the
 *"Iscah"* of 11:29, a daughter of Abram's brother Haran, read *sister* as
-*kinswoman*: *Megillah* 14a.)
+*kinswoman*: *Megillah* 14a identifies Sarai as Iscah, and *Sanhedrin* 58b
+concludes that Abraham meant *"She is related to me like a sister."* Josephus
+also makes her *"his brother's daughter"*; Augustine reads *sister* as
+kinswoman.)
 
 *Sister* was also a word of love. The Song of Songs calls the bride *"my
 sister, my bride"* (4:9–12; 5:1), and Egyptian love songs of the New Kingdom
@@ -234,15 +237,19 @@ release you"* (Exodus 11:1).
 ### 14. "Because of Sarai, Abram's wife"
 
 *"Because of"* is ***ʿal-dəḇar***, literally "on the matter of" or "on the
-word of," so it could be read as *"at Sarai's word."* Genesis 20 uses the
+word of." Reading it as *"at Sarai's word"* is a play on words, not the plain
+sense; elsewhere the phrase is simply "because of" (43:18; Exodus 8:12 in
+English numbering, *"because of the frogs"*). Genesis 20 uses the
 same phrase twice: Abraham feared *"they will kill me **because of** my wife"*
 (20:11), and *"the LORD had caused infertility… **because** he took Sarah,
 Abraham's wife"* (20:18).
 
-The narrator insists on *wife*. In 12:10–20 the word ***ʾiššâ***, "wife" or
-"woman," comes **ten times** in eleven verses; *sister* comes twice, and only in
-the mouths of Abram and of Pharaoh quoting him. In 12:17, where God acts, she is
-*"Sarai, Abram's wife."*
+In 12:10–20 the word ***ʾiššâ***, which means both "woman" and "wife," comes
+**ten times** in eleven verses; *sister* comes twice, and only in the mouths of
+Abram and of Pharaoh quoting him. Three of the ten are "woman": *"a beautiful
+woman"* (12:11), *"the woman was very beautiful"* (12:14), and, when she is
+taken, *"the woman"* (12:15). In 12:17, where God acts, she is *"Sarai, Abram's
+wife."*
 
 ### 15. "What is this you have done?"
 
@@ -353,7 +360,11 @@ Abimelech reports (20:5).
 Sarah." These are King David's two verbs: *"David sent messengers and took
 her"* (***wayyišlaḥ dāwiḏ… wayyiqqāḥehā***, 2 Samuel 11:4; the NET has *"to
 get her"*). Chapter 12's *saw… praised… was taken* (note 10) becomes simply
-*sent… took*. Chapter 20 does not even say she was beautiful.
+*sent… took*. Chapter 20 does not even say she was beautiful. When the prophet
+Nathan confronts David, he uses the verbs of Abram's fear: *"you have taken
+(**lāqaḥtā**) his wife to be your own wife (**ləʾiššâ**)! You have killed
+(**hāraḡtā**) him"* (2 Samuel 12:9; compare *hāraḡ*, 12:12, and *lāqaḥ…
+ləʾiššâ*, 12:19).
 
 The phrase that does belong to such stories is ***ṭôḇaṯ marʾeh***, literally
 "good of appearance." It is used of **Rebekah** (Genesis 24:16), of Rebekah
@@ -521,8 +532,9 @@ Sarah… So Sarah became pregnant"* (21:1–2).
 
 The chapter calls God ***ʾĕlōhîm*** six times. The name ***YHWH***, the LORD,
 appears once, here at the end, with the same phrase as 12:17: ***ʿal-dəḇar
-śārâ ʾēšeṯ ʾaḇrāhām***, "because of Sarah, Abraham's wife." *Wife* comes eight
-times in the chapter's eighteen verses.
+śārâ ʾēšeṯ ʾaḇrāhām***, "because of Sarah, Abraham's wife." *ʾIššâ* comes eight
+times in the chapter's eighteen verses, seven of them for Sarah (the eighth is
+Abimelech's own wife, 20:17).
 
 ### 34. The midwives
 
@@ -558,26 +570,47 @@ Genesis tells a story like this three times:
 | Afterwards | sent away rich | gifts, and *"live wherever you please"* (20:15) | protected by royal decree (26:11) |
 {: .ff-wrap}
 
-**Three sources, or one design?** On the documentary view, Genesis 12 and 26
-belong to the older non-Priestly strand ("J") and Genesis 20 to a parallel one
-("E"), so the three are versions of a single tradition that Genesis keeps side
-by side; the details in Genesis 20 that soften the story — Abimelech never
-touches her, Abraham explains that she really is his half-sister, God speaks
-to the king directly — are read as a later, more scrupulous retelling. On the
-single-author view, the repetitions are a deliberate pattern — what literary
-critics, following Robert Alter, call a *type-scene*: Genesis repeats the episode so that the reader notices
-what changes, and what does not — the same fear in father and son, the same
-God protecting the promise each time. The book as we have it reads them as
-three events, and lets the characters remember the earlier ones (26:1 refers
-back to *"the earlier famine… in the days of Abraham"*).
+**Three tellings: how did they come to be?** Three positions are held, each at
+its strongest:
 
+- **Parallel sources.** On the classic documentary view, Genesis 12 and 26
+  belong to the non-Priestly strand ("J") and Genesis 20 to a parallel one
+  ("E"). Genesis keeps three versions of one tradition side by side. The best
+  evidence is in chapter 20 itself. It calls God ***ʾĕlōhîm*** throughout, with
+  ***YHWH*** only in its last verse (20:18). And it puts a story about a beauty
+  taken into a king's house beside the Priestly note that Sarah is ninety
+  (17:17), a strain Augustine already felt (*City of God* 16.30: *"even at that
+  advanced age she could be fallen in love with"*).
+- **A later rewriting.** Others read chapter 20 as a deliberate reworking of
+  chapter 12 by a later writer. It is the first reader to be troubled by the
+  story, supplying the dream, the king's innocence, the half-sister defence and
+  Sarah's untouched return (J. Van Seters, *Abraham in History and Tradition*,
+  1975).
+- **One author's design.** On the single-author view, argued most fully by U.
+  Cassuto (*The Documentary Hypothesis*, Hebrew 1941, English 1961), the
+  repetitions are intended. Genesis holds back in chapter 12 what it supplies
+  in chapter 20, and repeats the episode with Isaac to show the same fear in
+  father and son and the same God protecting the promise each time. The book as
+  we have it reads them as three events and lets the characters remember the
+  earlier ones (26:1 refers back to *"the earlier famine… in the days of
+  Abraham"*).
+
+Robert Alter's *type-scene*, a set scene that a storyteller repeats so that the
+reader notices what changes, describes the text as we have it. It fits any of
+the three; Alter himself accepted that Genesis was built from sources. On every
+view the moral question is already inside Genesis. Chapter 20 answers what
+chapter 12 leaves open, and its last verse, the only one that names *YHWH*,
+links the closed wombs of Gerar to *"the LORD visited Sarah"* (21:1).
 ---
 
 *Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by
 Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All
 rights reserved. Hebrew text and counts: Open Scriptures Hebrew Bible
 (Westminster Leningrad Codex with morphology), CC BY 4.0. Literal renderings of
-the Hebrew are ours. Described, not quoted: E. A. Speiser, "The Wife–Sister
+the Hebrew are ours. *Sanhedrin* 58b from the William Davidson Edition (CC
+BY-NC), via Sefaria; Augustine from M. Dods (NPNF, 1887, public domain).
+Described, not quoted: J. Van Seters, *Abraham in History and Tradition*
+(1975); U. Cassuto, *The Documentary Hypothesis* (1961); E. A. Speiser, "The Wife–Sister
 Motif in the Patriarchal Narratives" (1963) and Genesis (Anchor Bible, 1964);
 S. Greengus, "Sisterhood Adoption at Nuzi and the 'Wife-Sister' in Genesis,"
 Hebrew Union College Annual 46 (1975); R. Alter, The Art of Biblical Narrative

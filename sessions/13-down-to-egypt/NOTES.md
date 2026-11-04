@@ -167,6 +167,104 @@ Now in CLAUDE.md under "Which readers to quote". Applied to Session 13:
     with God removed, as at 35:7, which *Sanhedrin* 38b lists among the
     heretics' proof-texts; hedged); a pointer from Hebrew note 29.
 
+## Panel review (2026-11-04)
+
+Five independent seats: traditional rabbi, modern Jewish scholar, evangelical,
+mainline, skeptic. The agreed edits are applied; the handout is still six
+pages.
+
+**Applied (two or more seats, or a verified factual fix):**
+- §3: "nearly always rulers" → "most dangerous in rulers' hands" (4 seats;
+  Achan, Judah and Samson also see and take). "Nearly word for word" was
+  false for 2 Samuel 11:15 (3 seats); Nathan's verdict in 12:9 does use
+  *lāqaḥ… ləʾiššâ* and *hāraḡ*, Abram's verbs, so 12:9 replaces it.
+- §3: "the first hearers would not have called Abram paranoid… exactly what
+  happens" → only half his fear came true (she is taken, no king harms a
+  husband: 12:19, 20:14, 26:11), and that half through his own plan (3
+  seats).
+- §3: the sons-of-God paragraph is shortened (3 seats). It keeps Session 8's
+  heavenly beings, Onkelos's "rulers", "Son of Re" and Gilgamesh ("divine
+  descent", since his parent is a goddess). Psalm 2:7 and the bride-first
+  tablet are dropped.
+- §3: "great sin": "scholars have found" → "two scholars have argued."
+- §4: "wife ten times" was wrong (3 seats): three of the ten *ʾiššâ* mean
+  "woman." Now "the woman" when taken (12:15), "Sarai, Abram's wife" when God
+  acts. "At the word of Sarai" cut: it is a play on words, not the plain
+  sense (2 seats).
+- §2:
+  - "It was not new": Abraham says so under rebuke, "if so" (mainline).
+  - "God had not sent him": now cites 26:2 and 46:3 as words Genesis records
+    when given, plus "the famine was severe" (skeptic, modern scholar). §1's
+    "Egypt itself was not the problem" folded into it.
+  - "A dream had warned him… An early answer" (the scroll never says God sent
+    the dream).
+  - The Tale of Two Brothers "imagined"; the "village chief at Shechem" line
+    cut.
+- §6:
+  - "she is, he says, his half-sister" (3 seats); the Talmud (*Sanhedrin*
+    58b), Josephus and Augustine read "kinswoman."
+  - "just after the chapter ends" (2 seats).
+  - "No one could doubt whose son Isaac was" cut.
+  - "the first dream in the Bible" cut; the dream is "later lent" to Abram by
+    the *Apocryphon*.
+  - The Talmud's guest argument reads God's "he is a prophet" as the answer to
+    the king.
+  - "fear of God in Gerar, once God had spoken."
+- §7:
+  - Augustine was conflated with the midwives and Rahab (2 seats). Augustine
+    said Abraham told *no* lie, and that the midwives were rewarded "not
+    because they lied" (*Against Lying* 32, checked). Now separated, with
+    "Others go further."
+  - Hebrews 11:31 counts Rahab's *welcome* of the spies by faith.
+  - *Shabbat* 32a added to the case for Abraham (rabbi).
+  - The repeated "earliest readers squirmed" line cut (3 seats).
+  - Added: "sinning against me" (20:6), with God never answering Abraham's
+    reasons (evangelical).
+  - The midwives comparison is flagged as "a comparison the text does not
+    make, but invites" (2 seats).
+  - The opening now says Genesis asks the question first (chapter 20
+    answers 12, by retelling or design) and the kings object first (3 seats).
+  - "Abraham believed he lived among kings…" (mainline).
+  - The landing: chapter 20, untouched; chapter 12, God took her side. Sarah
+    gave the *ḥesed* Abraham asked for (mainline).
+- So what? 1 → "Faith and fear travel together" (skeptic: 20:13 dates the
+  plan to the call itself). #2 → "Fear was not foolish; the failure was
+  letting it decide who would pay" (evangelical). #3 → "called the man who
+  failed a prophet" (God names him; he does not appoint him).
+- Sheets:
+  - Readers' sheet: Augustine's *Against Lying* 32; Luther parts with
+    Augustine on the lie; "the polemic shapes the argument" added to Luther's
+    flag.
+  - Readers' sheet, Talmud: the guest argument reads 20:7; *Bava Metzia* 87a
+    is about 18:12 and never names Abimelech.
+  - Readers' sheet, Onkelos 20:13 flag hedge: the *daḥaltā* link with 20:11.
+    Onkelos 6:2 flag hedge: Exodus 21:6 and 22:7–8 ("judges").
+  - Readers' sheet: *Genesis Rabbah* 40:6 credited by name for the Exodus
+    parallels; Onkelos's Deuteronomy 26:5 reading noted.
+  - Hebrew sheet: note 8 (*Sanhedrin* 58b), note 14 (*ʾiššâ* and *ʿal-dəḇar*),
+    note 18 (Nathan's verbs), note 33 (seven of eight are Sarah), and note 35
+    rewritten as three positions (J/E; Van Seters' rewriting; Cassuto), with
+    Alter's type-scene fitting any.
+
+**Declined, or left for David:**
+- *Calvin on the handout* (evangelical and mainline wanted "fearing too much and
+  too soon… not feared without cause"). By David's rule, reformers go on the
+  handout only if they say something new about the original hearers.
+- *Rabbi: drop the red flags on Avot 5:3 and Onkelos 20:13.* David ruled on
+  Avot himself (context unless there is a clean break). The rabbi's point is
+  that the Balaam saying is in a different section, so it is a question of
+  whether there is a "clean break." Kept, with the hedges strengthened.
+  **David may want to revisit.**
+- *Evangelical: cut "A covering of the eyes"; add Galatians 3:8.* Not agreed by
+  others, and the class keeps Christian typology brief.
+- *Mainline and rabbi: cut the Psalm 105 paragraph.* The evangelical called it
+  the best canonical move. Kept.
+- *Rabbi: add Berakhot 4a (Jacob's fear), Bava Batra 91a, Mishnah BK 8:7 on the
+  handout.* No room; 8:7 and the miracle principle are on the readers' sheet.
+- *Modern scholar: Gunkel's folktale reading.* Needs the German checked before
+  quoting; a candidate for the sheet.
+- *Moran and Rabinowitz* remain cited but unread.
+
 ## The thread
 
 David's own question carries the lesson: *how did the man of the altars become

@@ -415,6 +415,11 @@ providing as a man against human wiles; because if he had not provided against
 the danger as much as he could, he would have been tempting God rather than
 trusting in Him"* (16.19).
 
+Augustine does not defend the plan by appeal to the Hebrew midwives or Rahab,
+as later readers would. For him they were rewarded *"not because they lied, but
+because they were merciful to God's people. That therefore which was rewarded
+in them was, not their deceit, but their benevolence"* (*Against Lying* 32).
+
 ### Ambrose: Sarah lied, and was praised for it
 
 Ambrose of Milan, Augustine's teacher, has no public-domain English
@@ -460,7 +465,10 @@ from him and brought to the king."*
 argues repeatedly against Jewish interpreters. In the pages quoted here he calls
 them *"asses seven times over"* for holding that Abraham sinned (WA 42, 471),
 says plainly that he hates the Jews (484), and mocks other Jewish readings (472,
-479, 485). The insults are left out of the quotations below.
+479, 485). The polemic shapes the argument, not only the tone: his
+"firmest faith" reading is set against Jewish readers who said Abraham sinned
+(471–72), and at Gerar he concludes that Abraham did sin (WA 43, 114). The
+insults are left out of the quotations below.
 </div>
 
 Luther lectured on Genesis from 1535 to 1545. These chapters were printed in
@@ -489,8 +497,9 @@ own, the most favourable reading on this sheet besides Ambrose's:
 > will feel the Lord's help, so that you suffer nothing unworthy of you."
 > *(WA 42, 472)*
 
-That is Augustine's reading — trust God for her purity, and do not tempt him
-— pressed as far as it will go. Luther also calls the *"officious"* lie, told
+Luther keeps Augustine's "do not tempt God," but parts with him on the lie.
+Augustine says Abraham said nothing false; Luther grants the lie and calls it a
+virtue. He calls the *"officious"* lie, told
 to protect someone from violence, *"improperly called a lie; rather it is a
 virtue and an outstanding prudence"* (WA 42, 470–71), and credits Sarah with
 *"outstanding"* faith for agreeing (473).
@@ -600,7 +609,11 @@ and he went down to Egypt"* (Deuteronomy 26:5). The Psalms had already sung the
 patriarchs' wanderings this way: *"he disciplined kings for their sake, saying,
 'Don't touch my chosen ones. Don't harm my prophets'"* (Psalm 105:14–15), and
 Calvin cites that psalm at 12:17. Luther calls Pharaoh's sending-away *"a
-prelude"* to the Exodus (WA 42, 488).
+prelude"* to the Exodus (WA 42, 488). The comparison is an old one: the midrash
+*Genesis Rabbah* (40:6), outside the class's rule, lists the parallels as God's
+word to Abraham to prepare a path for his children. (Targum Onkelos reads the
+creed differently: *"Laban the Aramean sought to destroy my father,"* making
+the father Jacob.)
 
 ---
 
@@ -727,9 +740,12 @@ the same with the plural verb at 35:7 (*"there God was revealed"*), and the
 Talmud lists 35:7 among the verses *"the heretics"* used to argue *"that there
 is more than one god"* (*Sanhedrin* 38b). Who those heretics were is debated.
 Scholars think they included several groups, Christians among them (A. F.
-Segal, *Two Powers in Heaven*, 1977). The hedge: the change at 20:13 more
-likely answers the other problem in the verb, which can mean "made me go
-astray." Onkelos says nothing about its reasons. Luther, for what it is worth,
+Segal, *Two Powers in Heaven*, 1977). The hedge, and it is a strong one: the
+change at 20:13 more likely answers the other problem in the verb, which can
+mean "made me go astray." Onkelos also ties 20:13 to 20:11 with one word: Gerar
+has no *"fear of the LORD"* (*daḥaltā*), and the LORD drew Abraham near *"to His
+fear"* (*ləḏaḥaltēh*; the Metsudah English says "worship"). Onkelos says nothing
+about its reasons. Luther, for what it is worth,
 read the plural of 20:13 as the Trinity (WA 43, 128–29).
 </div>
 
@@ -753,8 +769,9 @@ one who did harm must ask forgiveness, and the one harmed should give it:
 > God healed Abimelech…" (Genesis 20:17). *(Mishnah, Bava Kamma 8:7, in the
 > Talmud, Bava Kamma 92a)*
 
-The Gemara then takes Abraham's side against the king — the reading the
-handout cites for "the realities of a pagan land":
+The Gemara then takes Abraham's side against the king. It reads God's own
+words, *"he is a prophet"* (20:7), as God's answer to Abimelech's plea of
+innocence:
 
 > …the reason Abraham said that Sarah was his sister is that he is a prophet,
 > and he already learned how to conduct himself based on your behavior. **As
@@ -784,9 +801,10 @@ beautiful (chapter 12 did). The Talmud found the answer in her laugh at
 
 The same page tells how gossips said the old couple had *"brought a foundling
 from the market"* — until *"the countenance of Isaac's face transformed and
-appeared exactly like that of Abraham"* (Bava Metzia 87a). The ancient
-readers cared, as Genesis 20 does, that no one could doubt whose son Isaac
-was.
+appeared exactly like that of Abraham"* (Bava Metzia 87a). Rav Ḥisda is
+explaining 18:12, not Gerar, and the gossips here doubt that an old couple
+could have a child; the Talmud never names Abimelech. (The story that names him
+belongs to later midrash, outside the class's rule.)
 
 ### Augustine: "Abimelech, whose lust could not harm Sarah's chastity"
 
@@ -981,9 +999,10 @@ long read that turn as partly an answer to the angel reading, then current
 among Enoch's readers and among Christians (P. S. Alexander, "The Targumim and
 Early Exegesis of 'Sons of God' in Genesis 6," *Journal of Jewish Studies* 23,
 1972; A. Y. Reed, *Fallen Angels and the History of Judaism and Christianity*,
-2005). The hedge: Onkelos gives no reason. Avoiding language that seems to
-multiply divine beings is its habit throughout the Torah, and the kings reading
-can stand on its own evidence (above).
+2005). The hedge: Onkelos gives no reason, and it renders *ʾĕlōhîm* as "the
+judges" elsewhere too (Exodus 21:6; 22:7–8), so "the great ones" may simply be
+its habit with human authorities. The kings reading can stand on its own
+evidence (above).
 </div>
 
 **Israel's own kings.** Samuel's warning about kingship turns on the verb
