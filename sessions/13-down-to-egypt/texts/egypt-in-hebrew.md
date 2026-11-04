@@ -234,8 +234,7 @@ release you"* (Exodus 11:1).
 ### 14. "Because of Sarai, Abram's wife"
 
 *"Because of"* is ***ʿal-dəḇar***, literally "on the matter of" or "on the
-word of" — which is how the midrash could read it as *"at Sarai's
-word"* (on **[the readers' sheet](early-readers.html)**). Genesis 20 uses the
+word of," so it could be read as *"at Sarai's word."* Genesis 20 uses the
 same phrase twice: Abraham feared *"they will kill me **because of** my wife"*
 (20:11), and *"the LORD had caused infertility… **because** he took Sarah,
 Abraham's wife"* (20:18).
@@ -275,8 +274,7 @@ herds"* of Exodus 12:32 and 12:38. And *"they expelled him"* (12:20) is
 ***wayəšalləḥû***, "they sent him away": the verb of *"Let my people go"*
 (*šallaḥ*, Exodus 5:1), and of Exodus 11:1, *"after that he will release you."*
 
-So the parallels the rabbis drew (*"Go and tread out a path for your
-children,"* on the readers' sheet) are built into the words:
+So the Exodus parallels are built into the words:
 
 | Abram, Genesis 12:10–13:2 | Israel |
 |---|---|
@@ -347,8 +345,7 @@ In chapter 12 Abram asked Sarai, with *please* twice. Here there is no
 request: ***wayyōʾmer ʾaḇrāhām ʾel-śārâ ʾištô ʾăḥōṯî hîʾ***, "Abraham said
 about Sarah his wife, 'She is my sister.'" The preposition *ʾel*, usually "to,"
 here means "about," and she says nothing in the whole chapter except what
-Abimelech reports (20:5). *Genesis Rabbah* 52:4 reads the bare verb as *"by
-force, against her will"* (on **[the readers' sheet](early-readers.html)**).
+Abimelech reports (20:5).
 
 ### 18. "Sent for Sarah and took her" — the grammar of kings
 
@@ -421,9 +418,7 @@ Two firsts in one verse. ***Kî-nāḇîʾ hûʾ*** — Abraham is the first per
 Bible calls a ***nāḇîʾ***, "prophet" (the word's first appearance of 317). And
 ***wəyiṯpallēl baʿaḏəḵā***, "he will pray on your behalf," is the first time
 the Bible uses the verb ***hiṯpallēl***, "pray" — here and in 20:17. The
-prophet's first act is intercession, for a man he wronged. *Genesis Rabbah*
-52:13 noticed: *"From the beginning of this book until here, this expression
-has not been used."*
+prophet's first act is intercession, for a man he wronged.
 
 ### 25. "They were terrified" — and "no one fears God"
 
@@ -465,10 +460,9 @@ her. Here the king asks what Abraham saw.
 ***Wəḡam-ʾomnāh ʾăḥōṯî ḇaṯ-ʾāḇî hîʾ ʾaḵ lōʾ ḇaṯ-ʾimmî*** — "and also, *truly*,
 she is my sister, my father's daughter, only not my mother's daughter." The
 adverb ***ʾomnāh***, "truly," is rare: it comes only here and in Joshua 7:20.
-On the half-sister claim and its later prohibition, see note 8. *Genesis
-Rabbah* 52:11 says Abraham *"answered them in accordance with their
-practice"* — among the nations, it says, marriage to a father's daughter was
-allowed.
+On the half-sister claim and its later prohibition, see note 8. Josephus
+gives a different answer: Abraham told the king she was *"his brother's
+daughter"* (*Antiquities* 1.211, on the readers' sheet).
 
 ### 29. "When God made me wander"
 
@@ -479,10 +473,7 @@ to a pagan king. And the verb ***tāʿâ*** means "to wander, stray, go astray":
 Hagar *"wandered"* in the wilderness of Beersheba (21:14); Joseph was found
 *"wandering"* in a field (37:15); *"All of us had wandered off like sheep"*
 (Isaiah 53:6). Abraham describes God's call in 12:1 not as *"the land that I
-will show you"* but as being made to wander. The Aramaic Targum Onkelos turns
-the verse round entirely: *"When the nations strayed after the works of their
-hands, Elohim brought me close to His worship from my father's house."*
-*Genesis Rabbah* 52:11 tries three ways of reading it.
+will show you"* but as being made to wander.
 
 ### 30. "Your loyalty" — ḥesed
 
@@ -513,7 +504,8 @@ with the eyes covered. The verse ends ***wənōḵāḥaṯ***, "and you are
 up the same root: *"he disciplined (**wayyôḵaḥ**) kings for their sake, saying,
 'Don't touch (**tiggəʿû**) my chosen ones. Don't harm my prophets
 (**nəḇîʾay**)'"* (105:14–15) — three words from this chapter (20:16, 6, 7).
-The ancient readers' guesses at the phrase are on the readers' sheet.
+Luther's reading of the phrase is on the readers'
+sheet.
 
 ### 33. "God healed… the LORD had caused infertility"
 
@@ -583,9 +575,7 @@ back to *"the earlier famine… in the days of Abraham"*).
 Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All
 rights reserved. Hebrew text and counts: Open Scriptures Hebrew Bible
 (Westminster Leningrad Codex with morphology), CC BY 4.0. Literal renderings of
-the Hebrew are ours. Genesis Rabbah from the Sefaria Midrash Rabbah (2022, CC
-BY) and Targum Onkelos from the Metsudah Chumash (2009, CC BY-NC), both via
-Sefaria. Described, not quoted: E. A. Speiser, "The Wife–Sister
+the Hebrew are ours. Described, not quoted: E. A. Speiser, "The Wife–Sister
 Motif in the Patriarchal Narratives" (1963) and Genesis (Anchor Bible, 1964);
 S. Greengus, "Sisterhood Adoption at Nuzi and the 'Wife-Sister' in Genesis,"
 Hebrew Union College Annual 46 (1975); R. Alter, The Art of Biblical Narrative

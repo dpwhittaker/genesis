@@ -7,7 +7,7 @@ layout: default
 
 **Passage:** Genesis 12:10–20, with 20:1–18 ([both passages, with notes on the Hebrew](texts/egypt-in-hebrew.html))
 
-**Source sheets:** **[Down to Egypt among its readers](texts/early-readers.html)** (the Dead Sea Scrolls, Jubilees, Philo, Josephus, the rabbis, the church) · **[The way to Egypt](texts/the-way-to-egypt.html)** (the places on the map, and the Egyptian evidence)
+**Source sheets:** **[Down to Egypt among its readers](texts/early-readers.html)** (the Dead Sea Scrolls, Jubilees, Philo, Josephus, the Talmud, the church) · **[The way to Egypt](texts/the-way-to-egypt.html)** (the places on the map, and the Egyptian evidence)
 {: .no-print}
 
 🖨️ **[Printable handout (PDF, 6 pages)](13-down-to-egypt.pdf)** — print this file rather than the web page; it is the exact layout checked for paper.
@@ -54,9 +54,11 @@ promise anyway.
 
 ## 1. "There was a famine in the land" (12:10)
 
-One verse after God promises the land, the land cannot feed him. The rabbis
-counted it among Abram's trials and said he passed: *"famine confronted him,
-but he did not complain"* (Genesis Rabbah 40:2). But he does not ask, either.
+One verse after God promises the land, the land cannot feed him. *Jubilees*,
+from the second century BC, counts it among Abraham's trials: God *"had tried
+him through his country and with famine… and had tried him again through his
+wife, when she was torn (from him)… he was found faithful"* (17:17–18). But
+he does not ask, either.
 No word from God sends him to Egypt, and no altar goes up there.
 
 Going down to Egypt in a famine was ordinary. Canaan *"drinks in water from
@@ -130,16 +132,14 @@ In Session 8 we traced three verbs. The woman **saw** that the tree was
 humankind were **good**, and **took** wives *"from any they chose"* (6:2).
 After the garden, the ones who see and take are nearly always rulers.
 
-The synagogue heard rulers in 6:2 itself. The Aramaic Targum renders it *"the
-sons of the rulers saw…"*; a second-century rabbi called them *"the children
-of judges,"* and a fourth-century one read the verse as a lord's claim on
-brides: *"the prominent man would enter and consort with her first… 'They took
-for themselves wives from whomever they chose' — these are married women"*
-(Genesis Rabbah 26:5). Session 8 followed Jude and 2 Peter and read the sons of
-God as heavenly beings; either way, *saw… took* is the grammar of power. The
-neighbours told it of their kings. Gilgamesh, *"two-thirds of him are divine,"*
-*"leaveth no maid to her mother… nor a spouse to a husband."* Pharaoh's own
-title was "Son of Re."
+Who were the sons of God? Session 8 followed Jude and 2 Peter and read them as
+heavenly beings. Some scholars read them as kings, and the ancient world gives
+them a reason: kings claimed divine fathers. Pharaoh's own title was "Son of
+Re"; Israel's king heard God say, *"You are my son. This very day I have become
+your father"* (Psalm 2:7). Gilgamesh, *"two-thirds of him are divine,"*
+*"leaveth no maid to her mother… nor a spouse to a husband,"* and an older
+tablet has the king take the bride first, the bridegroom after. Either way,
+*saw… took* is the grammar of power.
 
 Israel learned it from its own kings. Samuel warned that a king *"will take"*
 — four times: sons, daughters, fields, servants (1 Samuel 8:11–16). And David
@@ -167,9 +167,8 @@ speaks in the story.
 Then God acts — the only thing God does in the passage: *"the LORD struck
 Pharaoh and his household with severe diseases because of Sarai, Abram's
 wife."* Abram called her his sister; the story calls her *wife* ten times in
-eleven verses. The Hebrew can mean *"at the word of Sarai,"* and the rabbis
-heard her praying all that night: *"Abraham departed outside the cage, but I am
-in the cage"* (Genesis Rabbah 41:2). Whoever else forgot her, God did not.
+eleven verses. The Hebrew can mean *"at the word of Sarai."* Whoever else
+forgot her, God did not.
 
 And Pharaoh asks God's question. *"What is this you have done?"* is what God
 asked the woman in Eden (3:13). A pagan king holds the man of God to account —
@@ -177,8 +176,9 @@ and Abram says nothing at all. Still the promise holds: *"the one who treats
 you lightly I must curse"* (12:3). God shields Abram even when Abram is the
 danger.
 
-Schemes have long tails: Sarai's Egyptian servant Hagar (16:1) — Pharaoh's own
-daughter, the rabbis said — will be at the center of the next crisis.
+Schemes have long tails: Sarai's Egyptian servant Hagar (16:1) — a gift from
+Pharaoh himself, in the *Genesis Apocryphon* — will be at the center of the
+next crisis.
 
 <div class="discuss" markdown="1">
 **Talk about it.** Who pays for our shortcuts? When has someone outside the
@@ -187,9 +187,8 @@ faith held up a mirror you needed to see?
 
 ## 5. A path for the children (12:10–13:4)
 
-Most of us learned this story as a lesson about lying. Israel heard its own
-story in it. The rabbis put it in God's mouth — *"Go and pave the way before
-your descendants"* (Genesis Rabbah 40:6):
+Most of us learned this story as a lesson about lying. Israel could hear its
+own story in it, in the same words:
 
 | **Abram** | **Abram's children** |
 |---|---|
@@ -261,10 +260,9 @@ the king argues like Abraham: *"would you really slaughter an innocent
 nation?"* is Abraham's own question about Sodom (18:23–25).
 
 **Here the purity is said outright.** Chapter 12 never says whether Pharaoh
-touched her. Chapter 20 says it twice (20:4, 6). The rabbis pictured a rider
-swerving his horse around a child on the road: who gets the praise, the horse
-or the rider? *"It is I who prevented you from sinning… The praise is Mine and
-not yours"* (Genesis Rabbah 52:7). And it matters now: two verses later,
+touched her. Chapter 20 says it twice: *"Abimelech had not gone near her"*; *"I
+have kept you from sinning against me and… did not allow you to touch her"*
+(20:4, 6). The credit is God's, not the king's. And it matters now: two verses later,
 *"Sarah became pregnant"* (21:2). No one could doubt whose son Isaac was.
 
 **"No one fears God in this place."** When Abraham finally explains himself,
@@ -278,9 +276,7 @@ his servants, *"they were terrified"* — literally, *"the men feared greatly"*
 
 **A prophet and a prayer.** Abraham is the first person the Bible calls a
 *prophet*, and the first time the Bible uses the word *pray*, it is Abraham praying for the
-king he endangered (20:7, 17). The rabbis noticed: *"From the beginning of this
-book until here, this expression has not been used. Once Abraham prayed, this
-knot was untied"* (Genesis Rabbah 52:13). God had closed the wombs of the
+king he endangered (20:7, 17). God had closed the wombs of the
 king's house — the word Sarah used of her own barrenness (16:2) — and right
 after Abraham prays for them, Sarah conceives (21:1–2). The Talmud: whoever asks
 compassion for another and needs the same thing *"is answered first"* (Bava
@@ -319,7 +315,9 @@ murderous king: the Hebrew midwives lied to Pharaoh to save the boys, and
 *"God treated the midwives well"* (Exodus 1:19–20); Rahab lied to save the
 spies, and Hebrews counts her *"by faith"* (Joshua 2:4–6; Hebrews 11:31). The
 narrator never calls Abraham's plan a sin, and God calls him a prophet in the
-very chapter that exposes him.
+very chapter that exposes him. And the oldest retelling already reads him this way: in the
+*Genesis Apocryphon*, Abram weeps and prays all night, *"let him not have power
+this night to defile my wife"* — and Pharaoh *"could not come near her."*
 
 **The case against.** The earliest readers squirmed too: *Jubilees* and Philo
 left the lie out, and the *Genesis Apocryphon* added a dream to excuse it.
@@ -369,7 +367,7 @@ going back to the altar look like this week?
 
 ---
 
-*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Hebrew counts are from the Open Scriptures Hebrew Bible (CC BY 4.0); literal Hebrew renderings are ours. The Genesis Apocryphon is in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC Dead Sea Scrolls dataset, CC BY-NC 4.0); brackets mark words restored where the scroll is damaged. Papyrus Anastasi VI from J. H. Breasted (1906), the Tale of Two Brothers from W. M. F. Petrie (1895) and Gilgamesh from R. Campbell Thompson (1928), all public domain. Genesis Rabbah from the Sefaria Midrash Rabbah (CC BY); the Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC); Targum Onkelos from the Metsudah Chumash (CC BY-NC); all via Sefaria. Augustine, Reply to Faustus 22.5, 22.34, 22.36, trans. R. Stothert, and City of God 16.19, trans. M. Dods (NPNF, 1887, public domain). The "great sin" parallels: W. L. Moran (Ugarit) and J. J. Rabinowitz (Egyptian marriage contracts), Journal of Near Eastern Studies 18 (1959). The map was drawn for this study from Natural Earth (public domain), Pleiades (CC BY) and the Köppen–Geiger climate maps of H. E. Beck and others (2023, CC BY 4.0); the painting is the Metropolitan Museum of Art's facsimile 33.8.17 by N. de Garis Davies (Open Access, CC0). Every quotation is given in full, with its source and context, on the sheets: **[Genesis 12:10–20 and 20 in Hebrew](texts/egypt-in-hebrew.html)** · **[Down to Egypt among its readers](texts/early-readers.html)** · **[The way to Egypt](texts/the-way-to-egypt.html)**; the sons of God, Gilgamesh and the rabbis on Genesis 6 are on Session 8's sheets: **[the neighbours](../08-sons-of-god/texts/the-neighbors.html)** · **[the rabbis on Genesis 6:1–8](../08-sons-of-god/texts/rabbinic-sources.html)**.*
+*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Hebrew counts are from the Open Scriptures Hebrew Bible (CC BY 4.0); literal Hebrew renderings are ours. The Genesis Apocryphon is in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC Dead Sea Scrolls dataset, CC BY-NC 4.0); brackets mark words restored where the scroll is damaged. Papyrus Anastasi VI from J. H. Breasted (1906), the Tale of Two Brothers from W. M. F. Petrie (1895) and Gilgamesh from R. Campbell Thompson (1928), all public domain. The Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC), via Sefaria; Jubilees from R. H. Charles (1917), public domain. Augustine, Reply to Faustus 22.5, 22.34, 22.36, trans. R. Stothert, and City of God 16.19, trans. M. Dods (NPNF, 1887, public domain). The "great sin" parallels: W. L. Moran (Ugarit) and J. J. Rabinowitz (Egyptian marriage contracts), Journal of Near Eastern Studies 18 (1959). The map was drawn for this study from Natural Earth (public domain), Pleiades (CC BY) and the Köppen–Geiger climate maps of H. E. Beck and others (2023, CC BY 4.0); the painting is the Metropolitan Museum of Art's facsimile 33.8.17 by N. de Garis Davies (Open Access, CC0). Every quotation is given in full, with its source and context, on the sheets: **[Genesis 12:10–20 and 20 in Hebrew](texts/egypt-in-hebrew.html)** · **[Down to Egypt among its readers](texts/early-readers.html)** · **[The way to Egypt](texts/the-way-to-egypt.html)**; the sons of God and Gilgamesh are on Session 8's **[the neighbours](../08-sons-of-god/texts/the-neighbors.html)**.*
 {: .no-print}
 
 [← Back to all sessions](../../)

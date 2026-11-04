@@ -55,3 +55,45 @@ Whatever the source, **record provenance and license on the text's own page**
 (translator, edition, license, link) — see the `texts/` files in session 1
 and 2 for the pattern. When in doubt about a license, surface it to the user
 rather than guessing.
+
+## Which readers to quote (from Session 13 on)
+
+David's rubric for interpreters, given on 2026-11-03. It applies to handouts
+and source sheets alike, from Session 13 forward:
+
+- **Jewish writings: keep them if they are demonstrably first century AD or
+  earlier,** including material that was demonstrably oral in the first century
+  and written down later, **or if they are in the Mishnah or the Talmud.**
+  - In: the Hebrew Bible, the Septuagint, the Dead Sea Scrolls, *Jubilees*,
+    *1 Enoch*, Ben Sira, Philo, Josephus, the other Second Temple writers, the
+    Mishnah, and the Talmud.
+  - Out: everything else, unless that particular tradition is demonstrably
+    first century or also appears in the Mishnah or Talmud. That covers
+    *Genesis Rabbah* and the other midrash collections (*Tanhuma*, *Pirkei de
+    Rabbi Eliezer*), the Targums (Onkelos, Pseudo-Jonathan), and all the
+    medieval commentators (Rashi, Ramban, Ibn Ezra, Radak, the Zohar…).
+  - *Why:* some Jewish writing after the Temple fell in AD 70 takes on the
+    flavour of a polemic against Jesus as Messiah. The Mishnah and Talmud hold
+    some of this too, but they gather older traditions and are classics, so
+    they stay.
+- **Red flag.** When the context of a kept Jewish passage holds anything that
+  could hint at an argument against Jesus, flag it on the source sheet in red.
+  Check the surrounding page, not just the lines quoted.
+- **Christian writings of any date are allowed:** the fathers, the reformers
+  and later writers. Give them their own flag, a different colour, when the
+  quoted passage stands in the context of an argument against Jews or Jewish
+  culture.
+- **Flag markup** (the styles are in `assets/main.scss`):
+
+  ```html
+  <div class="flag flag-anti-jesus" markdown="1">
+  **⚑ Flag: possible argument against Jesus.** What in the context, and where.
+  </div>
+
+  <div class="flag flag-anti-jewish" markdown="1">
+  **⚑ Flag: Christian argument against Jews.** What in the context, and where.
+  </div>
+  ```
+- **Handouts.** Calvin, Luther and other later Christian voices stay on the
+  source sheets. They reach the handout only if they add something new about
+  how the original hearers understood the text.

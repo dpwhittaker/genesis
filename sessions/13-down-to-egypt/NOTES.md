@@ -101,6 +101,37 @@ build, so this file is for whoever builds the session, not for the class.
   several useful passages (WA 42, 471, 472, 479, 484, 485; WA 43, 117, 125,
   132, 133); they are cut, and the sheet says so.
 
+## David's rubric (2026-11-03), applied from this session forward
+
+Now in CLAUDE.md under "Which readers to quote". Applied to Session 13:
+
+- **Out:** *Genesis Rabbah* (40:2, 40:4–6, 41:1–3, 44:4, 45:1, 51:6, 52, 26:5),
+  *Tanhuma*, *Pirkei de Rabbi Eliezer*, Targum Onkelos, Targum
+  Pseudo-Jonathan. Gone from the handout, all three sheets and the README.
+- **Replaced on the handout:**
+  - famine as a trial → *Jubilees* 17:17–18;
+  - Sarai's "cage" prayer → dropped. The *Genesis Apocryphon*'s night prayer
+    (*"let him not have power this night to defile my wife"*) now stands in §7's
+    case for Abraham;
+  - "Hagar was Pharaoh's daughter" → the *Apocryphon*, where Pharaoh gives
+    Sarai Hagar (XX 32);
+  - "pave the way" (GenRab 40:6) → the textual parallels alone;
+  - the rider parable and "first prayer" (GenRab 52) → the Hebrew facts alone;
+  - the rulers reading of 6:2 (Onkelos, GenRab 26:5) → kings who claimed
+    divine fathers (Son of Re, Psalm 2:7, Gilgamesh). The readers sheet
+    explains why the rabbis' "rulers" is not quoted.
+- **Kept:** the Mishnah (Avot 5:3, BK 8:7) and the Talmud (BK 92a, BM 87a, BB
+  16a, Shabbat 32a, Kiddushin 39b, Berakhot 4a, Megillah 14a, Arakhin 16b,
+  the last new for 13:3).
+- **Red flags: none needed.** Each kept Talmud and Mishnah page was scanned for
+  Yeshu/minim/Balaam/Edom and similar. The hits were false positives, or Avot
+  5:19's "disciples of Balaam", 16 mishnayot away from 5:3, which we did not
+  treat as context.
+- **Violet flags: Luther, both sections.** Calvin's anti-Jewish remarks fall at
+  12:2–3 and 13:15, not on the comments quoted. Ambrose's *De Abraham* 1.2 and
+  Augustine's *Against Faustus* 22.33–37 were checked: no argument against
+  Jews in the passages used.
+
 ## The thread
 
 David's own question carries the lesson: *how did the man of the altars become

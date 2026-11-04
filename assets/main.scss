@@ -87,6 +87,28 @@
   }
 }
 
+/* ===== Source flags (CLAUDE.md, "Which readers to quote") =====
+   Red: a Jewish source whose context could hint at an argument against Jesus.
+   Violet: a Christian source quoted in the context of an argument against Jews
+   or Jewish culture.
+     <div class="flag flag-anti-jesus" markdown="1">**⚑ Flag: …** …</div> */
+.flag {
+  border-left: 4px solid;
+  padding: 0.5em 0.9em;
+  margin: 1em 0;
+  border-radius: 0 3px 3px 0;
+  font-size: 0.95em;
+}
+.flag > :first-child { margin-top: 0; }
+.flag > :last-child { margin-bottom: 0; }
+.flag-anti-jesus { border-color: #b22222; background: #fdf0f0; }
+.flag-anti-jesus > p:first-child > strong:first-child { color: #b22222; }
+.flag-anti-jewish { border-color: #5e4680; background: #f5f1f9; }
+.flag-anti-jewish > p:first-child > strong:first-child { color: #5e4680; }
+@media print {
+  .flag { border-left-width: 2.5px; background: transparent; page-break-inside: avoid; }
+}
+
 /* ===== Genesis 1 structure diagram (chiasm + forming/filling panels) ===== */
 /* Used on session 2. Bordered, labeled boxes that hold the full scripture text
    so the literary shape is visible at a glance, on screen and in print. */
