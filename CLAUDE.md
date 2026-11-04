@@ -63,19 +63,23 @@ and source sheets alike, from Session 13 forward:
 
 - **Jewish writings: keep them if they are demonstrably first century AD or
   earlier,** including material that was demonstrably oral in the first century
-  and written down later, **or if they are in the Mishnah or the Talmud.**
+  and written down later, **or if they are one of the classics compiled from
+  older tradition: the Mishnah, the Talmud, or Targum Onkelos.**
   - In: the Hebrew Bible, the Septuagint, the Dead Sea Scrolls, *Jubilees*,
     *1 Enoch*, Ben Sira, Philo, Josephus, the other Second Temple writers, the
-    Mishnah, and the Talmud.
+    Mishnah, the Talmud, and Targum Onkelos. Onkelos was added on 2026-11-03.
+    The Talmud credits it to the Yavneh generation (*Megillah* 3a), calls it
+    "our Targum" (*Kiddushin* 49a) and sets it for weekly reading (*Berakhot*
+    8a–b). Flag its renderings like any other classic.
   - Out: everything else, unless that particular tradition is demonstrably
     first century or also appears in the Mishnah or Talmud. That covers
     *Genesis Rabbah* and the other midrash collections (*Tanhuma*, *Pirkei de
-    Rabbi Eliezer*), the Targums (Onkelos, Pseudo-Jonathan), and all the
+    Rabbi Eliezer*), the other Targums (Pseudo-Jonathan, Neofiti), and all the
     medieval commentators (Rashi, Ramban, Ibn Ezra, Radak, the Zohar…).
   - *Why:* some Jewish writing after the Temple fell in AD 70 takes on the
     flavour of a polemic against Jesus as Messiah. The Mishnah and Talmud hold
     some of this too, but they gather older traditions and are classics, so
-    they stay.
+    they stay. Onkelos is the same kind of book.
 - **Red flag.** When the context of a kept Jewish passage holds anything that
   could hint at an argument against Jesus, flag it on the source sheet in red.
   - *Context* means the surrounding chapter or Talmud discussion, not just the

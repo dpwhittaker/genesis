@@ -160,7 +160,12 @@ Now in CLAUDE.md under "Which readers to quote". Applied to Session 13:
     older roots, and the Talmud itself endorses it ("our Targum," Kiddushin
     49a; the weekly reading "twice in Scripture and once in Targum," Berakhot
     8a–b). So the consistent alternative is to add it to the Mishnah/Talmud
-    exception, with flags. **David to decide.**
+    exception, with flags. **David decided (2026-11-03): add Onkelos to the
+    classics exception, with flags.** Restored: 6:2/6:4 on the handout and the
+    readers sheet (red flag: the 2nd-century turn away from "sons of God");
+    20:13 and 20:16 on the readers sheet (red flag on 20:13: the plural verb
+    with God removed, as at 35:7, which *Sanhedrin* 38b lists among the
+    heretics' proof-texts; hedged); a pointer from Hebrew note 29.
 
 ## The thread
 

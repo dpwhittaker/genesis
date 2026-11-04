@@ -15,14 +15,17 @@ story itself seems to give: that God kept his promise when Abram did not.
 
 **How to read it.** These are witnesses to how the passage was heard, not
 Scripture. The class follows a rule for which readers to quote. Jewish writings
-are kept if they are first century AD or earlier, or if they are in the Mishnah
-or the Talmud. Later midrash, the Targums and the medieval commentators are
+are kept if they are first century AD or earlier, or if they belong to the
+classics compiled from older tradition: the Mishnah, the Talmud, and Targum
+Onkelos. Later midrash, the other Targums and the medieval commentators are
 left out, because some Jewish writing after AD 70 argues against Jesus as
 Messiah. Christian writers of any date are kept. Flags mark any kept passage
 whose context argues against Jesus (red) or against Jews (violet). Dates:
 *Jubilees*, 2nd century BCE; the *Genesis Apocryphon*, copied 1st century BCE;
 Philo of Alexandria, c. 20 BCE–50 CE; Josephus, *Antiquities*, 93–94 CE; the
-Mishnah (including *Pirkei Avot*), c. 200 CE; Ambrose, *On Abraham*, c. 380s;
+Mishnah (including *Pirkei Avot*), c. 200 CE; Targum Onkelos, composed in
+Palestine probably in the late 1st or 2nd century, final form Babylonian (3rd–5th
+century); Ambrose, *On Abraham*, c. 380s;
 Augustine, *Against Faustus* c. 400 and *City of God* 413–426; the
 Babylonian Talmud, edited c. 500–600; Luther, *Lectures on Genesis*, 1535–45;
 Calvin, *Genesis* (1554).
@@ -702,6 +705,40 @@ his *Questions and Answers on Genesis*, Book 4, which survives only in an
 Armenian translation; its English (R. Marcus, Loeb, 1953) is under copyright,
 so it is not quoted here.
 
+### Targum Onkelos
+
+Onkelos is the synagogue's standard Aramaic translation of the Torah. The
+Talmud credits it to *"Onkelos the convert… from the mouths of Rabbi Eliezer and
+Rabbi Yehoshua"* (*Megillah* 3a), teachers of the generation after AD 70, and
+calls it *"our Targum"* (*Kiddushin* 49a). It is mostly literal, but it smooths
+two verses here. The Metsudah edition's brackets give the Aramaic where it
+departs from the Hebrew:
+
+> When Elohim caused me to wander from my father's house **[When the nations
+> strayed after the works of their hands, Elohim brought me close to His
+> worship from my father's house]**, I said to her, this is the kindness
+> [goodness] you shall do for me. *(Onkelos, Genesis 20:13)*
+
+<div class="flag flag-anti-jesus" markdown="1">
+**⚑ Flag: possible argument against Jesus.** The Hebrew of 20:13 has a
+*plural* verb with *ʾĕlōhîm* (*hiṯʿû*, "they made me wander"). Onkelos gives
+the plural to the nations and puts the LORD, singular, in God's place. It does
+the same with the plural verb at 35:7 (*"there God was revealed"*), and the
+Talmud lists 35:7 among the verses *"the heretics"* used to argue *"that there
+is more than one god"* (*Sanhedrin* 38b). Who those heretics were is debated.
+Scholars think they included several groups, Christians among them (A. F.
+Segal, *Two Powers in Heaven*, 1977). The hedge: the change at 20:13 more
+likely answers the other problem in the verb, which can mean "made me go
+astray." Onkelos says nothing about its reasons. Luther, for what it is worth,
+read the plural of 20:13 as the Trinity (WA 43, 128–29).
+</div>
+
+> It will be for you a [compensational] eye covering for all who are with you,
+> that you may face every one. **[It will be for you a garment of honor, in
+> return for my having sent for you, and taken you, and seeing you and all that
+> is with you. And regarding everything that you said, you were just.]**
+> *(Onkelos, Genesis 20:16)*
+
 ### The Talmud: the guest, the prayer, and Sarah's age
 
 The Mishnah uses Genesis 20 to teach that paying damages is not enough; the
@@ -924,15 +961,30 @@ the bride *first, and the bridegroom afterwards* (A. R. George, *The Babylonian
 Gilgamesh Epic*, 2003; on Session 8's **[neighbours
 sheet](../../08-sons-of-god/texts/the-neighbors.html)**).
 
-**The rabbis' "rulers," and why it is not quoted here.** From the second
-century AD, rabbinic sources read *bənê hāʾĕlōhîm* in Genesis 6:2 as "the sons
-of the judges" or "of the rulers," and one teacher cursed anyone who translated
-it "sons of God." That reading comes from the period the class's rule for
-Jewish sources is wary of. It is not in the Mishnah, and we have not found it
-in the Talmud. Scholars have long read the turn away from angels, and the curse
-on the words "sons of God," as partly an answer to readings then current among
-Enoch's readers and the Christians (A. Y. Reed, *Fallen Angels and the History
-of Judaism and Christianity*, 2005). Session 8's sheets quote it in full.
+**The synagogue's "rulers."** The Targum reads the kings into the verse itself:
+
+> **The sons of the rulers** saw that the daughters of man were fair and they
+> took for themselves wives from whomever they chose [wanted]. — 6:2
+>
+> There were giants on the earth in those days, and also later, when **the sons
+> of the rulers** came to the daughters of man and they bore children to them.
+> These were the mightiest ones who ever existed. [They were] men of renown.
+> — 6:4 *(Targum Onkelos)*
+
+<div class="flag flag-anti-jesus" markdown="1">
+**⚑ Flag: possible argument against Jesus.** *Bənê rabrəbayyā*, "the sons of
+the great ones," replaces the Hebrew's "sons of God." It belongs to a
+second-century rabbinic turn away from that phrase. In *Genesis Rabbah*, which
+the class's rule leaves out, Rabbi Shimon bar Yoḥai calls them the sons of
+judges and curses anyone who translates the phrase literally. Scholars have
+long read that turn as partly an answer to the angel reading, then current
+among Enoch's readers and among Christians (P. S. Alexander, "The Targumim and
+Early Exegesis of 'Sons of God' in Genesis 6," *Journal of Jewish Studies* 23,
+1972; A. Y. Reed, *Fallen Angels and the History of Judaism and Christianity*,
+2005). The hedge: Onkelos gives no reason. Avoiding language that seems to
+multiply divine beings is its habit throughout the Torah, and the kings reading
+can stand on its own evidence (above).
+</div>
 
 **Israel's own kings.** Samuel's warning about kingship turns on the verb
 *lāqaḥ*, "take," four times (1 Samuel 8:11, 13, 14, 16). David *saw* a woman
@@ -1000,6 +1052,6 @@ touch her"* (20:6); *"because of Sarah, Abraham's wife"* (20:18, literally).
 
 ---
 
-*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. The Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC); Mishnah Avot from J. Kulp, Mishnah Yomit (CC BY); R. T. Herford, Christianity in Talmud and Midrash (1903, public domain); both via Sefaria. Original working translations (ours) of Ambrose, De Abraham (ed. K. Schenkl, CSEL 32.1, 1897). Luther, Lectures on Genesis (given 1535–45; chapters 12–25 first printed at Nuremberg in 1550 from students' notes, ed. V. Dietrich), in an original working translation from the Latin of D. Martin Luthers Werke (Weimar), vol. 42 (1911) and vol. 43 (1912), public domain, cited as WA volume and page (scans at archive.org/details/werkekritischege42luthuoft and archive.org/details/dmartinlutherswe143luth). Augustine, Reply to Faustus, trans. R. Stothert, and City of God, trans. M. Dods (NPNF, 1887, public domain); Calvin, Commentaries on Genesis, trans. J. King (1847, public domain), both via CCEL. The Genesis Apocryphon (1Q20) in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC/CACCHT Dead Sea Scrolls dataset, github.com/ETCBC/dss, CC BY-NC 4.0). Jubilees from R. H. Charles (1917); Gilgamesh from R. Campbell Thompson (1928); Philo, On Abraham, from C. D. Yonge (1854); Josephus from W. Whiston (1737); Pseudo-Eupolemus and Artapanus from E. H. Gifford's Eusebius (1903); all public domain. Described, not quoted: U. Cassuto, From Adam to Noah (Hebrew 1944; English 1961).*
+*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. The Talmud from the William Davidson Edition (Koren–Steinsaltz, CC BY-NC); Mishnah Avot from J. Kulp, Mishnah Yomit (CC BY); Targum Onkelos from the Metsudah Chumash (2009, CC BY-NC); R. T. Herford, Christianity in Talmud and Midrash (1903, public domain); both via Sefaria. Original working translations (ours) of Ambrose, De Abraham (ed. K. Schenkl, CSEL 32.1, 1897). Luther, Lectures on Genesis (given 1535–45; chapters 12–25 first printed at Nuremberg in 1550 from students' notes, ed. V. Dietrich), in an original working translation from the Latin of D. Martin Luthers Werke (Weimar), vol. 42 (1911) and vol. 43 (1912), public domain, cited as WA volume and page (scans at archive.org/details/werkekritischege42luthuoft and archive.org/details/dmartinlutherswe143luth). Augustine, Reply to Faustus, trans. R. Stothert, and City of God, trans. M. Dods (NPNF, 1887, public domain); Calvin, Commentaries on Genesis, trans. J. King (1847, public domain), both via CCEL. The Genesis Apocryphon (1Q20) in an original working translation made for this class from the Aramaic transcription of M. G. Abegg Jr., J. E. Bowley and E. M. Cook (ETCBC/CACCHT Dead Sea Scrolls dataset, github.com/ETCBC/dss, CC BY-NC 4.0). Jubilees from R. H. Charles (1917); Gilgamesh from R. Campbell Thompson (1928); Philo, On Abraham, from C. D. Yonge (1854); Josephus from W. Whiston (1737); Pseudo-Eupolemus and Artapanus from E. H. Gifford's Eusebius (1903); all public domain. Described, not quoted: U. Cassuto, From Adam to Noah (Hebrew 1944; English 1961).*
 
 [← Back to Session 13](../)

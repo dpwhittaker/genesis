@@ -473,7 +473,9 @@ to a pagan king. And the verb ***tāʿâ*** means "to wander, stray, go astray":
 Hagar *"wandered"* in the wilderness of Beersheba (21:14); Joseph was found
 *"wandering"* in a field (37:15); *"All of us had wandered off like sheep"*
 (Isaiah 53:6). Abraham describes God's call in 12:1 not as *"the land that I
-will show you"* but as being made to wander.
+will show you"* but as being made to wander. The Aramaic Targum Onkelos
+rewrites the verse so that the nations stray and the LORD draws Abraham near.
+It is quoted, with a flag, on the readers' sheet.
 
 ### 30. "Your loyalty" — ḥesed
 
