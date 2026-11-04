@@ -33,11 +33,14 @@ What NotebookLM receives is the clean plain text that `prep-sources.sh` makes �
 .claude/skills/notebooklm/prep-sources.sh <slug> <scratchpad-dir>
 ```
 
-## Step 2 — pick the browser (required by the tool)
+## Step 2 — use the browser on this computer
 
-Call `list_connected_browsers`. Then **you MUST** call `AskUserQuestion` listing **every** connected browser as its own option (label = display name, deviceId in parentheses), plus a final option labeled exactly:
-`Open a confirmation screen in every connected Chrome extension and let me select the right one there.`
-Do not pick one yourself. On the user's choice: `select_browser` with that deviceId, or `switch_browser` for the final option. Prefer the browser flagged as on **this computer** if the user is unsure (downloads then land locally). If none are connected, stop and tell the user to open Chrome with the extension signed into the same claude.ai account.
+David's standing instruction (2026-11-04): **use the Chrome running on this computer automatically, and only stop and ask him if it is not available or not signed in.**
+
+Call `list_connected_browsers`.
+- **This computer's browser is connected** (`onThisComputer: true`, or `isLocal: true` with Linux as the platform). `select_browser` with its deviceId, unless it is already `inUse`, and carry on. Don't ask.
+- **No browser here is connected.** Stop and tell David to open Chrome on this machine with the Claude extension, signed into the same claude.ai account. If other browsers are connected, offer them with `AskUserQuestion`: one option per browser (display name as the label, deviceId in parentheses), plus a final option labelled exactly `Open a confirmation screen in every connected Chrome extension and let me select the right one there.` Remember that downloads then land on that device (step 7 fallback).
+- **Not signed in.** If the browser is connected but NotebookLM shows a Google sign-in wall (step 3), stop and ask David to sign in. Never enter credentials.
 
 ## Step 3 — open a FRESH notebook for this lesson
 
