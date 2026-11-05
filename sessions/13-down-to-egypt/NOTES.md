@@ -313,10 +313,14 @@ Written: handout `index.md` (title and map on page 1, three pages of text; PDF
 `13-down-to-egypt.pdf`, 4 pages, rendered with print-session `--publish`, page
 turns checked); the map; three source sheets — `texts/egypt-in-hebrew.md`,
 `texts/early-readers.md`, `texts/the-way-to-egypt.md`; README entry. Sessions
-13–18 renumbered 14–19. **Not yet done:** panel review, podcasts, publishing.
-No "Next week" section. Under the re-pacing of 2026-11-04 the next session is
+13–18 renumbered 14–19. No "Next week" section. Under the re-pacing of 2026-11-04 the next session is
 14, *Abram and Lot Part Ways* (Genesis 13), and Genesis 26:1–11 (Isaac's
 "she is my sister") counts as read here, in the three-tellings table.
+
+Since then (2026-11-04): Genesis 20 added, so the PDF is now 6 pages; the panel
+review is applied (section "Panel review" above); podcasts made (short 23m,
+long 43m). Published 2026-11-04: Church Center resources (4), group email,
+GroupMe.
 
 **Hebrew facts (OSHB, by code):** *mah-zōʾṯ ʿāśîṯ(ā)* ×10 (Gen 3:13; 12:18;
 26:10; 29:25; 42:28; Exod 14:5, 11; Judg 2:2; 15:11; Jonah 1:10); *yāraḏ* +
