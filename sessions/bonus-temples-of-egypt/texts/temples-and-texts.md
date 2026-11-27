@@ -351,6 +351,7 @@ far left are a modern reconstruction, not the wall as carved.
 | Model of the Karnak temples | site museum, Karnak, Luxor | 2 |
 | Pylon, west tower | temple of Horus, Edfu | 3 |
 | Hall of columns, central aisle | Karnak | 4 |
+| Hall of columns, across the rows (visitors' faces blurred) | Karnak | 4 |
 | Colossi of Ramesses II, and Re-Horakhty above the door | great temple, Abu Simbel | 5 |
 | Ramesses II kneels with wine before the deified Ramesses II | great temple, Abu Simbel, side room V off the great hall | 6 |
 | The sanctuary statues | great temple, Abu Simbel | 6 |

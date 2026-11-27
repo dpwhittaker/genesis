@@ -121,6 +121,8 @@ lives:
 
 ## 4. A marsh and a garden
 
+<figure class="brick-figure plate-float"><img src="photos/karnak-columns.jpg" alt="An angled view across Karnak's hall of columns: rows of huge carved columns under stone roof beams, sky showing between them, and a few visitors standing at the foot of the nearest column, reaching barely above its base."><figcaption><span class="where">Egypt · Karnak</span> Looking across the rows. The people at the foot of the great column show the scale.</figcaption></figure>
+
 Karnak's hall of columns has 134 of them. The twelve down the middle stand
 about 70 feet high, carved as papyrus stalks in flower; the rest are papyrus in
 bud. An Egyptian temple was the world on its first morning: the marsh around the

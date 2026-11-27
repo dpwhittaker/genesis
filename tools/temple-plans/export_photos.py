@@ -12,6 +12,7 @@ crops = {
  '1000':('karnak-model',(0.05,0.43,1.0,0.92)),
  '0718':('edfu-pylon',(0.0,0.12,1.0,0.64)),
  '1028':('karnak-hypostyle',(0.0,0.0,1.0,0.95)),
+ # 1024 (karnak-columns) is the full frame with visitors' faces blurred: see blur_faces.py
  '0855':('abu-simbel-sanctuary',(0.15,0.28,0.82,0.93)),
  '0829':('abu-simbel-offering',(0.0,0.2,1.0,0.82)),
  # 0818 (abu-simbel-self-offering) is made separately: see retouch/README.md
