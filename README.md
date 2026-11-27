@@ -105,6 +105,8 @@ Each session has its own page with the passage, background reading, discussion q
 
 **Bonus**
 
+- [The House of God and the Houses of the Gods](sessions/bonus-temples-of-egypt/) — the temples of Egypt, photographed on a trip up the Nile in November 2026, beside the tabernacle, Solomon's temple, the Second Temple, Ezekiel's vision and the new Jerusalem. Egypt's temples and Israel's share one plan (court, hall, dark inner room); the meaning is in the differences: a king smiting enemies on the gate against pillars with names, a god in a statue against an empty throne, a god who is fed against a God who feeds, a royal war tent against God's tent in the middle of the camp, and gates multiplied to keep people out against a city whose gates never shut.
+
 51. [The Word, the Spirit, and the Parting of the Ways](sessions/51-bonus-word-and-spirit/) — how Jews and Christians who once shared a language for God's Word, Wisdom and Spirit came to part, from AD 70 to Nicaea (in development)
 {: start="51"}
 
