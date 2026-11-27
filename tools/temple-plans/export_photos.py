@@ -14,7 +14,7 @@ crops = {
  '1028':('karnak-hypostyle',(0.0,0.0,1.0,0.95)),
  '0855':('abu-simbel-sanctuary',(0.15,0.28,0.82,0.93)),
  '0829':('abu-simbel-offering',(0.0,0.2,1.0,0.82)),
- '0818':('abu-simbel-self-offering',(0.14,0.10,0.93,0.72)),  # left edge stops short of a visitor's arm
+ # 0818 (abu-simbel-self-offering) is made separately: see retouch/README.md
  '0282':('anubis-shrine',(0.28,0.44,0.92,1.0)),
  '0284':('canopic-shrine-goddess',(0.02,0.05,0.9,0.95)),
  '0902':('philae-cross',(0.0,0.05,1.0,0.95)),

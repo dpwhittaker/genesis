@@ -68,10 +68,11 @@ David asked for three changes after reading the first version:
   Other, and its priests carve God's creatures, never God or king, because every
   human being is God's image and only God is worshipped. (Item 0853, which looks
   similar, is the king offering flowers to Ptah in a kiosk, Porter–Moss scene
-  108: not the self-offering.) The crop of 0818 stops just short of a visitor's
-  arm; David offered a Gemini key to fill in the area it covers. If that happens,
-  re-export with the fuller crop and say on the source sheet that the left edge
-  was retouched.
+  108: not the self-offering.) A visitor's arm covered the left edge of 0818;
+  at David's request Gemini (Nano Banana Pro) redrew that corner, and only the
+  corner was blended back in (`tools/temple-plans/retouch/`). The caption, the
+  credits and the source sheet say so. David keeps the key in his own secret
+  store; it is not in this repo.
 - **Page 9, Kadesh replaced.** The Kadesh camp page (Homan's reading) was
   "a little weak." In its place: which Pharaoh, with every proposed date for
   Joseph and the Exodus, a timeline (`dates.svg`, from

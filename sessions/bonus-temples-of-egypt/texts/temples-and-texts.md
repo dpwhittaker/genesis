@@ -339,9 +339,12 @@ cubit about 52.5 cm.
 ### Our own photographs
 
 Taken on our trip up the Nile, 18–26 November 2026, and
-cropped to leave out people. Free to use for this study. The photograph of
-Ramesses before himself (page 6) is cropped at the left, just short of a
-visitor's arm, so the edge of the god's throne is cut off.
+cropped to leave out people. Free to use for this study. In the photograph of
+Ramesses before himself (page 6), a visitor's arm and phone covered the left
+edge. Google's Gemini (the "Nano Banana Pro" image model) redrew that corner,
+and only that corner was blended back into the photograph; the rest is
+untouched. So the back of the god's throne and the strip of hieroglyphs at the
+far left are a modern reconstruction, not the wall as carved.
 
 | Picture | Where | Page |
 |---|---|---|
