@@ -52,6 +52,40 @@ The handout's photos are cropped (no faces) and exported at 1600 px with the
 metadata stripped (the originals carry GPS). The exports are in `photos/`; the
 crops are in `tools/temple-plans/`.
 
+## Revisions (2026-11-27, later the same day)
+
+David asked for three changes after reading the first version:
+
+- **Page 10, the Coptic curtain.** Western readers need to know that the
+  curtain is opened in worship: the priest draws it open at the Raising of
+  Incense, with a prayer for mercy. Added to the text, with the sources on the
+  source sheet.
+- **Page 6, the king who worships himself.** Album item 0818 (Abu Simbel, side
+  room V off the great hall: Ramesses kneels with wine before the deified
+  Ramesses; Porter–Moss VII scenes 67–68) replaced the Edfu naos. David's
+  framing: Egypt's temples, in the end, centre on the king worshipping himself
+  and making his subjects fall in line; Israel worships the unseen, unnameable
+  Other, and its priests carve God's creatures, never God or king, because every
+  human being is God's image and only God is worshipped. (Item 0853, which looks
+  similar, is the king offering flowers to Ptah in a kiosk, Porter–Moss scene
+  108: not the self-offering.) The crop of 0818 stops just short of a visitor's
+  arm; David offered a Gemini key to fill in the area it covers. If that happens,
+  re-export with the fuller crop and say on the source sheet that the left edge
+  was retouched.
+- **Page 9, Kadesh replaced.** The Kadesh camp page (Homan's reading) was
+  "a little weak." In its place: which Pharaoh, with every proposed date for
+  Joseph and the Exodus, a timeline (`dates.svg`, from
+  `tools/temple-plans/dates.py`) and the Merneptah Stele. The stele photo is a
+  1904 public-domain placeholder; David hoped to photograph the stele himself
+  on 28 November. Swap it in (`images/merneptah-stele-1904.jpg` →
+  `photos/merneptah-stele.jpg`), fix the caption's "(photo 1904, public
+  domain)", the credits line and the source sheet's picture tables.
+
+Also from the album, for the Joseph sessions: item 0301 is the stela of the
+vizier Samontu (GEM, label "01": Dynasty 12–13, granite, from Abydos; "shown
+with his official seal hanging around his neck. His son Ankhu also later became
+a vizier"), item 0302 its label. Compare Genesis 41:42.
+
 ## Possible later uses
 
 - Joseph sessions (37–50): the Valley of the Kings tombs, the GEM's

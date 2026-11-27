@@ -47,6 +47,37 @@ Women (5:2–3), and then the dawn procession:
 The words they quote are Ezekiel 8:16. The chapter around it is about the
 festival alone, with no argument against anyone, so it carries no flag.
 
+### The Mishnah: the Name spoken in the temple (Yoma 6:2; Sotah 7:6)
+
+On the Day of Atonement the high priest confessed Israel's sins over the
+scapegoat, saying the divine name as it is written:
+
+> He then came to the scapegoat and laid his two hands upon it and he made
+> confession. And thus he would say: "Please, 'Hashem'! They have done wrong,
+> they have transgressed, they have sinned before You, Your people the House of
+> Israel. Please, in the name of Hashem (Bashem)! Forgive the wrongdoings, the
+> transgressions, the sins which your people, the House of Israel, have
+> committed and transgressed and sinned before You, as it is written in the
+> torah of Moses Your servant: "For on this day shall atonement be made for you
+> [to cleanse you of all your sins; you shall be clean before the Lord"]
+> (Leviticus 16:30). And the priests and the people standing in the courtyard,
+> when they would hear God's name explicated coming out of the high priest's
+> mouth, would bend their knees, bow down and fall on their faces and say
+> "Blessed be the name of His glorious kingdom for ever and ever!"
+> — Mishnah *Yoma* 6:2, trans. Joshua Kulp, *Mishnah Yomit* (via
+> [Sefaria](https://www.sefaria.org/Mishnah_Yoma.6.2), CC BY)
+
+Outside the temple a substitute was used:
+
+> In the Temple the name was uttered as it is written, but in the province in
+> its substituted name.
+> — Mishnah *Sotah* 7:6, trans. Joshua Kulp, *Mishnah Yomit* (via
+> [Sefaria](https://www.sefaria.org/Mishnah_Sotah.7.6), CC BY)
+
+*Yoma* 6 is the scapegoat ritual and *Sotah* 7 the languages in which various
+blessings may be said; neither argues against anyone, so neither carries a
+flag.
+
 ### The Talmud: two chests in the wilderness (Sotah 13a–b)
 
 The Mishnah (*Sotah* 1:9) says that no one had a greater burial than Joseph,
@@ -118,15 +149,60 @@ partition, the hostility."*
 Translation: William Whiston (1737), public domain, from the [Perseus Digital
 Library](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0148:book=5:whiston%20chapter=5).
 
+### Josephus on the Hyksos and the 430 years
+
+In *Against Apion*, written about AD 95 to answer Greek and Egyptian writers who
+belittled the Jews, Josephus quotes the Egyptian priest Manetho (3rd century BC)
+on the "Hycsos, that is, Shepherd-kings," who ruled Lower Egypt and were then
+driven out to Judea, where they built Jerusalem (1.73–92). He concludes:
+
+> And evident it is from the number of years by him set down belonging to this
+> interval, if they be summed up together, that these shepherds, as they are
+> here called, who were no other than our forefathers, were delivered out of
+> Egypt, and came thence, and inhabited this country, three hundred and
+> ninety-three years before Danaus came to Argos.
+> — *Against Apion* 1.103 (Whiston 1.16)
+
+On how long Israel was in Egypt, he follows the reckoning of the Greek and
+Samaritan texts of Exodus 12:40, which count the 430 years from Abraham:
+
+> They left Egypt in the month Xanthicus, on the fifteenth day of the lunar
+> month; four hundred and thirty years after our forefather Abraham came into
+> Canaan, but two hundred and fifteen years only after Jacob removed into Egypt.
+> — *Antiquities* 2.318 (Whiston 2.15.2)
+
+Paul counts the same way: *"The law that came 430 years later does not cancel a
+covenant previously ratified by God"* (Galatians 3:17), the 430 years running
+from the promise to Abraham to Sinai. Both passages defend Israel's antiquity
+and argue against no one, so they carry no flag. Translation: William Whiston
+(1737), public domain, via
+[Wikisource](https://en.wikisource.org/wiki/Against_Apion/Book_I) (*Against
+Apion*) and [Wikisource](https://en.wikisource.org/wiki/The_Antiquities_of_the_Jews/Book_II)
+(*Antiquities*).
+
 ---
 
 ## 2. Egypt and Mesopotamia
 
-- **The Memphite Theology** — *"He made likenesses of their bodies to the
-  satisfaction of their hearts. Then the gods entered into their bodies of
-  every wood and every stone and every metal."* J. H. Breasted's translation
-  (1901), public domain; the full passage is on Session 1's
-  **[Memphite Theology](../../01-the-neighbors-stories/texts/memphite-theology.html)**.
+- **The Merneptah Stele** (Egyptian Museum, Cairo, JE 31408 / CG 34025), about 1208 BC,
+  Merneptah's fifth year. A granite stele of Amenhotep III, reused: Merneptah
+  carved its back with a hymn on his victory over the Libyans, which ends with
+  a strophe on Canaan:
+
+  > Plundered is Pekanan [Canaan], with every evil,  
+  > Carried off is Askalon,  
+  > Seized upon is Gezer,  
+  > Yenoam is made as a thing not existing.  
+  > Israel is desolated, his seed is not;  
+  > Palestine [Kharu] has become a widow for Egypt.  
+  > — J. H. Breasted, *Ancient Records of Egypt* III (1906), §617, public
+  > domain ([archive.org](https://archive.org/details/cu31924082479241));
+  > his transliterations left out, the bracketed glosses ours
+
+  The place names are written with the sign for a foreign land; *Israel* with
+  the sign for a people. Breasted notes (§605) that "his seed is not" is a stock
+  phrase used of other defeated peoples on the same monuments, so it says
+  nothing about Israel in particular.
 - ***Atrahasis*** — *"let man bear the load of the gods! Let man carry the
   basket of the god."* From the original working translation made for Session
   1, on **[Atrahasis](../../01-the-neighbors-stories/texts/atrahasis.html)**.
@@ -161,17 +237,79 @@ Library](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0148
   fed the image, then closed and sealed it again, backing out and sweeping away
   his footprints. The king was in principle the only priest; the priests served
   in his name.
-- **The Kadesh camp**: M. M. Homan, "The Divine Warrior in His Tent," *Bible
-  Review* 16:6 (December 2000), and *To Your Tents, O Israel!* (Brill, 2002),
-  developing H. Gressmann (1913) and K. A. Kitchen. Homan reads the camp scenes
-  (at Abu Simbel, on the north wall of the great hall, and at Luxor and
-  elsewhere) as a rectangle of shields twice as long as wide, entered from the
-  east, with the king's tent near the middle: a reception room and a square
-  throne room, where winged Horus figures flank the king's name. Against: the
-  reliefs are pictures, not surveyed plans; Homan himself notes that the 2:1
-  ratio does not hold in every dimension; R. E. Friedman reconstructs a
-  narrower tabernacle that loses the parallel; and the more common critical
-  view is that the tabernacle's description was modelled on Solomon's temple.
+- **Ramesses the god** (page 6): B. Porter and R. L. B. Moss, *Topographical
+  Bibliography* VII, *Nubia* (1951), pp. 95–111, list the deified Ramesses II
+  dozens of times in the great temple. Our photograph is from the side rooms off
+  the great hall, where the king *"kneels with wine before deified Ramesses
+  II"* (Room V, scenes 67–68); the god wears the king's *nemes* headcloth and
+  cobra under a sun disc. In the great hall the king *"presents two rows of
+  Nubian captives to Amen-re', deified Ramesses II, and Mut"* and Hittite
+  captives to Re-Horakhty, the deified king (*"added later"*) and Iusaas
+  (scenes 43–44). The sanctuary's four statues are Ptah, Amun-Re, the deified
+  Ramesses and Re-Horakhty (scene 115). The standard study is L. Habachi,
+  *Features of the Deification of Ramesses II* (1969).
+- **Worship of the king's statues**: stelae from the region of Qantir, the site
+  of Pi-Ramesses, now in the Pelizaeus-Museum, Hildesheim, show a singer of
+  Montu, Isis, and an elite soldier, Hesi, adoring colossal statues of Ramesses
+  named *"Usermaatre Setepenre, Montu of the Two Lands"* (Global Egyptian
+  Museum, [no. 10520](https://www.globalegyptianmuseum.org/detail.aspx?id=10520)
+  and [no. 10524](https://www.globalegyptianmuseum.org/detail.aspx?id=10524);
+  Habachi 1969).
+- **Tutankhamun**: *twt-ꜥnḫ-jmn*, "living image of Amun"; *twt* is a statue or
+  image.
+- **Kings' names**: Ramesses II recut many older statues and monuments with his
+  own cartouches. The Bible names no pharaoh before Shishak (Shoshenq I), who
+  invaded in Rehoboam's fifth year, about 925 BC (1 Kings 14:25).
+- **The Coptic curtain** (page 10): a Coptic church's sanctuary (*haikal*) is
+  closed off by a wooden screen whose central door hangs with a curtain. At the
+  Raising of Incense, the morning and evening office that opens worship, the
+  priest bows before the sanctuary and opens the curtain, praying for mercy to
+  the Father and the Trinity, then enters (the Euchologion's rubric, and
+  Fr. Jacob Nadian's lecture on the Raising of Incense, St Bishoy Coptic
+  Orthodox Church, Mississauga).
+
+### Which Pharaoh? The dates on page 9
+
+- **Egypt's kings** follow I. Shaw (ed.), *The Oxford History of Ancient Egypt*
+  (2000): 12th Dynasty 1985–1773 BC; 13th 1773–after 1650; 15th (Hyksos)
+  c. 1650–1550; 18th 1550–1295; 19th 1295–1186. Senusret III 1870–1831; Ahmose
+  1550–1525; Thutmose III 1479–1425; Hatshepsut 1473–1458; Amenhotep II
+  1427–1400; Seti I 1294–1279; Ramesses II 1279–1213; Merneptah 1213–1203. Other
+  chronologies move these by a decade or two.
+- **The early date**: 1 Kings 6:1 counts 480 years from the Exodus to the fourth
+  year of Solomon, about 967/966 BC in E. R. Thiele's chronology, which gives
+  1446. Jephthah's *"300 years"* in Heshbon (Judges 11:26) fits it. On this
+  view Thutmose III is the king of the oppression and Amenhotep II the king of
+  the Exodus. Hatshepsut as the "Pharaoh's daughter" of Exodus 2 is a popular
+  suggestion resting only on the dates.
+- **The late date**: Exodus 1:11 names *"Pithom and Rameses"*; Pi-Ramesses, at
+  Qantir in the eastern Delta, was built by Seti I and Ramesses II beside the
+  ruins of Avaris. On this view the 480 years are a round figure, twelve
+  generations of forty years where a real generation is nearer twenty-five, or a
+  total of partly overlapping periods (K. A. Kitchen, *On the Reliability of the
+  Old Testament*, 2003). Against it, Genesis 47:11 already calls Joseph's
+  district *"the land of Rameses,"* so the name may be the one the place bore
+  when the books were written.
+- **The Hyksos**: Josephus, *Against Apion* 1.73–105, after Manetho (above).
+  Among modern historians, D. B. Redford (*Egypt, Canaan, and Israel in Ancient
+  Times*, 1992) sees the expulsion of the Hyksos as the memory behind the Exodus
+  story.
+- **Joseph**: Exodus 12:40 counts 430 years in Egypt in the Hebrew text; the
+  Greek reads *"in the land of Egypt and in the land of Canaan,"* and the
+  Samaritan text is similar. Galatians 3:17 and Josephus (*Antiquities* 2.318)
+  count the 430 years from Abraham, leaving 215 in Egypt. (Genesis 15:13 and
+  Acts 7:6 give 400 years of oppression.) Joseph was 30 when he rose (Genesis
+  41:46) and 39 when Jacob came (45:6), so: early date and 430 years, Jacob
+  arrives 1876 and Joseph rises about 1885, under Senusret II or III; early date
+  and 215 years, about 1670; late date and 430 years, about 1700, at the end of
+  the 13th Dynasty or under the Hyksos.
+- **A smaller exodus**: many historians think Israel grew mostly within Canaan
+  and that a group from Egypt brought the story. R. E. Friedman (*The Exodus*,
+  2017) points to the Levites' Egyptian names: Moses (*ms*, "born"), Phinehas
+  (*pꜣ-nḥsy*, "the Nubian"), Hophni.
+- **Merneptah**: the stele is dated to his fifth year, about 1208 BC. Older
+  books sometimes made him the pharaoh of the Exodus; his own stele, with Israel
+  already in Canaan, rules that out.
 
 ---
 
@@ -201,7 +339,9 @@ cubit about 52.5 cm.
 ### Our own photographs
 
 Taken on our trip up the Nile, 18–26 November 2026, and
-cropped to leave out people. Free to use for this study.
+cropped to leave out people. Free to use for this study. The photograph of
+Ramesses before himself (page 6) is cropped at the left, just short of a
+visitor's arm, so the edge of the god's throne is cut off.
 
 | Picture | Where | Page |
 |---|---|---|
@@ -209,11 +349,10 @@ cropped to leave out people. Free to use for this study.
 | Pylon, west tower | temple of Horus, Edfu | 3 |
 | Hall of columns, central aisle | Karnak | 4 |
 | Colossi of Ramesses II, and Re-Horakhty above the door | great temple, Abu Simbel | 5 |
+| Ramesses II kneels with wine before the deified Ramesses II | great temple, Abu Simbel, side room V off the great hall | 6 |
 | The sanctuary statues | great temple, Abu Simbel | 6 |
-| The naos of Nectanebo II | temple of Horus, Edfu | 6 |
 | The king offering to a god | great temple, Abu Simbel | 7 |
 | Tutankhamun's Anubis shrine; a goddess of his canopic shrine | Grand Egyptian Museum, Giza | 8 |
-| Ramesses in council, from the Kadesh reliefs | great temple, Abu Simbel, north wall of the great hall | 9 |
 | A cross among the hieroglyphs | temple of Isis, Philae | 10 |
 | The sanctuary screen and curtain | the Hanging Church (St Mary), Old Cairo | 10 |
 
@@ -228,19 +367,8 @@ cropped to leave out people. Free to use for this study.
 | The ark and the high priest (page 6) | engraving from Archimandrite Nikifor, *Popular Bible Encyclopedia* (Moscow, 1891–92) | public domain | [Commons](https://commons.wikimedia.org/wiki/File:%D0%9E%D1%87%D0%B8%D1%81%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5_(%D0%91%D0%AD%D0%90%D0%9D).png) |
 | The spoils of Jerusalem, Arch of Titus, Rome, c. AD 81 (page 7) | photo: Jebulon | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Arch_Titus,_relief_Jerusalem_treasure,_Forum_Romanum,_Rome,_Italy.jpg) |
 | Full-size replica of the ark, Augusta Victoria, Jerusalem (page 8) | photo: Dr. Avishai Teicher, PikiWiki – Israel free image collection project | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | [Commons](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_53940_augusta_victoria.jpg) |
+| The Merneptah Stele in the Egyptian Museum, Cairo (page 9; a placeholder until we photograph it ourselves) | Underwood & Underwood, stereograph no. 14, "The stela of Amenophis III, raised by Merneptah and bearing the earliest mention of Israel" (1904) | public domain (published 1904; the scan is tagged CC BY-SA 2.5 on Commons, from TIMEA) | [Commons](https://commons.wikimedia.org/wiki/File:The_Stela_of_Amenophis_III,_raised_by_Merneptah_and_bearing_the_earliest_mention_of_Israel_--Cairo,_Egypt._(14)_(1904)_-_front_-_TIMEA.jpg) |
 | The Temple warning inscription, Istanbul Archaeology Museums (page 10) | photo: Prof. Yong Woo Park | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Temple_Warning_Inscription_from_Jerusalem_Istanbul_Archaeology_Museums.jpg) |
-
-### The Kadesh camp, as drawn in 1832–44
-
-The diagram of Pharaoh's camp on page 9 is schematic. Here is the scene itself,
-in Ippolito Rosellini's drawing of the Abu Simbel relief: the royal tent with the
-king's name between winged figures, the camp around it, and the Hittite chariots
-breaking in.
-
-<figure class="map-figure">
-<img src="../images/rosellini-kadesh-camp.jpg" alt="An 1830s line drawing of the Kadesh relief: a rectangular royal tent with a cartouche between winged figures, servants and animals in the camp, soldiers and chariots around.">
-<figcaption>I. Rosellini, <em>I monumenti dell'Egitto e della Nubia</em>, Monumenti storici, pl. XCIX (Pisa, 1832–44); scan, New York Public Library; public domain (<a href="https://commons.wikimedia.org/wiki/File:Tavole_che_ritraggono_il_partimento_inferiore_della_medesima_tavola_87,_fin_dove_comincia_la_battaglia_dei_carri_(NYPL_b14291206-425652).jpg">Commons</a>).</figcaption>
-</figure>
 
 ---
 

@@ -17,7 +17,7 @@ the city of Revelation 21–22.
 
 <figure class="map-figure">
 <img src="one-plan.svg" alt="Five temple floor plans drawn to one scale, each entered from the left: Edfu in Egypt, with its pylon gate, open court, halls of columns and small sanctuary holding a granite shrine; the temple of Ninmah in Babylon, with gateway, court, antechamber and shrine; Ain Dara in Syria, with a two-pillared porch, front room and main hall with a raised platform, and giant footprints at the door; the tabernacle; and Solomon's temple. Open courts are sand-coloured, roofed halls ochre, and the inner rooms gold.">
-<figcaption>One plan, five houses, drawn to the same scale and turned so that you walk in from the left. Every one moves from an open court (sand) through a dim hall (ochre) to a small inner room (gold). Edfu, the best-preserved temple in Egypt (pages 3 and 6), is longer than a football field; Solomon's temple building would fit inside its open court. At Ain Dara, carved footprints a yard long, the god's, walk in across the thresholds. The plans are simplified; the measurements and their sources are on the <a href="texts/temples-and-texts.html">source sheet</a>.</figcaption>
+<figcaption>One plan, five houses, drawn to the same scale and turned so that you walk in from the left. Every one moves from an open court (sand) through a dim hall (ochre) to a small inner room (gold). Edfu, the best-preserved temple in Egypt (page 3), is longer than a football field; Solomon's temple building would fit inside its open court. At Ain Dara, carved footprints a yard long, the god's, walk in across the thresholds. The plans are simplified; the measurements and their sources are on the <a href="texts/temples-and-texts.html">source sheet</a>.</figcaption>
 </figure>
 
 ## 1. One plan
@@ -187,39 +187,46 @@ easiest to turn and face instead of God?
 <div class="page-break"></div>
 
 <div class="plate">
+<figure class="egypt" style="--ar:1.14"><img src="photos/abu-simbel-self-offering.jpg" alt="Painted relief in a side room at Abu Simbel: Ramesses II kneels and holds up two jars of wine to a seated god who wears a sun disc and, under it, the king's own striped headcloth with a cobra on the brow: the deified Ramesses."><figcaption><span class="where">Egypt · Abu Simbel</span> Ramesses kneels with wine before a god in the king's own headcloth and cobra, a sun disc on his head: Ramesses the god.</figcaption></figure>
+<div class="plate-col" style="--ar:0.547">
 <figure class="egypt" style="--ar:0.93"><img src="photos/abu-simbel-sanctuary.jpg" alt="The sanctuary of Abu Simbel: four seated statues side by side in a small dark room cut into the rock."><figcaption><span class="where">Egypt · Abu Simbel</span> The sanctuary: Ptah, Amun-Re, Ramesses himself, and Re-Horakhty.</figcaption></figure>
-<div class="plate-col" style="--ar:0.519">
-<figure class="egypt" style="--ar:0.85"><img src="photos/edfu-naos.jpg" alt="The granite naos at Edfu, a tall shrine with a pyramid-shaped top, standing at the back of the dark sanctuary, scaffolding around it."><figcaption><span class="where">Egypt · Edfu</span> The naos (shrine) of Nectanebo II, about 13 feet tall, where Horus's image lived.</figcaption></figure>
-<figure class="israel" style="--ar:1.33"><img src="images/ark-mercy-seat-engraving.jpg" alt="A 19th-century engraving: the ark of the covenant with two winged cherubim facing each other over its lid, and a priest kneeling before it in clouds of incense."><figcaption><span class="where">Israel</span> The ark, its lid and the cherubim, with the high priest on the Day of Atonement (engraving, 1891, public domain).</figcaption></figure>
+<figure class="israel" style="--ar:1.33"><img src="images/ark-mercy-seat-engraving.jpg" alt="A 19th-century engraving: the ark of the covenant with two winged cherubim facing each other over its lid, and a priest kneeling before it in clouds of incense."><figcaption><span class="where">Israel</span> The ark: two cherubim, and between them no statue at all (engraving, 1891, public domain).</figcaption></figure>
 </div>
 </div>
 
-## 6. The statue and the empty throne
+## 6. Whose image?
 
-At the back of Abu Simbel, deep in the rock, four figures sit side by side:
-Ptah, Amun-Re, Re-Horakhty, and Ramesses himself, seated among the gods as one
-of them. Edfu's sanctuary still holds the granite shrine whose doors closed on
-the god's gilded image. Each morning a priest broke the seal, opened the doors,
-and washed, dressed, perfumed and fed the god, then backed out, sweeping away
-his footprints. Egypt explained how a god could live in a statue. Ptah, the
-creator, *"made likenesses of their bodies to the satisfaction of their hearts.
-Then the gods entered into their bodies of every wood and every stone and every
-metal"* (the Memphite Theology, Session 1).
+In a side room at Abu Simbel, Ramesses kneels and holds up two jars of wine.
+The god enthroned before him wears a sun disc, and under it the king's own
+headcloth and cobra: he is Ramesses too. At the back of the temple the king
+sits in stone among Ptah, Amun-Re and Re-Horakhty, and in the great hall he
+leads rows of bound captives before Amun, Mut and himself. In principle the
+king was the gods' son and their one priest. In practice the temple praised
+one man: the giant on the gate, the priest at every altar, the god on the
+throne. Tutankhamun's name means "living image of Amun." At Ramesses' capital
+in the Delta, soldiers and temple singers set up little stelae praying to his
+colossal statues. Ezekiel's Pharaoh says it outright: *"My Nile is my own, I
+made it for myself"* (Ezekiel 29:3).
 
-In Israel's most holy place stood a gold-covered chest, with two cherubim on
-its lid, wings spread, facing each other — and between them, nothing. *"From
-above the atonement lid, from between the two cherubim… I will speak with
-you"* (Exodus 25:22). The chest held words, the tablets of the covenant. *"You
-heard speech but you could not see anything — only a voice was heard"*
-(Deuteronomy 4:12). After the exile even the ark was gone. Josephus, a priest
-who knew Herod's temple, wrote of its inner room: *"In this there was nothing
-at all. It was inaccessible and inviolable, and not to be seen by any"*
-(*Jewish War* 5.219).
+Israel's holy of holies held no statue. Between the cherubim on the ark there
+was nothing: *"From above the atonement lid, from between the two cherubim… I
+will speak with you"* (Exodus 25:22). *"You saw no form at the time the Lord
+spoke to you at Horeb… so you will not corrupt yourselves by making an
+image"* (Deuteronomy 4:15–16). God's own name for himself is a mystery, *"I AM
+that I AM"* (Exodus 3:14), and by the Second Temple it was spoken aloud only in
+the temple. On the Day of Atonement the priests and people, *"when they would
+hear God's name explicated coming out of the high priest's mouth, would bend
+their knees, bow down and fall on their faces"* (Mishnah *Yoma* 6:2). Israel's
+king had to copy out God's law and read it all his life: *"Then he will not
+exalt himself above his fellow citizens"* (Deuteronomy 17:20).
 
-Israel did have an image of God. It just wasn't in the temple: *"God created
-humankind in his own image"* (Genesis 1:27). Egypt sat one man among the
-statues in the dark. Genesis gives the image to every man and woman, out in the
-open.
+Israel's craftsmen did carve images: cherubim, palm trees, flowers,
+pomegranates, lilies, lions and bulls (1 Kings 6–7). They carved God's
+creatures, never God and never the king, because God had already made his
+image: *"God created humankind in his own image"* (Genesis 1:27). Egypt gave one
+man the title "living image" and asked everyone else to bow. Genesis gives it
+to every man and woman, so that none of us may be worshipped, and only the Lord
+is.
 
 <div class="page-break"></div>
 
@@ -297,48 +304,53 @@ rod that budded"* (9:4): bread from heaven, and a dead stick that came alive.
 <div class="page-break"></div>
 
 <figure class="map-figure">
-<img src="camp.svg" alt="Two camps, each entered from the east on the left. Left: Ramesses II's war camp as the Kadesh reliefs show it, schematically: a rectangle walled with shields, a gate on the east, and the king's tent near the middle, a reception room leading to a square throne room where two falcons spread their wings over his name. Right: Israel's camp in Numbers 2 and 3: Judah, Issachar and Zebulun on the east; Reuben, Simeon and Gad on the south; Ephraim, Manasseh and Benjamin on the west; Dan, Asher and Naphtali on the north; the Levites in an inner ring, with Moses and Aaron at the entrance; and the tabernacle in the centre.">
-<figcaption>Two camps, both entered from the east (left). <em>Left:</em> Pharaoh's war camp in the Kadesh reliefs, drawn as M. M. Homan reads them. <em>Right:</em> Israel's camp in Numbers 2–3, with the twelve tribes on the four sides, the Levites between, and the tent of meeting at the centre. Both are schematic.</figcaption>
+<img src="dates.svg" alt="A timeline from 1950 to 1150 BC. Top: Egypt's 12th Dynasty (the Middle Kingdom), 13th Dynasty, the Hyksos (15th Dynasty), the 18th Dynasty (the New Kingdom), the 19th and 20th, with the kings named in the debate: Senusret III, Ahmose, Hatshepsut, Thutmose III, Amenhotep II, Seti I, Ramesses II and Merneptah. Below, three views. The early date (1 Kings 6:1) puts the Exodus in 1446 BC and Joseph about 1885 BC, or about 1670 BC if Israel was 215 years in Egypt. The late date (Exodus 1:11, the city of Rameses) puts the Exodus about 1260 BC under Ramesses II and Joseph about 1700 BC. The Hyksos view (Josephus) makes the Exodus the expulsion of the Hyksos about 1550 BC, with Joseph under the Semitic kings of the Delta. A line at 1208 BC marks Merneptah's stele, which names Israel already in Canaan.">
+<figcaption>The main answers, on Egypt's own timeline. The reasons are below, and in full on the <a href="texts/temples-and-texts.html">source sheet</a>.</figcaption>
 </figure>
 
-## 9. Whose tent is in the middle?
+## 9. Which Pharaoh?
 
-<figure class="brick-figure plate-float"><img src="photos/abu-simbel-kadesh.jpg" alt="Part of the Kadesh relief at Abu Simbel: Ramesses seated on his throne in council with his officers, above rows of soldiers and chariots, with columns of hieroglyphs."><figcaption><span class="where">Egypt · Abu Simbel</span> The Kadesh wall: Ramesses on his throne holds a council of war in his camp.</figcaption></figure>
+<figure class="brick-figure plate-float"><img src="images/merneptah-stele-1904.jpg" alt="A tall round-topped granite stele covered in hieroglyphs, with a carved scene at the top, standing in a museum gallery."><figcaption><span class="where">Egypt · Cairo</span> The Merneptah Stele, about 1208 BC: ten feet of granite listing Pharaoh's conquests. Near the end, <em>"Israel is desolated, his seed is not,"</em> the oldest mention of Israel outside the Bible, written with the sign for a people, not a land (photo 1904, public domain).</figcaption></figure>
 
-On the north wall of Abu Simbel's great hall, Ramesses II tells the story of
-his battle with the Hittites at Kadesh, in Syria, about 1274 BC. One scene
-shows his camp: a rectangle walled with shields, entered from the east, with
-the king's tent near the middle. Inside the tent a long reception room leads to
-a square throne room, where two falcons of Horus spread their wings over the
-king's name. Michael Homan and Kenneth Kitchen have argued that this is the
-tabernacle's plan: a court twice as long as it is wide, a tent with a holy place
-and a square most holy place, wings spread over the throne. Others answer that
-every army put its commander's tent in the middle, that the reliefs are
-pictures, not measured plans, and that the tabernacle is more likely modelled on
-Solomon's temple. Either way, the question the two camps raise is the same:
-whose tent stands in the middle?
+Exodus never names him. It names the two midwives who defied him, *"one of
+whom was named Shiphrah and the other Puah"* (Exodus 1:15), but the king is only
+"Pharaoh," a title meaning "great house." The first pharaoh the Bible names is
+Shishak, in Rehoboam's day (1 Kings 14:25). Every date is worked out from
+clues:
 
+- **The early date, 1446 BC.** 1 Kings 6:1 puts the Exodus 480 years before
+  Solomon's fourth year, about 966 BC. Pharaoh: Amenhotep II, son of the
+  conqueror Thutmose III. (Hatshepsut is a popular guess for Moses' foster
+  mother.)
+- **The late date, about 1260 BC.** Israel built *"Pithom and Rameses"*
+  (Exodus 1:11), and Pi-Ramesses was the Delta capital of Ramesses II, the king
+  of Abu Simbel; the 480 years become twelve generations. But Genesis already
+  calls Joseph's district *"the land of Rameses"* (47:11), so the name may be
+  the one the place bore later.
+- **The Hyksos, about 1550 BC.** Josephus read the Egyptian priest Manetho's
+  story of foreign "shepherd kings" driven out of the Delta, and decided they
+  were *"no other than our forefathers"* (*Against Apion* 1.103).
 
-Israel's twelve tribes camped *"around the tent of meeting"* (Numbers 2:2),
-and the tent at the centre was the Lord's. Israel had no king: *"The Lord will
-rule over you,"* said Gideon (Judges 8:23), and when the people asked for one,
-God told Samuel, *"it is me that they have rejected as their king"* (1 Samuel
-8:7). When David offered to build God a house of cedar, God answered, *"I have
-not lived in a house… I was traveling with them and living in a tent"* (2
-Samuel 7:6), and promised to build David a house instead (7:11). Pharaoh's tent
-was pitched among his soldiers. Israel's King pitched his among his people.
+Joseph moves with the Exodus. Exodus 12:40 counts 430 years in Egypt; the Greek
+and Samaritan texts count them from Abraham, and so do Paul (Galatians 3:17)
+and Josephus: *"two hundred and fifteen years only after Jacob removed into
+Egypt"* (*Antiquities* 2.318). So Joseph served a Middle Kingdom king like
+Senusret III, or one of the Semitic kings of the Delta. The fixed point is
+Merneptah's stele: by about 1208 BC Israel was a people in Canaan. Many
+historians think a smaller group from Egypt brought the story into Israel;
+several Levite names are Egyptian: Moses, Phinehas, Hophni.
 
-The New Testament keeps the tent. *"The Word became flesh and took up residence
-among us"* (John 1:14): the Greek verb is *pitched his tent*. And the last
-vision opens with the same word: *"Look! The residence of God is among human
-beings"* (Revelation 21:3), literally *the tent of God*.
+Whoever he was, Exodus leaves Pharaoh nameless. Egypt carved its kings' names
+deep into stone, and Ramesses cut his own over older kings' names. Exodus
+remembers two midwives, and has God tell Pharaoh why he stands at all: *"so
+that my name may be declared in all the earth"* (Exodus 9:16).
 
 <div class="page-break"></div>
 
 <div class="plate">
 <div class="plate-col" style="--ar:0.510">
-<figure class="later" style="--ar:1.0"><img src="photos/philae-cross.jpg" alt="A column at Philae carved with hieroglyphs, with a Christian cross cut into the middle of them."><figcaption><span class="where">Egypt · Philae</span> A cross cut among the hieroglyphs of Isis's temple.</figcaption></figure>
-<figure class="later" style="--ar:1.04"><img src="photos/hanging-church-veil.jpg" alt="In the Hanging Church in Cairo, a carved and inlaid wooden screen with a red curtain, embroidered with St George, hanging over the doorway to the sanctuary."><figcaption><span class="where">Cairo · the Hanging Church</span> The sanctuary behind its screen and curtain.</figcaption></figure>
+<figure class="later" style="--ar:1.0"><img src="photos/philae-cross.jpg" alt="A column at Philae carved with hieroglyphs, with a Christian cross cut into the middle of them."><figcaption><span class="where">Egypt · Philae</span> A cross among Isis's hieroglyphs.</figcaption></figure>
+<figure class="later" style="--ar:1.04"><img src="photos/hanging-church-veil.jpg" alt="In the Hanging Church in Cairo, a carved and inlaid wooden screen with a red curtain, embroidered with St George, hanging over the doorway to the sanctuary."><figcaption><span class="where">Cairo · the Hanging Church</span> The sanctuary curtain, closed between services.</figcaption></figure>
 </div>
 <figure class="israel" style="--ar:1.33"><img src="images/temple-warning-inscription.jpg" alt="A limestone block carved with seven lines of Greek capitals: the warning that no foreigner may pass the fence around the temple."><figcaption><span class="where">Jerusalem</span> Herod's temple: the notice on the fence, “No foreigner is to enter…” (photo: Yong Woo Park, CC0).</figcaption></figure>
 </div>
@@ -346,15 +358,14 @@ beings"* (Revelation 21:3), literally *the tent of God*.
 ## 10. An altar in the middle of Egypt
 
 The old gods went quiet slowly. At Luxor, about AD 300, Roman soldiers blocked
-the doorway to Amun's inner rooms, cut a niche in its place and painted the
-emperors there, the same emperors under whom Egypt's Christians died; the
-Coptic church still counts its years from Diocletian, as the Era of the
-Martyrs. Philae held out longest. Its last hieroglyphs were carved in AD 394;
-about 535 Justinian closed it, and Bishop Theodore made its hall a church of
-St Stephen. The cross cut into its column (above, left) comes from the Christian
-centuries that followed. In the
-churches of Old Cairo the old plan lives on: an entrance, a nave, and behind a
-screen and a curtain, the sanctuary.
+the doorway to Amun's inner rooms and painted the emperors in its place, the
+emperors under whom Egypt's Christians were martyred. Philae held out longest:
+its last hieroglyphs were carved in AD 394, and about 535 its hall became a
+church of St Stephen; the cross on its column (above, left) is later still. In
+the churches of Old Cairo the old plan lives on: an
+entrance, a nave, and behind a carved screen and a curtain, the altar. Between
+services the curtain is closed. Worship begins when the priest draws it open
+with a prayer for mercy, and the whole church can see the altar.
 
 Isaiah had seen it coming:
 
@@ -365,12 +376,11 @@ Isaiah had seen it coming:
 
 Egypt and Assyria: the two temple-worlds of this study, both named God's people.
 
-And the curtain? When Jesus died, *"the temple curtain was torn in two, from top
+Why open it? When Jesus died, *"the temple curtain was torn in two, from top
 to bottom"* (Mark 15:38). *"We have confidence to enter the sanctuary by the
 blood of Jesus, by the fresh and living way that he inaugurated for us through
 the curtain"* (Hebrews 10:19–20). Even Herod's temple, whose outer court was
-open to all nations, had a wall inside it. Notices on the fence round its inner
-courts read, *"No foreigner is to
+open to all nations, had a fence inside it, with notices: *"No foreigner is to
 enter within the railing and enclosure around the temple. Whoever is caught
 will have himself to blame for the death that follows."* Paul says Christ
 *"destroyed the middle wall of partition"* (Ephesians 2:14). The last sanctuary
@@ -384,7 +394,7 @@ face something brighter?
 
 ---
 
-*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Mishnah *Sukkah* 5:4 trans. J. Kulp, *Mishnah Yomit* (CC BY), and the Talmud from the William Davidson Edition (CC BY-NC), both via Sefaria; Josephus trans. W. Whiston (1737) and the Memphite Theology trans. J. H. Breasted (1901), public domain; *Atrahasis* and the Temple warning inscription in original working translations. The photographs from Egypt are our own, taken in November 2026. The plans were drawn for this study. Other pictures: the Beatus of Facundus (1047), C. Chipiez (1887) and the 1891 engraving of the ark, public domain; the Nimrud ivory, Metropolitan Museum of Art (CC0); the Holyland Model, photo Ariely (CC BY 3.0); the Arch of Titus, photo Jebulon (CC0); the ark replica, photo Avishai Teicher, PikiWiki (CC BY 2.5); the warning inscription, photo Yong Woo Park (CC0). Full details on **[the temples and the texts](texts/temples-and-texts.html)**.*
+*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Mishnah *Sukkah* 5:4 and *Yoma* 6:2 trans. J. Kulp, *Mishnah Yomit* (CC BY), and the Talmud from the William Davidson Edition (CC BY-NC), both via Sefaria; Josephus trans. W. Whiston (1737) and the Merneptah Stele trans. J. H. Breasted (1906), public domain; *Atrahasis* and the Temple warning inscription in original working translations. The photographs from Egypt are our own, taken in November 2026. The plans and the timeline were drawn for this study. Other pictures: the Merneptah Stele, Underwood & Underwood stereograph (1904), public domain; the Beatus of Facundus (1047), C. Chipiez (1887) and the 1891 engraving of the ark, public domain; the Nimrud ivory, Metropolitan Museum of Art (CC0); the Holyland Model, photo Ariely (CC BY 3.0); the Arch of Titus, photo Jebulon (CC0); the ark replica, photo Avishai Teicher, PikiWiki (CC BY 2.5); the warning inscription, photo Yong Woo Park (CC0). Full details on **[the temples and the texts](texts/temples-and-texts.html)**.*
 {: .no-print}
 
 [← Back to all sessions](../../)

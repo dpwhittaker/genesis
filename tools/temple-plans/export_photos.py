@@ -13,14 +13,12 @@ crops = {
  '0718':('edfu-pylon',(0.0,0.12,1.0,0.64)),
  '1028':('karnak-hypostyle',(0.0,0.0,1.0,0.95)),
  '0855':('abu-simbel-sanctuary',(0.15,0.28,0.82,0.93)),
- '0740':('edfu-naos',(0.12,0.2,0.88,1.0)),
  '0829':('abu-simbel-offering',(0.0,0.2,1.0,0.82)),
+ '0818':('abu-simbel-self-offering',(0.14,0.10,0.93,0.72)),  # left edge stops short of a visitor's arm
  '0282':('anubis-shrine',(0.28,0.44,0.92,1.0)),
  '0284':('canopic-shrine-goddess',(0.02,0.05,0.9,0.95)),
- '0802':('abu-simbel-kadesh',(0.0,0.05,1.0,0.76)),
  '0902':('philae-cross',(0.0,0.05,1.0,0.95)),
  '0498':('hanging-church-veil',(0.0,0.0,1.0,0.86)),
- '1052':('luxor-imperial-chamber',(0.05,0.12,0.95,0.8)),
  '0790':('abu-simbel-facade',(0.0,0.0,1.0,1.0)),
 }
 for k,(name,(a,b,c,d)) in crops.items():
