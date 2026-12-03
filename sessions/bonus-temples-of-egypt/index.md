@@ -15,6 +15,17 @@ the city of Revelation 21–22.
 🖨️ **[Printable handout (PDF, 10 pages)](bonus-temples-of-egypt.pdf)** — print this file rather than the web page; it is the exact layout checked for paper.
 {: .no-print}
 
+<div class="no-print" markdown="1">
+
+## 🎧 Listen
+
+Two companion podcasts for this session — good before you read, or to revisit afterward:
+
+- **Short overview** (~15 min): <audio controls preload="none" src="bonus-temples-of-egypt-short.m4a">Your browser can't play audio — [download the file](bonus-temples-of-egypt-short.m4a).</audio>
+- **Longer deep dive** (~33 min): <audio controls preload="none" src="bonus-temples-of-egypt-long.m4a">Your browser can't play audio — [download the file](bonus-temples-of-egypt-long.m4a).</audio>
+
+</div>
+
 <figure class="map-figure">
 <img src="one-plan.svg" alt="Five temple floor plans drawn to one scale, each entered from the left: Edfu in Egypt, with its pylon gate, open court, halls of columns and small sanctuary holding a granite shrine; the temple of Ninmah in Babylon, with gateway, court, antechamber and shrine; Ain Dara in Syria, with a two-pillared porch, front room and main hall with a raised platform, and giant footprints at the door; the tabernacle; and Solomon's temple. Open courts are sand-coloured, roofed halls ochre, and the inner rooms gold.">
 <figcaption>One plan, five houses, drawn to the same scale and turned so that you walk in from the left. Every one moves from an open court (sand) through a dim hall (ochre) to a small inner room (gold). Edfu, the best-preserved temple in Egypt (page 3), is longer than a football field; Solomon's temple building would fit inside its open court. At Ain Dara, carved footprints a yard long, the god's, walk in across the thresholds. The plans are simplified; the measurements and their sources are on the <a href="texts/temples-and-texts.html">source sheet</a>.</figcaption>

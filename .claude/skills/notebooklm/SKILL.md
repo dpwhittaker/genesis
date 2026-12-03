@@ -87,7 +87,7 @@ It checks each prompt against the dialog's 5000-character cap, appends the pronu
 
 1. clicks the **Audio Overview** tile in the Studio panel, which opens the **Customize Audio Overview** dialog directly;
 2. checks **Format = Deep Dive** and **Language = English** (it stops rather than change the language);
-3. selects the **Length**: **Long** for the long episode, **Default** for the short one (our "short" file is NotebookLM's Default preset, not its Short one);
+3. selects the **Length**: **Long** for the long episode, **Default** for the short one (our "short" file is NotebookLM's Default preset, not its Short one). Since 2026-12-03, Language and Length are drop-down menu buttons ("English ⌄", "Default ⌄") whose options open in an overlay; before that they were a select and a toggle group;
 4. fills the focus box ("What should the AI hosts focus on in this episode?") with the prompt, ignoring the suggested focus chips;
 5. clicks **Generate now** (not "Generate later") and waits for the dialog to close.
 

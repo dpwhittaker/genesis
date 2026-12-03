@@ -45,14 +45,24 @@ for (const { name, length, focus } of CONFIG.episodes) {
   if (!deepInput.checked) deepInput.click();
   await waitFor(() => deepInput.checked, 'Deep Dive to be selected');
 
-  const lang = text(dlg.querySelector('mat-select'));
+  // Language and Length are menu buttons (seen 2026-12-03; before that a mat-select and
+  // a Short / Default / Long toggle group). Each button's text is its arrow icon's
+  // ligature plus the current value: "keyboard_arrow_downEnglish".
+  const menus = [...dlg.querySelectorAll('button[aria-haspopup=menu]')];
+  const langBtn = menus.find(b => !/(Short|Default|Long)$/.test(text(b)));
+  const lang = text(langBtn).replace(/^keyboard_arrow_down/, '');
   if (!lang.startsWith('English')) throw new Error(`the language is "${lang}", not English`);
 
-  // Length is a toggle group: Short / Default / Long, each a button with role=radio.
-  const len = [...dlg.querySelectorAll('button[role=radio]')].find(b => text(b) === length);
-  if (!len) throw new Error(`no "${length}" length button`);
-  if (len.getAttribute('aria-checked') !== 'true') len.click();
-  await waitFor(() => len.getAttribute('aria-checked') === 'true', `"${length}" to be selected`);
+  const lenBtn = menus.find(b => /(Short|Default|Long)$/.test(text(b)));
+  if (!lenBtn) throw new Error('no Length menu button');
+  if (!text(lenBtn).endsWith(length)) {
+    const item = () => [...document.querySelectorAll('.cdk-overlay-container [role=menuitemradio]')]
+      .find(m => m.offsetParent !== null && text(m).replace(/check$/, '') === length);
+    if (!item()) lenBtn.click();
+    (await waitFor(item, `the "${length}" length option`)).click();
+  }
+  await waitFor(() => text(lenBtn).endsWith(length), `"${length}" to be selected`);
+  await waitFor(() => !document.querySelector('.cdk-overlay-container [role=menuitemradio]'), 'the Length menu to close');
 
   box.focus();
   setValue.call(box, focus);

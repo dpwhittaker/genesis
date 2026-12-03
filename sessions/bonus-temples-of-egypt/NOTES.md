@@ -87,6 +87,17 @@ vizier Samontu (GEM, label "01": Dynasty 12–13, granite, from Abydos; "shown
 with his official seal hanging around his neck. His son Ankhu also later became
 a vizier"), item 0302 its label. Compare Genesis 41:42.
 
+## Podcasts (2026-12-03)
+
+NotebookLM Deep Dives, made from the handout and the source sheet at commit
+4b06821, in a fresh notebook ("Ancient Temples and Biblical Sanctuaries"):
+short (Default preset) 15 min, "Israel's Temple and the Pagan Blueprint"; long
+(Long preset) 33 min, "How Israel Inverted Ancient Temple Blueprints". Both
+re-encoded to 64 kbps mono. The focus prompts asked for the ten parts in order,
+the dates for Joseph and the Exodus laid out fairly with none chosen, and the
+Coptic curtain at the end. The Merneptah photo swap (still pending) changes
+only a picture and its caption, so it won't outdate them.
+
 ## Possible later uses
 
 - Joseph sessions (37–50): the Valley of the Kings tombs, the GEM's
