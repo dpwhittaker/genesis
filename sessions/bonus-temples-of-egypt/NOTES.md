@@ -98,6 +98,14 @@ the dates for Joseph and the Exodus laid out fairly with none chosen, and the
 Coptic curtain at the end. The Merneptah photo swap (still pending) changes
 only a picture and its caption, so it won't outdate them.
 
+## Published (2026-12-05)
+
+GroupMe post, Church Center resources (4: handout, short and long podcasts,
+PDF, named "Bonus — …"), and a group email. The message said that David,
+DeLisa and Makayla came down with the flu at the end of the trip, so the lesson
+moved a week, to Sunday, December 13. The Merneptah photo was still the 1904
+placeholder; swapping it later keeps every link the same.
+
 ## Possible later uses
 
 - Joseph sessions (37–50): the Valley of the Kings tombs, the GEM's
