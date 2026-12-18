@@ -397,7 +397,7 @@ def map_panel():
                                       ('3,330 ft', 12, GREY, False, False)]))     # surveyed 1,016 m
 
     # Lot
-    out.append(stack(332, 300, [('Lot “lifted up his eyes', 13.5, LOT, True, True),
+    out.append(stack(308, 300, [('Lot “lifted up his eyes', 13.5, LOT, True, True),
                                 ('and saw” (13:10, literally);', 13.5, LOT, True, True),
                                 ('he chose, and “traveled', 13.5, LOT, True, True),
                                 ('toward the east” (13:11)', 13.5, LOT, True, True)]))
@@ -416,8 +416,9 @@ def map_panel():
     xm, ym = P(MAMRE); xh, yh = P(HEBRON)
     out.append(dot(xh, yh, 3.6, '#6b6b6b'))
     out.append(text(xh - 9, yh + 5, 'Hebron', 14, GREY, 'end'))
-    out.append(text(xh - 9, yh + 20, 'later: Machpelah,', 12, LATER, 'end', italic=True))
-    out.append(text(xh - 9, yh + 34, 'the family grave (23:19)', 12, LATER, 'end', italic=True))
+    # three short lines, anchored at the dot: Georgia (most readers' screens) runs wide
+    for i, s in enumerate(('later: Machpelah,', 'the family grave', '(23:19)')):
+        out.append(text(xh - 9, yh + 20 + 14 * i, s, 12, LATER, 'end', italic=True))
     out.append(tree(xm - 1, ym - 4, 10)); out.append(altar(xm + 17, ym + 2, 5.5))
     out.append(stack(xm + 30, ym - 16, [('the oaks of Mamre', 15.5, INK, False, True),
                                          ('“he built an altar to the LORD', 12.5, ABRAM, True, False),
@@ -435,11 +436,11 @@ def map_panel():
                                    ('Jericho… as far as Zoar”', 12, LATER, True, False),
                                    ('(Deut 34:3)', 12, LATER, True, False)], anchor='end'))
     # off the map, south
-    out.append(stack(538, fr.height - 22, [('↓ Zoar, and the southern proposals', 11.5, LOT, True, False),
+    out.append(stack(518, fr.height - 22, [('↓ Zoar, and the southern proposals', 11.5, LOT, True, False),
                                            ('for Sodom: 40–60 miles south', 11.5, LOT, True, False)],
                      anchor='middle', lh=1.15))
     # the key
-    kw = 214
+    kw = 240           # fits the longest row in Georgia, which is wider than Times
     k, kh = key(kw)
     out.append(f'<g transform="translate({W - kw - 1} {fr.height - kh - 1:.0f})">{k}</g>')
     return fr.height, ''.join(out)
@@ -492,8 +493,7 @@ def profile_panel(width, height):
     i0 = int(np.argmin(abs(ks)))
     xc, yc = xs[i0], ys[i0]
     out.append(tent(xc - 9, yc - 10, 6)); out.append(altar(xc + 8, yc - 9, 5))
-    out.append(stack(xc - 4, yc - 24, [('the ridge between Bethel and Ai, ' + ft_label(float(E[i0])), 13, ABRAM, False, True)],
-                     anchor='middle'))
+    out.append(stack(40, yc - 24, [('the ridge between Bethel and Ai, ' + ft_label(float(E[i0])), 13, ABRAM, False, True)]))
     ij = int(np.argmin(abs(ks - dist(CAMP, JERICHO) / 1000)))
     out.append(dot(xs[ij], ys[ij], 3.6, '#6b6b6b'))
     out.append(stack(xs[ij] + 8, ys[ij] + 17, [('Jericho, ' + ft_label(float(E[ij])), 12.5, GREY, False, True)]))
