@@ -407,8 +407,14 @@ argument about yielding a right, and do not depend on them.
 > Abraham. *(Nazir 23b; Horayot 10b)*
 
 (William Davidson Edition, Koren–Steinsaltz, CC BY-NC. The English mixes the
-Talmud's words with Steinsaltz's explanations; in the Aramaic, 23b says only
-*"this is Lot,"* and Horayot adds *"who separated from Abraham."*) No flag:
+Talmud's words with Steinsaltz's explanations. In the Aramaic, Rabbi Yoḥanan
+says only that the verse is *"stated with regard to transgression"* (*al shem
+aveirah*); *"licentiousness"* is Steinsaltz's gloss, drawn from the verses
+Rabbi Yoḥanan matches to each phrase. The Proverbs 18:1 reading is Rava's
+(*"and some say it was Rabbi Yitzḥak"*), not Rabbi Yoḥanan's, and 23b says only
+*"this is Lot,"* where Horayot adds *"who separated from Abraham."* The whole
+discussion is about Lot in the cave, 19:30–38, reaching back to 13:10 for his
+character.) No flag:
 Nazir 22b–23b and Horayot 10a–11a have nothing of the kind; Horayot's
 definition of a *min*, a heretic, at 11a comes after a clean break.
 
@@ -500,6 +506,35 @@ But because he walked in the faith in which he had set out with Abraham from Ur
 of the Chaldeans, this was a true work of righteousness, though a household
 matter and a trifling one"* (WA 42, 512; our translation).
 
+### For Lot's children: Ruth and Naamah
+
+Lot's choice did not put his descendants outside God's giving. Deuteronomy
+says so plainly: *"Do not harass Moab and provoke them to war, for I will not
+give you any of their land as your territory. This is because I have given Ar to
+the descendants of Lot as their possession"* (2:9; Ammon likewise, 2:19). The
+Talmud asks why Moses needed the warning, and answers with the two foreign
+women who would join Israel:
+
+> Ulla therefore went to console Rav Shmuel bar Yehuda by himself, and said to
+> him: The verse states: "And the Lord said to me, do not be at enmity with Moab,
+> neither contend with them in battle" (Deuteronomy 2:9). What entered Moses's
+> mind, that God had to warn him not to undertake a particular action? Did it
+> enter his mind to wage war with the Moabites without permission? Rather, Moses
+> reasoned an a fortiori inference by himself… To counter this, the Holy One,
+> Blessed be He, said to him: That which has entered your mind has not entered
+> Mine, because I have two virtuous fledglings [feridot], i.e., girls, to
+> extract from them: Ruth the Moabite, who will be the foremother of the dynasty
+> of David, and Naamah the Ammonite, Solomon's wife, from whom the continuation
+> of that dynasty will emerge. *(Bava Kamma 38a–b, William Davidson Edition,
+> CC BY-NC)*
+
+(The bracketed glosses are Steinsaltz's. Naamah the Ammonite is the mother of
+King Rehoboam, 1 Kings 14:21, 31.) Ulla tells this to a father whose daughter
+has died: if God spared two nations for two good women still to come, how much
+more would He have spared a good daughter, had good been due to come from her.
+No flag: the passage begins a new topic (*"Incidentally…"*) after a discussion
+of the law on gentiles' oxen, and nothing near it bears on Jesus.
+
 ---
 
 ## 4. The men of Sodom (13:13)
@@ -546,12 +581,31 @@ The Talmud's discussion (*Sanhedrin* 109a, William Davidson Edition, CC BY-NC):
 > they come only to divest us of our property? Come, let us cause the proper
 > treatment of travelers to be forgotten from our land.
 
+(In the Hebrew, *"and sinned"* and *"excessive"* are not there: the baraita says
+only that the people of Sodom *"became haughty only because of the goodness"*
+God gave them. The handout paraphrases that line and quotes the travelers
+line, where the sages put the sin: not the plenty, but the closed hand.)
+
 No flag. The mishnah just before this one (*Sanhedrin* 10:2) names Balaam
 among those with no portion in the world to come, and the Talmud's long
 discussion of that mishnah includes the passages most often read as allusions
 to Jesus (106b, 107b). But a new mishnah begins between them and the Sodom
 section, which is a clean break in topic, and any link between Balaam and Jesus
 is faint at best. Nothing in the Sodom passage itself bears on Jesus.
+
+### The Mishnah: an evil neighbour
+
+The Mishnah never names Lot here, but one of its oldest sayings speaks to
+13:12–13, a man who pitched his tents next to Sodom:
+
+> Nittai the Arbelite used to say: keep a distance from an evil neighbor, do not
+> become attached to the wicked, and do not abandon faith in [divine]
+> retribution. *(Avot 1:7, trans. J. Kulp, Mishnah Yomit, CC BY)*
+
+Nittai belongs to the third of the "pairs" in Avot's chain of teachers, in the
+second century BC. The handout's "So what?" uses this line: the water was not
+Lot's problem; the neighbours were. No flag: Avot 1 is the chain of tradition
+from Sinai to the early sages, and nothing in it bears on Jesus.
 
 ### The Second Temple writers: plenty bred pride
 

@@ -262,10 +262,11 @@ kikkar of the Jordan"* is the plain where the Jordan reaches the Dead Sea:
 Jericho"*); 2 Samuel 18:23; 1 Kings 7:46; Nehemiah 3:22; 12:28. Where its
 "cities" lay is a separate question (the land sheet).
 
-### 16. "Well watered" — irrigated
+### 16. "Well watered": a watered place
 
-***Kî ḵullāh mašqeh***, "that all of it was a watering," that is, irrigated
-land. ***Mašqeh*** comes from ***šāqâ***, "to give to drink, to water." Genesis
+***Kî ḵullāh mašqeh***, "that all of it was a watering," a watered place.
+Ezekiel uses the same word for *"the watered places of Israel"* (45:15); Targum
+Onkelos makes it irrigated land, *bêṯ šaqyāʾ*. ***Mašqeh*** comes from ***šāqâ***, "to give to drink, to water." Genesis
 first uses the verb in Eden: *"Springs would well up from the earth and water
 the whole surface of the ground"* (2:6), and *"a river flows from Eden to water
 the orchard"* (2:10). Deuteronomy uses it for Egypt, the land *"which you
@@ -482,8 +483,14 @@ The source question gets both views at their strongest:
   argument: *nāśāʾ* three times (note 6), *the place* three times (note 4), the
   two *lift up your eyes* (notes 14, 27), the two pitchings of tents (note 24),
   and *separate* in Abram's offer, the narrator's summary and God's first words
-  (note 12). The P-like verse 6 is needed where it stands: without it, the
-  quarrel has no cause. And verses 14–17 answer verse 10 word for word.
+  (note 12). The thread of *nāśāʾ* crosses the line between the strands: its
+  first use is the P-like verse 6 (*"could not carry them"*), the others are in
+  verses 10 and 14. *Nāśāʾ* is a common verb, so this carries limited weight.
+  And verses 14–17 answer verse 10 word for word.
+- **On the echo of 36:7.** On the documentary view, 13:6 and 36:6–7 are both
+  Priestly, so the echo is one P passage answering another: the theory explains
+  the echo rather than weakening it. Either way, Genesis tells both partings in
+  the same words.
 
 Either way, the chapter as it stands is built on the contrast, and the class
 reads it as one story.

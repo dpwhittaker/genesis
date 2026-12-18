@@ -201,14 +201,94 @@ archaeology; the land, Sodom and the tribal setting. Points worth remembering:
   Jerome on Zechariah 11 (land sheet). Calvin's 13:15 paragraph ("the Jews
   ignorantly contend" about *ʿôlām*) is not quoted.
 
+## Panel review (2026-12-17)
+
+Five independent seats: traditional rabbi, modern Jewish scholar, evangelical,
+mainline, skeptic. Applied where two or more seats agreed, or where a seat's
+factual claim checked out (Sefaria, NET API, OSHB, our own viewshed). Still four
+pages (96/90/93/96%).
+
+**Applied to the handout:**
+- "God gave him everything he could see" → *promised*, with Acts 7:5 "not even
+  a foot of ground" (evangelical, mainline, skeptic). So what #2 now "God
+  answers with a promise." §3 "He is promised all he sees."
+- "for himself" dropped as evidence in §2 and So what #1; the Hebrew sheet's
+  note 20 calls *lô* ordinary idiom (mainline, skeptic). The evangelical seat
+  wanted it kept via 6:2, the only earlier *bāḥar*: not used, a pattern reading.
+- Mari "in Abram's era" → "in the 18th century BC" (3 seats).
+- Avot 5:10: the first opinion, "a commonplace type," restored; "That one is
+  Abram" → "Abram's offer leans that way" (4 seats).
+- §1: Lot's people not forgotten, Deuteronomy 2:9 (mainline, modern, rabbi),
+  and *Bava Kamma* 38b's "two virtuous fledglings," Ruth and Naamah (rabbi;
+  verified, no flag). "Two levels: two great households, and two peoples"
+  (modern). Intro: "318 trained men… to rescue Lot" (evangelical, mainline);
+  "Genesis draws two related chiefs" (skeptic).
+- So what #1: green is not wrong for being green, Jacob sent to Egypt (46:3)
+  (skeptic, mainline); "the water was not the problem; the neighbours were"
+  (13:13) (mainline, rabbi), with Avot 1:7 "keep a distance from an evil
+  neighbor" (rabbi; Kulp, CC BY).
+- So what #3: Abram did not pick the hills; he let go, and the word came after
+  (skeptic, evangelical). God told Abram to *look* from the place (evangelical).
+  Psalm 121 reworded: the psalmist asks "From where does my help come?" and
+  answers "from the LORD," not the hills (evangelical, skeptic). Isaiah 30:21
+  set in its context, "a people who had leaned on Egypt" (30:2; evangelical).
+- Closing question: "What choice is in front of you… which way looks well
+  watered?… whichever way that leads?" (mainline, skeptic).
+- §2: Jerome's letter cut (evangelical, modern, rabbi); in its place the first
+  hearers' "Salt Sea" (14:3) and Deuteronomy 29:23's "brimstone, salt, and
+  burning debris" (modern). "Two things Lot could not see" → one he could not
+  see and one the text never says he knew (skeptic).
+- §2 Sodom: *Sanhedrin* 109a's "and sinned" and "excessive" are Steinsaltz's
+  glosses (rabbi, verified), so the haughtiness line is paraphrased and the
+  travelers line quoted; "The plenty was not the sin; the closed hand was. Abram
+  was rich too" (rabbi, mainline).
+- §2 *Nazir*: the discussion is about Lot in the cave, and the Proverbs 18:1
+  reading is Rava's, not Rabbi Yoḥanan's (rabbi, verified).
+- §2 the view: Jericho hides behind nearer hills (skeptic; our viewshed agreed).
+  Rainfall "nearby Ramallah" (skeptic; the sheet already said so).
+- §3 Sozomen: the three-faith festival is Sozomen's own day, "a century later";
+  Constantine acted on a report of pagan altars (skeptic, verified on the sheet).
+- Modern scholar's precision fixes: *kikkar* "the plain of the lower Jordan";
+  *mašqeh* not "literally irrigated" (Ezekiel 45:15 "watered places", checked in
+  OSHB); left/right "can mean" north/south, as Onkelos reads (caption and alt
+  text too); Deuteronomy 11:11 "hills and valleys," and "Abram stayed where he
+  had to look up for it" (Deut 34:3 counts the plain in the land); *brother*
+  covers any kinsman (Laban, 29:15); Mamre a chief "in chapter 14," allies
+  "bound to him by treaty," not "friends" (the Apocryphon's word).
+- Rabbi: Onkelos's "plains" explained by Deuteronomy 16:21; *Bava Batra* 100a
+  "the Talmud explains his rule from this verse." Skeptic: Augustine's
+  "perhaps."
+- Cut for room: Jerome; the Diviners' Oak sentence; the King James "plain";
+  "all the way round its borders and home."
+
+**Applied to the sheets:** readers' sheet: the *Nazir* attribution note; the
+109a gloss note; *Avot* 1:7 (new); *Bava Kamma* 38a–b (new, with Deut 2:9).
+Hebrew sheet: note 16 (*mašqeh*); the composition note (verse 5 already gives
+the cause; the *nāśāʾ* thread crosses the strands; 36:7 is P echoing P).
+
+**Not applied (for David):**
+- Evangelical: "open door" in the NT is God's doing (1 Cor 16:9; Rev 3:8), so
+  the phrase may jar; suggested "What looks like the garden of the LORD is not
+  always where God is leading." Kept David's phrase; the guard in So what #1
+  covers the risk.
+- Evangelical: Galatians 3:16 and Luke 17:28 (theme stays with the Hebrew and
+  Jewish readers). Rabbi: *Ketubot* 112a, Hebron "seven times more fruitful than
+  Zoan," at Mamre (page 4 full; it is on the readers' sheet); Psalm 133:1.
+  Mainline: "I cut, you choose" as a power reading of Abram's offer. Modern:
+  Mamre and Eshcol as place names turned into persons.
+- Skeptic, where it landed: "An older man who holds the promise lets the
+  younger man take the best grass, and keeps only a word he will never see
+  fulfilled." So what #2 now says this.
+
 ## Status (2026-12-17)
 
 Written: handout `index.md` (title and map on page 1, three pages of text, each
 ending in a "Talk about it"; PDF `14-abram-and-lot.pdf`, 4 pages, rendered with
 print-session `--publish`, page turns checked); the map; three source sheets,
 `texts/lot-and-abram-in-hebrew.md`, `texts/early-readers.md`,
-`texts/the-ridge-and-the-plain.md`; README entry. Not yet: panel review,
-podcasts, publishing.
+`texts/the-ridge-and-the-plain.md`; README entry. Map labels refitted for
+Georgia (2026-12-17). Panel review applied (above). Not yet: podcasts,
+publishing.
 
 **Not verified:** the Genesis Apocryphon against the copyrighted editions; the
 PCBS rainfall table itself; Klostermann's *Onomasticon* text against the print;
