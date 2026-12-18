@@ -187,11 +187,13 @@ archaeology; the land, Sodom and the tribal setting. Points worth remembering:
 ## Flags (CLAUDE.md rubric)
 
 - **Red:** Avot 5:10 (Balaam at 5:19, nine sayings on; same reasoning as Session
-  13's Avot 5:3); Mishnah Sanhedrin 10:3 with Bavli Sanhedrin 109a (one flag, on
-  the readers' sheet: Balaam in 10:2, same list; the Bavli's Jesus passage at
-  107b, ~2½ pages before the Sodom section, with a new mishnah in between).
-  **For David:** if a new mishnah counts as a clean break, 109a could be
-  unflagged. The handout quotes 109a and Avot 5:10; flags live on the sheet.
+  13's Avot 5:3). The handout quotes Avot 5:10; the flag lives on the sheet.
+- **Sanhedrin 10:3 / 109a: no flag (David, 2026-12-17).** First drafted with a
+  red flag (Balaam in 10:2, same list; the Bavli's Jesus passage at 107b, ~2½
+  pages before the Sodom section). David: "The Balaam reference is quite subtle
+  if it is about Jesus. Keep the Sanhedrin 109a passage." The new mishnah
+  between them counts as a clean break. Recorded in CLAUDE.md's rubric, since
+  109a will come back with Genesis 18–19.
 - **No flag:** Onkelos 13; Nazir; Horayot; Bava Batra 100a, 12b, 15b; Yoma 38b;
   Ketubot 112a; Sotah 34b; y. Kiddushin; y. Avodah Zarah 1:4 (Botnah).
   Onkelos 14:13 not quoted (14:18 avoids calling Melchizedek a priest).

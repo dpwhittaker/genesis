@@ -546,21 +546,12 @@ The Talmud's discussion (*Sanhedrin* 109a, William Davidson Edition, CC BY-NC):
 > they come only to divest us of our property? Come, let us cause the proper
 > treatment of travelers to be forgotten from our land.
 
-<div class="flag flag-anti-jesus" markdown="1">
-**⚑ Flag: possible argument against Jesus, in the same chapter.** The
-mishnah on Sodom is the next item in a single list of *"those who have no
-portion in the world to come."* The mishnah just before it names four
-commoners, *"Bilaam, Doeg, Ahitophel, and Gehazi"* (Sanhedrin 10:2), and the
-Talmud's long discussion of that mishnah includes the passages most often read
-as allusions to Jesus: the "heretic" who asks Balaam's age at his death (106b),
-and the story of Yehoshua ben Peraḥya, who *"pushed away Jesus the Nazarene
-with his two hands"* (107b). The hedge: these lie about two and a half pages
-before the Sodom section, in the discussion of the previous mishnah, and a new
-mishnah begins between them; nothing in the Sodom passage itself bears on
-Jesus. Most scholars read the Mishnah's Balaam simply as the prophet of Numbers
-22–24. Flagged for consistency with the class's rule (no clean break in the
-list) and with Session 13's flag on Avot.
-</div>
+No flag. The mishnah just before this one (*Sanhedrin* 10:2) names Balaam
+among those with no portion in the world to come, and the Talmud's long
+discussion of that mishnah includes the passages most often read as allusions
+to Jesus (106b, 107b). But a new mishnah begins between them and the Sodom
+section, which is a clean break in topic, and any link between Balaam and Jesus
+is faint at best. Nothing in the Sodom passage itself bears on Jesus.
 
 ### The Second Temple writers: plenty bred pride
 

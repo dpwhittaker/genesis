@@ -84,7 +84,12 @@ and source sheets alike, from Session 13 forward:
   could hint at an argument against Jesus, flag it on the source sheet in red.
   - *Context* means the surrounding chapter or Talmud discussion, not just the
     lines quoted. Count a nearby passage as context unless there is a clean
-    break in topic between it and the quoted lines.
+    break in topic between it and the quoted lines. In the Talmud, a new
+    mishnah counts as a clean break: *Sanhedrin* 10:3 and its discussion
+    (109a, the men of Sodom) stay unflagged, although the discussion of the
+    mishnah before it holds the Balaam and Jesus passages (106b, 107b). David
+    decided this on 2026-12-17 ("the Balaam reference is quite subtle if it
+    is about Jesus").
   - When the flag rests on a contested reading (for example, Balaam as a code
     for Jesus), the flag text says how far scholars actually go with it and how
     far the passage falls from the quoted lines. Session 13's flag on Avot 5:3
