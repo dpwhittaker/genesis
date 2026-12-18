@@ -7,7 +7,8 @@ layout: default
 
 A source sheet for **[Session 14](../)**: the places on the handout's map, how
 they are identified, the lie of the land between Abram's altar and Lot's plain,
-the question of where Sodom stood, and the long history of the oaks of Mamre.
+what the hills offered a herding chief and what they cost, the question of
+where Sodom stood, and the long history of the oaks of Mamre.
 
 <figure class="map-figure">
 <img src="../the-ridge-and-the-plain.svg" alt="Shaded-relief map of the hill country from north of Bethel to Hebron and the Jordan plain below it, with a cross-section from the ridge down to the Jordan.">
@@ -240,6 +241,155 @@ villagers: S. R. Driver (1904, public domain) reports the view that the word
 *"is not the name of a tribe at all, but… is connected with perāzī,
 'country-folk, peasantry'… and denoted the village population of Canaan."* The
 land was already shared before Abram and Lot arrived.
+
+---
+
+## What the hills offered a herding chief, and what they cost
+
+Genesis never says why Abram stayed on the ridge. In chapter 13 he does not even
+choose; he gives Lot the pick (13:9). A herding chief would still have weighed
+the ground, and the next six chapters show much of what there was to weigh. In
+short, the hills guarded a household against people, and the plain guarded it
+against the weather. (That summary is ours; the evidence follows.)
+
+### Off the war road
+
+**The plain drew empires.** The cities of the plain were vassals: *"For twelve
+years they had served Kedorlaomer, but in the thirteenth year they rebelled"*
+(14:4). The punitive march came down the far side of the Jordan, round through
+the southern desert by Kadesh, and up the Dead Sea shore by Hazezon Tamar,
+which 2 Chronicles 20:2 identifies as En Gedi (14:5–7). It routed the kings of
+the plain and carried off Lot, and the survivors ran uphill: *"some survivors
+fled to the hills"* (14:10). Abram, *"living by the oaks of Mamre"* (14:13), was
+untouched, with 318 men free to give chase.
+
+**The same two words.** *"To the hills"* in 14:10 is ***herâ***, the word *har*
+with the ending for "toward," the same word Genesis used when Abram first moved
+*"to the hill country east of Bethel"* (12:8, ***hāhārâ***). At Sodom's end the
+angels set the chapter's two words against each other: *"Don't look behind you
+or stop anywhere in the valley* [the *kikkar*, the plain Lot chose]*! Escape to
+the mountains* [***hāhārâ***]*!"* (19:17). Lot ends *"in the mountains… in a
+cave"* (19:30). Those mountains were probably the heights above Zoar, across the
+Dead Sea from Abram's ridge; the word and the kind of ground are the same. On
+the *kikkar*, see the [Hebrew sheet](lot-and-abram-in-hebrew.html), note 15.
+
+**A first-century parallel.** When Vespasian's army reached Jericho in AD 68,
+the townspeople did what the survivors of 14:10 did:
+
+> Hereupon a great multitude prevented [went out ahead of] their approach, and
+> came out of Jericho, and fled to those mountainous parts that lay over against
+> Jerusalem, while that part which was left behind was in a great measure
+> destroyed. *(Josephus, Jewish War 4.451, trans. W. Whiston, 1737, public
+> domain)*
+
+**Why the hills defend.** Judges describes a later age, with chariots, but the
+ground worked the same way: Judah *"conquered the hill country, but they could
+not conquer the people living in the coastal plain because they had chariots
+with iron-rimmed wheels"* (Judges 1:19; compare Joshua 17:16–18). George Adam
+Smith, the Scottish geographer of the Bible, set Israel's hills against the
+Philistine coast:
+
+> The same Hand which brought in Israel from the east brought up the Philistine
+> from the south. It planted Israel on a rocky range of mountain, aloof from the
+> paths of the great empires, and outside their envy. It planted the Philistines
+> on an open doorway and a great thoroughfare, amidst the traffic and the war of
+> two continents. *(G. A. Smith, The Historical Geography of the Holy Land, 4th
+> ed., 1897, p. 176, public domain)*
+
+And of the view east from the ridge:
+
+> From Bethel, from Jerusalem, from Bethlehem, from Tekoa, from the heights above
+> Hebron, and from fifty points between, you look down into that deep: and you
+> feel Judæa rising from it about you almost as a sailor feels his narrow deck
+> or a sentinel the sharp-edged platform of his high fortress. *(pp. 261–262)*
+
+### Its own master
+
+In the plain, wealth sat in cities with kings. Lot's address changes as the
+story goes on: tents *"next to Sodom"* (13:12); *"living in Sodom"* (14:12);
+*"sitting in the city's gateway"* (19:1), where a town's elders sat
+(Deuteronomy 21:19; Ruth 4:1–2). The men of Sodom still call him an outsider:
+*"This man came to live here as a foreigner, and now he dares to judge us!"*
+(19:9). The hill country was a patchwork of walled towns, villages and open
+pasture (above), where a strong household could stay its own master: in tents,
+with treaty partners instead of a king. Mamre, Eshcol and Aner were *"allied by
+treaty with Abram"* (14:13).
+
+### A seam, worked by the seasons
+
+The altar stood on a seam: farmland and woodland watered by rain to the west of
+the watershed, and to the east the wilderness falling away to the Jordan. On the
+map it is where the green gives way to cream, just east of the altar. Smith
+walks the section:
+
+> Take a section of the country across Judæa. … the Judæan moors … are like
+> the barer uplands of Central Germany, the shepherds wear sheepskin cloaks and
+> live under stone roofs — sometimes the snow lies deep; a few miles farther east
+> and you are down on the desert among the Bedouin, with their tents of hair and
+> their cotton clothing; a few miles farther still, and you drop to torrid heat
+> in the Jordan Valley. *(p. 56)*
+
+Herders use both sides, by the season. The social anthropologist Shuli Hartman,
+who did fieldwork in 2011–12 among shepherd families from Yatta, a hill town
+south of Hebron, describes their year on the desert-facing slopes east of the
+town. Families come down for the ploughing in November and December and, in a
+rainy year, stay through the winter and spring, living in caves and drawing on
+cisterns. The grass comes in February and carries the flocks through the spring;
+after the April harvest the herds graze the stubble until June; from July to
+September there is no pasture, and the herd is fed and watered at the camp
+(expert opinion for the Association for Civil Rights in Israel, 2013; described,
+not quoted). Genesis gives Abram the same kind of life, moving *"by stages"*
+between the Negev and the ridge (12:9; 13:3; [Hebrew
+sheet](lot-and-abram-in-hebrew.html), note 3). It names no seasons, so this is a
+picture of the life, not a reading of the text.
+
+**Woods, and cooler air.** The hills were wooded: *"though it is a forest, you
+can clear it"* (Joshua 17:18). Abram's addresses are trees, the oak of Moreh
+(12:6) and the oaks of Mamre (13:18); see "Sacred trees" below. The ridge
+stands 2,750 to 3,250 feet up, and the plain lies 700 to 1,250 feet below the
+sea (table above). *"In the Ghôr* [the Jordan Valley]*, in summer,"* Smith
+writes, *"you are under a temperature of more than 100° Fahrenheit"* (p. 56).
+Josephus on the plain round Jericho in summer:
+
+> This plain is much burnt up in summer time, and, by reason of the extraordinary
+> heat, contains a very unwholesome air; it is all destitute of water excepting
+> the river Jordan… *(Jewish War 4.457–458, trans. Whiston)*
+
+And in winter:
+
+> The ambient air is here also of so good a temperature, that the people of the
+> country are clothed in linen-only, even when snow covers the rest of Judea.
+> *(4.473)*
+
+The plain is kindest in winter, the ridge in summer.
+
+### What the hills cost
+
+- **Rain can fail.** *"There was a famine in the land, so Abram went down to
+  Egypt"* (12:10), the episode just before this chapter. Famine came again in
+  Isaac's day (26:1) and in Jacob's (42:5). Deuteronomy names the weakness and
+  the strength together: *"a land that drinks in water from the rains, a land
+  the LORD your God looks after"* (11:11–12).
+- **The grazing is thin.** *"The land could not support them"* (13:6). Smith
+  found the flocks on the Judaean plateau *"cropping far apart in melancholy
+  proof of the scantiness of the herbage,"* and wrote, *"I do not suppose that
+  from Bethel to Beersheba there are, even in spring-time, more than six or
+  seven tiny rills"* (pp. 305–307). Wells and cisterns are what herders quarrel
+  over (21:25; 26:20–22).
+- **The land is other people's.** *"The Canaanites and the Perizzites were
+  living in the land at that time"* (13:7). The first ground Abraham owned in it
+  was a grave (23:17–20).
+
+### Two trades
+
+Lot traded the risk of drought for exposure to kings and armies, and within a
+few years that trade went bad (14:4–12). Abram took the other trade: safety from
+people, dependence for food. Both men had just come back from Egypt. Lot chose
+the land *"like the land of Egypt"* (13:10). Abram went back to the altar
+(13:3–4), in the hill country that had just starved him and that God had
+promised at Shechem: *"To your descendants I will give this land"* (12:7). On
+the north–south reading of 13:9 (above), both halves of his offer were hill
+country, and Lot took neither. (This section's conclusions are ours.)
 
 ---
 
@@ -615,6 +765,6 @@ project's repository.
 
 ---
 
-*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Coordinates from Pleiades: A Gazetteer of Past Places (pleiades.stoa.org), CC BY; Mamre and Machpelah from OpenStreetMap and Wikidata. Relief from SRTM (NASA/USGS, public domain) via the Terrain Tiles open dataset; checks against the Copernicus GLO-30 DEM (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); climate zones from H. E. Beck and others (2023, CC BY 4.0); the Jordan from Natural Earth (public domain). Dead Sea levels from the Israel Water Authority (data.gov.il). Targum Onkelos from the Metsudah edition (2009, CC BY-NC) and the Jerusalem Talmud from H. W. Guggenheimer's edition (CC BY), via Sefaria. Josephus from W. Whiston (1737) and H. St J. Thackeray (Loeb, 1928–30); Jubilees from R. H. Charles (1902); Eusebius, Life of Constantine, trans. E. C. Richardson, and Sozomen, trans. C. D. Hartranft (NPNF, 1890); Eusebius, Proof of the Gospel, trans. W. J. Ferrar (1920); Jerome's Letters, trans. W. H. Fremantle (NPNF, 1893); the Bordeaux Pilgrim, trans. A. Stewart (1887); Adomnán, trans. J. R. Macpherson (1889); J. A. Knudtzon, Die El-Amarna-Tafeln (1915); S. R. Driver, The Book of Genesis (1904) and J. Skinner, Genesis (ICC, 1910); Brown–Driver–Briggs (1906); W. Robertson Smith (1894); H. B. Tristram (1873); all public domain. Original working translations (ours) of Jerome's Onomasticon (ed. E. Klostermann, 1904), Hebrew Questions on Genesis (ed. P. de Lagarde, 1868) and Commentaries on Jeremiah and Zechariah (Migne, PL 24–25), and of the Chronicon Paschale (ed. L. Dindorf, 1832). I. Belachsen and others (2017, CC BY 3.0) and P. L. Fall and others (2022, CC BY 4.0) are quoted under their licences. Described, not quoted: S. Bar, "Abraham's Trees," Irish Biblical Studies 28 (2010); M. Aberbach and B. Grossfeld, Targum Onkelos to Genesis (1982); K. Heyden, Entangled Religions 11 (2020); Y. Magen, NEAEHL 3 (1993); A. E. Mader, Mambre (1957); M. Anbar and N. Na'aman, Tel Aviv 13–14 (1986–87); N. Na'aman, VT 31 (1981); D. Ussishkin, Levant 48 (2016); E. J. Kagan and others, Radiocarbon 57 (2015); D. E. Fleming (2004, 2009); I. Finkelstein and N. A. Silberman (2001); W. E. Rast (1987); B. G. Wood, Bible and Spade 20 (2007); S. Collins and L. C. Scott, Discovering the City of Sodom (2013); T. E. Bunch and others, Scientific Reports 11 (2021), retracted 2025; A.-H. M. Barghouthi on ʿEin es-Sultan.*
+*Scripture quoted by permission from the NET Bible® copyright ©1996, 2019 by Biblical Studies Press, L.L.C., [netbible.com](https://netbible.com). All rights reserved. Coordinates from Pleiades: A Gazetteer of Past Places (pleiades.stoa.org), CC BY; Mamre and Machpelah from OpenStreetMap and Wikidata. Relief from SRTM (NASA/USGS, public domain) via the Terrain Tiles open dataset; checks against the Copernicus GLO-30 DEM (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA); climate zones from H. E. Beck and others (2023, CC BY 4.0); the Jordan from Natural Earth (public domain). Dead Sea levels from the Israel Water Authority (data.gov.il). Targum Onkelos from the Metsudah edition (2009, CC BY-NC) and the Jerusalem Talmud from H. W. Guggenheimer's edition (CC BY), via Sefaria. Josephus from W. Whiston (1737) and H. St J. Thackeray (Loeb, 1928–30); Jubilees from R. H. Charles (1902); Eusebius, Life of Constantine, trans. E. C. Richardson, and Sozomen, trans. C. D. Hartranft (NPNF, 1890); Eusebius, Proof of the Gospel, trans. W. J. Ferrar (1920); Jerome's Letters, trans. W. H. Fremantle (NPNF, 1893); the Bordeaux Pilgrim, trans. A. Stewart (1887); Adomnán, trans. J. R. Macpherson (1889); J. A. Knudtzon, Die El-Amarna-Tafeln (1915); S. R. Driver, The Book of Genesis (1904) and J. Skinner, Genesis (ICC, 1910); Brown–Driver–Briggs (1906); G. A. Smith, The Historical Geography of the Holy Land (4th ed., London: Hodder and Stoughton, 1897); W. Robertson Smith (1894); H. B. Tristram (1873); all public domain. Original working translations (ours) of Jerome's Onomasticon (ed. E. Klostermann, 1904), Hebrew Questions on Genesis (ed. P. de Lagarde, 1868) and Commentaries on Jeremiah and Zechariah (Migne, PL 24–25), and of the Chronicon Paschale (ed. L. Dindorf, 1832). I. Belachsen and others (2017, CC BY 3.0) and P. L. Fall and others (2022, CC BY 4.0) are quoted under their licences. Described, not quoted: S. Bar, "Abraham's Trees," Irish Biblical Studies 28 (2010); M. Aberbach and B. Grossfeld, Targum Onkelos to Genesis (1982); K. Heyden, Entangled Religions 11 (2020); Y. Magen, NEAEHL 3 (1993); A. E. Mader, Mambre (1957); M. Anbar and N. Na'aman, Tel Aviv 13–14 (1986–87); N. Na'aman, VT 31 (1981); D. Ussishkin, Levant 48 (2016); E. J. Kagan and others, Radiocarbon 57 (2015); D. E. Fleming (2004, 2009); I. Finkelstein and N. A. Silberman (2001); W. E. Rast (1987); B. G. Wood, Bible and Spade 20 (2007); S. Collins and L. C. Scott, Discovering the City of Sodom (2013); T. E. Bunch and others, Scientific Reports 11 (2021), retracted 2025; A.-H. M. Barghouthi on ʿEin es-Sultan; S. Hartman, expert opinion on the shepherd communities of Masafer Yatta (Association for Civil Rights in Israel, 2013).*
 
 [← Back to Session 14](../)
