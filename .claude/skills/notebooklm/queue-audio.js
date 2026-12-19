@@ -71,7 +71,12 @@ for (const { name, length, focus } of CONFIG.episodes) {
   if (box.value !== focus) throw new Error('the focus box did not take the prompt');
 
   // "6 sources" on the source picker: all of the notebook's sources, unless someone unticked one.
-  const sources = text([...dlg.querySelectorAll('button')].find(b => /^\d+ sources?/.test(text(b)))).replace(/keyboard_arrow_down$/, '');
+  // The button's text carries its arrow icon's ligature, after the count until late 2026
+  // ("6 sourceskeyboard_arrow_down") and before it since (Session 14, 2026-12-18:
+  // "keyboard_arrow_right4 sources"), so strip either and fail loudly if it is missing.
+  const sources = [...dlg.querySelectorAll('button')].map(b => text(b).replace(/keyboard_arrow_(down|up|left|right)/g, '').trim())
+    .find(s => /^\d+ sources?$/.test(s));
+  if (!sources) throw new Error('no "N sources" button in the Customize dialog');
   if (CONFIG.dryRun) {
     dlg.querySelector('button[aria-label="Close dialog"]').click();
   } else {

@@ -71,4 +71,8 @@ for (const { path, bytes } of CONFIG.files) {
   await sleep(1500);
   added.push({ path, bytes });
 }
+// Since December 2026 the last pasted source opens in the Studio panel as a note
+// ("Studio > Note", "Pasted text is view only"), hiding the Audio Overview tile.
+// Close it so step 6 finds the tiles (closed by hand on Session 14, 2026-12-18).
+document.querySelector('button[aria-label="Close note view"]')?.click();
 added

@@ -64,6 +64,8 @@ It prints a ~3 KB script: a `CONFIG` line (the repo at HEAD's SHA, each file's p
 
 It returns `[{path, bytes}]` for every source added. Then take a screenshot: the Sources panel should list them all, each checked, auto-titled from its first heading.
 
+Since December 2026 the last pasted source also opens in the Studio panel as a note ("Studio › Note", "Pasted text is view only"), which hides the Audio Overview tile. The script now clicks **Close note view** at the end; if the screenshot still shows the note, close it by hand before step 6.
+
 Notes:
 
 - **The repo must be public** for the unauthenticated fetch — it is.
@@ -92,6 +94,8 @@ It checks each prompt against the dialog's 5000-character cap, appends the pronu
 5. clicks **Generate now** (not "Generate later") and waits for the dialog to close.
 
 It returns each episode it queued, with the dialog's source count (`6 sources`: check it matches the Sources panel), and the Studio panel's items. Take one screenshot to confirm both are generating. A "Get notified when it's ready — **Turn on notifications**" card appears too: leave it alone, since it opens Chrome's own permission prompt.
+
+Seen on Session 14 (2026-12-18): the dialog now offers three formats, **Deep Dive**, **Brief** and **Immersive (Beta, with music and soundscapes)**, and shows an "AI Usage" meter; the Studio panel advertises "Try the new Immersive Audio option!". We still use Deep Dive. The source picker's arrow icon moved in front of the count ("keyboard_arrow_right4 sources"), which broke the source-count check until the script learned to strip the arrow on either side. The dialog also pre-fills the focus box with a suggestion of its own; the script overwrites it.
 
 With `--dry-run` before the paths, the script does everything except generate: it fills and checks each dialog, then closes it. That makes it safe to try on any notebook after the UI changes. (Tested that way on Session 11's notebook on 2026-10-25; first real run Session 12, 2026-10-29, worked as written.)
 
@@ -140,7 +144,7 @@ Then confirm both files exist and are non-trivial in size (`ls -lh sessions/<slu
 
 ### Step 7b — RE-ENCODE before committing (required)
 
-NotebookLM exports **257 kbps stereo AAC** — music-grade encoding on two people talking. Left alone, each session adds ~115 MiB and the site blows through **GitHub Pages' hard 1 GB published-site limit around session 9**. Audio is ~98% of this site's bytes, so this is the only size lever that matters.
+NotebookLM exported **257 kbps stereo AAC** through Session 13 — music-grade encoding on two people talking. (By Session 14, 2026-12-18, it exported 96 kbps mono; the 64 kbps re-encode below still takes a third off, so keep it.) Left alone, each session adds ~115 MiB and the site blows through **GitHub Pages' hard 1 GB published-site limit around session 9**. Audio is ~98% of this site's bytes, so this is the only size lever that matters.
 
 Re-encode both files to **64 kbps mono** before committing. That is the knee of the quality curve (measured on session 4: SNR vs the original is 19.3 dB at 48k, **24.4 dB at 64k**, 26.4 dB at 80k — 48→64 buys 5.1 dB, 64→80 only 2.0), and it cuts **74%** off every file with duration preserved exactly.
 
