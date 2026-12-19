@@ -13,6 +13,17 @@ layout: default
 🖨️ **[Printable handout (PDF, 4 pages)](14-abram-and-lot.pdf)** — print this file rather than the web page; it is the exact layout checked for paper.
 {: .no-print}
 
+<div class="no-print" markdown="1">
+
+## 🎧 Listen
+
+Two companion podcasts for this session — good before you read, or to revisit afterward:
+
+- **Short overview** (~18 min): <audio controls preload="none" src="14-abram-and-lot-short.m4a">Your browser can't play audio — [download the file](14-abram-and-lot-short.m4a).</audio>
+- **Longer deep dive** (~49 min): <audio controls preload="none" src="14-abram-and-lot-long.m4a">Your browser can't play audio — [download the file](14-abram-and-lot-long.m4a).</audio>
+
+</div>
+
 <figure class="map-figure">
 <img src="the-ridge-and-the-plain.svg" alt="A shaded-relief map of the hill country from north of Bethel to Hebron, the wilderness east of it, and the Jordan plain and the Dead Sea below, with a cross-section underneath. At the altar between Bethel and Ai, a star with four arrows marks God's word, 'Lift up your eyes… north, south, east, and west' (13:14). Abram's offer, read as a map, splits the ridge: 'to the left' north, 'to the right' south. Lot's dashed line runs east and down past Jericho into the round plain of the Jordan, coloured bright green as land watered by springs and river; the hill country is pale green, watered by rain. Abram's line runs south along the ridge about 27 miles to the oaks of Mamre near Hebron, with a tree and an altar. Ramath-Hazor, north of Bethel, is marked as the Genesis Apocryphon's lookout; Tall el-Hammam as one proposed site for Sodom; Jericho, Mount Nebo, Moab and Machpelah as later events on the same ground. The section shows the ridge at about 2,750 feet, Jericho about 700 feet below sea level, and the Jordan about 1,250 feet below.">
 <figcaption>The ridge and the plain. Abram's altar stood on the ridge between Bethel and Ai, about 2,750 feet up, in hill country watered by rain. His offer can be read as a split of the ridge: in Hebrew, <em>left</em> can mean north and <em>right</em> south. Lot looked east instead and went down, about 3,500 feet in 12 miles, to the round plain of the Jordan, watered by springs and the river. God's word came at the altar, and Abram moved south along the ridge to the oaks of Mamre. In purple, where the <em>Genesis Apocryphon</em> has Abram climb to see the land; in blue, what happened later on the same ground. Where Sodom stood is disputed: in the plain (Tall el-Hammam) or 40–60 miles south, near Zoar. Green is today's climate. Sources for every place on <a href="texts/the-ridge-and-the-plain.html">The ridge and the plain</a>.</figcaption>
