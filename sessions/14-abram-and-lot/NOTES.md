@@ -287,8 +287,13 @@ ending in a "Talk about it"; PDF `14-abram-and-lot.pdf`, 4 pages, rendered with
 print-session `--publish`, page turns checked); the map; three source sheets,
 `texts/lot-and-abram-in-hebrew.md`, `texts/early-readers.md`,
 `texts/the-ridge-and-the-plain.md`; README entry. Map labels refitted for
-Georgia (2026-12-17). Panel review applied (above). Not yet: podcasts,
-publishing.
+Georgia (2026-12-17). Panel review applied (above).
+
+Since then (2026-12-18): "What the hills offered a herding chief, and what they
+cost" added to the ridge sheet; podcasts made (NotebookLM, short 18m, long 49m).
+Published 2026-12-18 to **GroupMe only**: Church Center showed David's profile
+no groups ("do not have access to this group"), and David chose to skip the
+Church Center resources and email for this session.
 
 **Not verified:** the Genesis Apocryphon against the copyrighted editions; the
 PCBS rainfall table itself; Klostermann's *Onomasticon* text against the print;
